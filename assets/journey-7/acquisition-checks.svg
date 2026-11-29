@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" role="img" aria-labelledby="title desc">
+<title id="title">Checks on one acquired curve</title><desc id="desc">Three channels of evidence connect instrument scale, depth and borehole environment to a qualified interpretation.</desc>
+<style>
+  text { font-family: "Segoe UI", Arial, sans-serif; fill: #e3f0e9; }
+  .head { font-size: 19px; font-weight: 650; }
+  .body { font-size: 15px; }
+  .meta { font-size: 13px; fill: #adc7c3; }
+  .amber { fill: #f1c78b; }
+  .mint { fill: #82d3b7; }
+  .panel { fill: #1c3941; stroke: #416369; }
+  .rule { fill: none; stroke: #739493; stroke-width: 1.5; }
+  .primary { fill: none; stroke: #82d3b7; stroke-width: 2.8; }
+  .contrast { fill: none; stroke: #f1c78b; stroke-width: 2.8; }
+</style>
+<rect width="690" height="270" rx="13" fill="#122e38"/>
+<text x="22" y="35" class="head">Can you trace this curve?</text>
+<rect x="22" y="61" width="207" height="96" rx="7" class="panel"/><text x="35" y="87" class="body mint">Instrument scale</text><text x="35" y="118" class="body">Known reference</text><text x="35" y="141" class="meta">Recorded tool identity</text><path d="M125 157v23H345" class="rule"/>
+<rect x="240" y="61" width="207" height="96" rx="7" class="panel"/><text x="253" y="87" class="body mint">Depth reference</text><text x="253" y="118" class="body">Datum and units</text><text x="253" y="141" class="meta">Repeat markers</text><path d="M343 157v23H345" class="rule"/>
+<rect x="458" y="61" width="207" height="96" rx="7" class="panel"/><text x="471" y="87" class="body mint">Hole environment</text><text x="471" y="118" class="body">Caliper and fluid</text><text x="471" y="141" class="meta">Contact or standoff</text><path d="M561 157v23H345" class="rule"/>
+<path d="M345 180v14" class="rule"/>
+<rect x="89" y="194" width="512" height="52" rx="7" class="panel"/>
+<text x="345" y="216" class="body" text-anchor="middle">Record what the measurement can support.</text>
+<text x="345" y="236" class="meta" text-anchor="middle">Keep original channels, metadata and processing history.</text>
+</svg>

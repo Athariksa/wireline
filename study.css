@@ -1,0 +1,62 @@
+#rail {overflow-y:auto}
+.lesson-menu,.study-form,.progress-list article,.lab {background:white;border:1px solid var(--line);border-radius:10px;padding:clamp(16px,2.5vw,30px);margin:20px 0}
+.lesson-menu h2 {margin-bottom:12px;font-size:1.35rem}
+.lesson-menu ol {padding-left:23px;margin:0}
+.lesson-menu li {padding:5px}
+.lesson-menu li::marker {color:#697f6d;font:600 .82rem var(--mono)}
+.lesson-menu a:hover,.study-nav a:hover {text-decoration:underline}
+.study-figure {margin:20px 0;background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.study-figure img {display:block;width:100%;height:auto}
+.study-figure figcaption {font-size:.88rem;line-height:1.6;color:var(--muted);border-top:1px solid var(--line);padding:12px 16px}
+.study-nav {display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding:16px 0;font-weight:600;color:#385e4d}
+.filter-grid,.progress-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.study-form {max-width:840px}
+.study-form label,.lab label {display:grid;gap:7px;font-size:.95rem;font-weight:550}
+.study-form select,.study-form input[type=number] {color:var(--text);width:100%;min-width:0;border:1px solid #bac8bf;border-radius:5px;background:#fafbf8;padding:10px;font:inherit}
+.study-form .option {display:flex;align-items:baseline;gap:12px;padding:12px 14px;margin:7px 0;border-radius:6px;border:1px solid var(--line);font-weight:450}
+.study-form input,.lab input {accent-color:#396647}
+.study-form>p,.study-form>button {margin:12px 0}
+.study-form .filter-grid {margin-bottom:18px}
+.option:has(input:checked) {background:#ecf2e8;border-color:#758e76}
+.tf {border:1px solid var(--line);border-radius:5px;margin:10px 0;padding:8px 12px}
+.tf label {display:inline-flex;margin-right:20px}
+.answer-note {padding:18px;margin:15px 0;background:#edf2e9;border-radius:8px}
+.answer-note p,.answer-note h3 {margin:8px 0}
+.progress-list article {margin:0}
+.progress-list {margin:22px 0}
+.progress-list progress {display:block;width:100%;height:9px;accent-color:#4a7158;margin:15px 0}
+.progress-list p {color:var(--muted);font-size:.9rem;line-height:1.5}
+.lab label {margin:16px 0;grid-template-columns:minmax(94px,1fr) minmax(60px,2fr) minmax(63px,.6fr);align-items:center;gap:10px}
+.lab input,.lab svg {width:100%}
+.lab>h2:first-child {margin-top:0}
+.volume-bar {height:50px;display:flex;overflow:hidden;border-radius:6px;margin:14px 0}
+.volume-bar i {display:block;height:100%}
+.reader p,.option span,.term summary {overflow-wrap:anywhere}
+@media(max-width:600px){.filter-grid,.progress-list{grid-template-columns:1fr}.study-form{padding:15px}.lab label{font-size:.85rem}.breadcrumb{min-width:0}.breadcrumb strong{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}
+.evidence-scroll { overflow-x: auto; margin: 18px 0; border: 1px solid var(--line); border-radius: 8px; }
+.evidence { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.evidence caption { font-weight: 650; text-align: left; padding: 12px; }
+.evidence th,.evidence td { border-top: 1px solid var(--line); padding: 10px 12px; text-align:left; }
+.evidence thead { background: #e4ece2; }
+.case-brief,.journey-filter { border: 1px solid var(--line); border-radius: 8px; padding: 15px; margin: 15px 0; }
+.journey-filter { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(230px,100%),1fr)); gap: 10px; }
+.journey-filter .study-form label,.journey-filter label { display: flex; gap: 8px; align-items: center; }
+.journey-filter small { font-weight: 400; }
+.score-heading { margin-top: 24px; }
+.study-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 0 0 24px; }
+.study-shortcuts div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.study-shortcuts small { color: var(--muted); max-width: 260px; }
+.speaking { margin-left: 0; }
+.speaking-check { display: grid; gap: 8px; margin: 14px 0; border: 1px solid var(--line); border-radius: 6px; }
+.speaking-check input { accent-color: #396647; }
+.equation { overflow-x: auto; max-width: 100%; padding: 14px 10px; margin: 10px 0; border-radius: 6px; background: #edf3eb; text-align: center; font-size: clamp(1.05rem, 2.7vw, 1.38rem); }
+.equation math { display: inline-block; min-width: max-content; math-style: normal; }
+.formula-card dt { float: left; clear: left; width: 3.5rem; }
+.formula-card dd { margin: 0 0 8px 3.8rem; line-height: 1.45; }
+.formula-card summary small { margin-left: auto; white-space: nowrap; color: var(--muted); font-weight: 400; }
+.formula-card h4 { margin-bottom: 6px; }
+.formula-card p + p { margin-top: 8px; }
+.formula-filters { display: flex; flex-wrap: wrap; gap: 12px; }
+.formula-filters label { display: grid; gap: 6px; }
+.formula-filters input,.formula-filters select { font: inherit; color: inherit; border: 1px solid var(--line); padding: 8px; border-radius: 6px; }
+.formula-group { max-width: 830px; margin: 20px 0; }
