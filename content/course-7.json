@@ -1,0 +1,1349 @@
+{
+  "lessons": [
+    {
+      "title": "Trace a reading from sensor to log",
+      "problem": "A smooth curve reaches the screen. What evidence would let you defend its units, depth and shape?",
+      "sections": [
+        {
+          "title": "Follow the measurement",
+          "text": "A sensor responds to a **physical property**. The acquisition system associates its response with time and depth. Processing converts a signal such as a detector count rate into a reported curve. The final estimate can depend on tool identity, environmental assumptions and processing choices. Keep the original channel and the derived curve identifiable so a reviewer can retrace the result."
+        },
+        {
+          "title": "Check the scale",
+          "text": "A **calibration relates instrument response to known reference values**. A verification check asks whether the instrument still gives the expected response under a stated condition. Two runs can repeat closely even when both share a scale error. Check the reference record, tool identity, units and applicable criteria before describing a curve as reliable."
+        },
+        {
+          "title": "Check the context",
+          "text": "The **log header** links a measurement to its well, run, logged interval, depth reference and borehole conditions. A count rate plotted with the wrong label may still make a smooth curve. Missing metadata is a limit on interpretation. Record what is available and which part of the result depends on the missing information."
+        }
+      ],
+      "example": "Synthetic case. A reference expected to read 50 units reads 55 before and after a pass. The two checks agree with each other. Their common 5-unit difference from the reference still needs assessment against the documented criterion for this instrument.",
+      "takeaway": "Three questions support a traceable reading. What produced the signal? How was its scale verified? What depth and well conditions belong to it? Next, test whether two passes identify the same bed.",
+      "checkpoint": "Two passes match, but the recorded calibration belongs to another tool serial number. What can you claim?",
+      "answer": "The passes support repeatability under those conditions. The calibration evidence for this instrument is incomplete, so its absolute scale remains unconfirmed.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "visual": "assets/journey-7/acquisition-checks.svg",
+      "caption": "Original schematic of three checks on one recorded curve. Based on Schön §3.2 and the historical INTEQ repeat-section discussion."
+    },
+    {
+      "title": "Match depth before comparing amplitudes",
+      "problem": "A distinctive gamma peak occurs twice in the same well, half a metre apart on paper. Did the formation move?",
+      "sections": [
+        {
+          "title": "Find corresponding features",
+          "text": "A **repeat section** is an interval recorded again for comparison. Use the same type of curve and look for several distinctive patterns across the overlap. Match an ordered sequence of peaks, shoulders or bed boundaries. A single isolated peak may have a different geological counterpart."
+        },
+        {
+          "title": "Test a shift",
+          "text": "For a constant-offset model, **corrected repeat depth equals recorded repeat depth plus the shift**. All three quantities are in metres here, with depth increasing downhole. Compute the shift as main depth minus repeat depth for corresponding markers. A negative shift moves repeat features to smaller depth values. Check additional markers before applying one shift."
+        },
+        {
+          "title": "Compare what remains",
+          "text": "After alignment, compare the **amplitudes and shape at equivalent depths**. Some scatter in a gamma curve arises from counting statistics. Strong smoothing can hide thin beds. Preserve the recorded pass, identify any shifted or filtered copy and explain what changed. The repeat constrains the overlapping interval only."
+        }
+      ],
+      "example": "Synthetic markers. The main pass records peaks at 810.0 m and 816.0 m. The repeat gives 810.5 m and 816.5 m. Both pairs suggest a shift of −0.5 m. A third corresponding marker at 822.5 m on the repeat predicts 822.0 m after alignment.",
+      "takeaway": "Several independent markers can support a common shift. A varying offset calls for investigating depth registration before comparing bed properties.",
+      "checkpoint": "Two candidate pairs suggest shifts of −0.5 m and −1.8 m. What does this tell you?",
+      "answer": "One constant shift cannot align both pairs exactly. Revisit marker identity, depth references and registration. Preserve the residual mismatch for review.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "visual": "assets/journey-7/depth-matching.svg",
+      "caption": "Original synthetic gamma profiles. The repeat features move together in depth. Real measurements also have statistical variation."
+    },
+    {
+      "title": "Diagnose an anomaly and document the decision",
+      "problem": "A density trough appears where the caliper opens up. Should the interpreter call a new high-porosity bed?",
+      "sections": [
+        {
+          "title": "Describe the observation",
+          "text": "Record the interval, run and **affected channels before assigning a cause**. Bulk density can fall when a pad loses good contact with the wall. A caliper measures borehole size and can flag a washout. Together these observations support an environmental hypothesis. An actual formation change may occupy the same interval."
+        },
+        {
+          "title": "Choose a discriminating check",
+          "text": "Compare with **depth-aligned, independent evidence**. A repeat in the same enlarged hole may reproduce the trough. It cannot by itself separate geology from persistent poor contact. Review hole size, density correction information if available, and an independent porosity-sensitive curve with its own limitations."
+        },
+        {
+          "title": "Preserve evidence for handover",
+          "text": "For a single-channel spike, ask whether **companion curves change** at the same geological marker and whether the spike repeats. A simultaneous dropout across unrelated channels suggests checking the shared acquisition path and event record. Neither pattern proves a specific hardware fault. Document competing causes, evidence checked, affected interval and uncertainty. Route equipment concerns to the responsible field team."
+        }
+      ],
+      "example": "Synthetic case. Main and repeat density both drop between 912 and 914 m. The caliper shows widening and a contact-sensitive correction channel departs from its local baseline. Record a possible borehole bias. Qualify a porosity estimate from this interval until another observation helps distinguish the causes.",
+      "takeaway": "A good quality-control note distinguishes an observation, a plausible cause, a check and the decision affected. Journey 8 uses this habit to compare advanced measurements.",
+      "checkpoint": "A colleague wants to smooth away a dropout and distribute the resulting line. What should the record show?",
+      "answer": "Preserve the raw gap. Identify the affected interval and any processing or interpolation. Explain its uncertainty and whether the curve can support the proposed decision.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "visual": "assets/journey-7/troubleshooting.svg",
+      "caption": "Original troubleshooting map. The borehole example draws on Schön §§3.4 and 4.1; the reasoning sequence is instructional."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J7-Q01",
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Separate calibration from repeatability.",
+      "prompt": "Which record most directly tests the response scale of a particular instrument?",
+      "options": [
+        "Two similar traces in the same hole",
+        "A reference response linked to the instrument and its units",
+        "A hole-size curve at the same depth",
+        "The plotted line colour",
+        "A second copy of the processed curve"
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Repeated traces test agreement.",
+        "A known reference connects the response to a scale.",
+        "Hole geometry helps assess environmental effects.",
+        "Colour encodes a display choice.",
+        "Copying adds no independent evidence."
+      ],
+      "explanation": "Compare an identified instrument with a known reference. Repeat agreement answers a different question.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q02",
+      "lesson": 2,
+      "type": "F",
+      "level": 2,
+      "objective": "Calculate a signed constant depth shift.",
+      "prompt": "Synthetic markers appear at 734.0 m and 748.0 m on the main pass, and 735.5 m and 749.5 m on the repeat. What signed shift, in metres, should be added to the repeat depths?",
+      "options": [],
+      "correct": [
+        -1.5
+      ],
+      "feedback": [],
+      "explanation": "1. Use main minus repeat. 2. The first pair gives 734.0 − 735.5 = −1.5 m. 3. The second gives 748.0 − 749.5 = −1.5 m. Adding −1.5 m moves both markers to smaller depths.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q03",
+      "lesson": 2,
+      "type": "B",
+      "level": 3,
+      "objective": "Choose evidence for depth alignment.",
+      "prompt": "Which checks strengthen a proposed depth shift? Select all that apply.",
+      "options": [
+        "Confirm that both traces use compatible units and depth references.",
+        "Select a shift that makes only the tallest isolated peak agree.",
+        "Verify the shift against other distinctive markers over the overlap.",
+        "Overwrite the raw data so all displays agree."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Depth labels and units affect every marker.",
+        "An isolated peak can be misidentified.",
+        "Additional consistent markers test the model.",
+        "Overwriting removes the original evidence."
+      ],
+      "explanation": "Use several matching features and preserve the original depth scale so the comparison can be independently reviewed.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q04",
+      "lesson": 1,
+      "type": "D",
+      "level": 3,
+      "objective": "Recognize a common systematic error.",
+      "prompt": "Assertion: Two passes that repeat closely can share an incorrect response scale. Reason: The same biased calibration factor can be applied to both passes.",
+      "options": [
+        "Both are true, and the reason explains the assertion.",
+        "Both are true, but the reason does not explain the assertion.",
+        "Only the assertion is true.",
+        "Only the reason is true.",
+        "Both are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A shared factor can bias both readings equally.",
+        "The shared factor directly explains the agreement despite error.",
+        "The reason is physically plausible.",
+        "The assertion follows from the shared scale error.",
+        "Both statements describe a possible systematic bias."
+      ],
+      "explanation": "Repeatability measures agreement. A stable bias survives repetition and requires a reference check.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q05",
+      "lesson": 3,
+      "type": "C",
+      "level": 3,
+      "objective": "Evaluate environmental and processing claims.",
+      "prompt": "Which statements are true for a density trough in an enlarged interval?",
+      "options": [
+        "Caliper widening supports considering wall contact as a cause.",
+        "A repeat trough rules out borehole influence.",
+        "Filtering can mask a real thin feature.",
+        "A correction is valid everywhere if the resulting display looks smoother."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "The hole can affect pad contact and the density response.",
+        "Both passes encounter the same geometry.",
+        "Averaging blends readings across nearby depths.",
+        "The correction model needs applicable conditions and independent checks."
+      ],
+      "explanation": "Separate the hole environment and processing from the underlying geological hypothesis.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q06",
+      "lesson": 2,
+      "type": "E",
+      "level": 4,
+      "objective": "Reject an inadequate constant offset model.",
+      "prompt": "Two verified corresponding markers give main-minus-repeat offsets of −0.2 m at the top and −1.4 m at the base. Each marker is picked within 0.05 m. Which explanation fits the evidence?",
+      "options": [
+        "One exact constant shift aligns the full interval.",
+        "The changing offset calls for depth-registration review before bed-by-bed comparison.",
+        "Gamma amplitudes should be multiplied by 1.2.",
+        "The data establish a change in reservoir fluid."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The offsets differ well beyond the stated uncertainty.",
+        "A single shift leaves a meaningful residual.",
+        "Amplitude scaling cannot correct a depth mismatch.",
+        "A registration observation does not identify fluid."
+      ],
+      "explanation": "The two required shifts differ by 1.2 m. Check registration and the reference record before using a depth-dependent geological explanation.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q07",
+      "lesson": 3,
+      "type": "G",
+      "level": 5,
+      "objective": "Communicate limited confidence during a time-sensitive interpretation.",
+      "prompt": "A client needs a porosity interval. The repeat reproduces a density trough, caliper widens, and an independent depth-aligned curve gives weak support. Which handover is defensible?",
+      "options": [
+        "Report high porosity because both density passes agree.",
+        "Exclude the interval entirely without recording it.",
+        "Explain the repeat, widening and conflicting evidence; flag the interval and qualify the estimate pending independent support.",
+        "Adjust the independent curve to match the trough."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Both density runs may share a contact bias.",
+        "Silent exclusion loses the evidence and its consequence.",
+        "The note separates observation, possible bias and decision impact.",
+        "Agreement imposed in processing cannot validate an interpretation."
+      ],
+      "explanation": "Persistent borehole effects can repeat. Preserve the values and explain what additional evidence could change confidence.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ]
+    },
+    {
+      "id": "J7-Q08",
+      "lesson": 3,
+      "type": "E",
+      "level": 4,
+      "objective": "Distinguish a shared acquisition issue from geology.",
+      "prompt": "Several unrelated raw channels drop out at the same recorded time; the event record notes a simultaneous acquisition interruption. Which conclusion is justified?",
+      "options": [
+        "Every sensor independently detected an impermeable bed.",
+        "The evidence identifies the exact failed electronic component.",
+        "Smoothing will recover the missing formation measurements.",
+        "A shared acquisition interruption is supported; the component-level cause remains open."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "A geological change does not explain missing raw samples.",
+        "The record supports a shared event without isolating its component.",
+        "A smooth estimate cannot recreate an observation.",
+        "Timing across channels and the event record support the shared-event hypothesis."
+      ],
+      "explanation": "Document the gap and distinguish the observed interruption from hypotheses about its root cause.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-7-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Calibration concept",
+      "principle": "Calibration concept",
+      "prompt": "What does a reference check help establish before interpreting a trace?",
+      "explanation": "A reference exposes some instrument errors under controlled conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Whether the entire recorded depth is correct.",
+        "Whether the formation contains oil.",
+        "Whether the indicated response agrees with a known reference under the check conditions."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Depth needs its own checks.",
+        "A tool check does not identify formation fluid.",
+        "A reference exposes some instrument errors under controlled conditions."
+      ],
+      "misconception": "Depth needs its own checks."
+    },
+    {
+      "id": "Atlas-7-02",
+      "lesson": 2,
+      "level": 2,
+      "type": "E",
+      "objective": "Coordinate matching",
+      "principle": "Coordinate matching",
+      "prompt": "Two curves of the same kind have similar shapes with different depth labels. What should be compared before amplifying either curve?",
+      "explanation": "A shared offset is a depth issue. Amplitude adjustment does not move the marks.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Their datums and several comparable markers.",
+        "Only the maximum reading.",
+        "Only plot colours."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A shared offset is a depth issue. Amplitude adjustment does not move the marks.",
+        "It gives no multi-marker depth check.",
+        "Colour carries no depth information."
+      ],
+      "misconception": "It gives no multi-marker depth check."
+    },
+    {
+      "id": "Atlas-7-03",
+      "lesson": 3,
+      "level": 2,
+      "type": "E",
+      "objective": "Preserve evidence",
+      "principle": "Preserve evidence",
+      "prompt": "What should be retained before processing a transient spike?",
+      "explanation": "The original supports comparisons across transforms and diagnostic hypotheses.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Only the final interpretation.",
+        "Raw samples and the contemporaneous conditions or status information.",
+        "Only the smoothed trace."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "It cannot be audited against the original signal.",
+        "The original supports comparisons across transforms and diagnostic hypotheses.",
+        "Smoothing can erase relevant timing."
+      ],
+      "misconception": "Smoothing can erase relevant timing."
+    },
+    {
+      "id": "Atlas-7-04",
+      "lesson": 1,
+      "level": 2,
+      "type": "F",
+      "objective": "Reference bias",
+      "principle": "Reference bias",
+      "prompt": "Three synthetic checks all read 104 units for a known 100-unit reference. What is signed indicated-minus-reference bias in units?",
+      "explanation": "Bias = indicated value − reference value = 104 − 100 = +4 units. Agreement among checks does not eliminate bias.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [],
+      "correct": [
+        4.0
+      ],
+      "feedback": [],
+      "misconception": "The range of repeated readings is zero, which differs from bias."
+    },
+    {
+      "id": "Atlas-7-05",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Test a single depth shift",
+      "principle": "Test a single depth shift",
+      "prompt": "Which marker contradicts a single shift inferred from the first two rows?",
+      "explanation": "A and B are 2 m deeper on repeat. C is 5 m deeper, so a single correction does not fit all rows.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "C.",
+        "A.",
+        "B."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A and B are 2 m deeper on repeat. C is 5 m deeper, so a single correction does not fit all rows.",
+        "Its residual shift agrees with B.",
+        "It independently supports the same 2 m offset as A."
+      ],
+      "misconception": "Its residual shift agrees with B.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Marker",
+          "Main depth (m)",
+          "Repeat depth (m)"
+        ],
+        "rows": [
+          [
+            "A",
+            "700",
+            "702"
+          ],
+          [
+            "B",
+            "710",
+            "712"
+          ],
+          [
+            "C",
+            "730",
+            "735"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-7-06",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Find a shared channel incident",
+      "principle": "Find a shared channel incident",
+      "prompt": "Which event best supports a common recording-path hypothesis?",
+      "explanation": "The simultaneous blank channels and link event support a common interruption, while exact cause remains open.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "R.",
+        "Q.",
+        "P."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Only B changes with normal status.",
+        "The simultaneous blank channels and link event support a common interruption, while exact cause remains open.",
+        "Only one channel changes with normal status."
+      ],
+      "misconception": "Only one channel changes with normal status.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Event",
+          "Channel A",
+          "Channel B",
+          "Surface status"
+        ],
+        "rows": [
+          [
+            "P",
+            "Spike",
+            "Stable",
+            "Normal"
+          ],
+          [
+            "Q",
+            "Blank",
+            "Blank",
+            "Link lost"
+          ],
+          [
+            "R",
+            "Stable",
+            "Spike",
+            "Normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-7-07",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Accuracy versus repeatability",
+      "principle": "Accuracy versus repeatability",
+      "prompt": "Which instrument has the most repeatable but least accurate values for the synthetic reference of 100 units?",
+      "explanation": "It has zero observed spread but a consistent +10 bias, larger than deviations in the other rows.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "A.",
+        "C.",
+        "B."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Its spread is larger and its mean is near reference.",
+        "Its values cluster near reference.",
+        "It has zero observed spread but a consistent +10 bias, larger than deviations in the other rows."
+      ],
+      "misconception": "Its spread is larger and its mean is near reference.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Instrument",
+          "Trial 1",
+          "Trial 2",
+          "Trial 3"
+        ],
+        "rows": [
+          [
+            "A",
+            "95",
+            "100",
+            "104"
+          ],
+          [
+            "B",
+            "110",
+            "110",
+            "110"
+          ],
+          [
+            "C",
+            "100",
+            "101",
+            "100"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-7-08",
+      "lesson": 2,
+      "level": 3,
+      "type": "F",
+      "objective": "Residual after depth matching",
+      "principle": "Residual after depth matching",
+      "prompt": "A documented -1.2 m correction is applied to a repeat marker at 505.9 m. The main marker is 504.1 m. What is corrected repeat minus main in m?",
+      "explanation": "Corrected repeat = 505.9 − 1.2 = 504.7 m. Residual = 504.7 − 504.1 = +0.6 m.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [],
+      "correct": [
+        0.6
+      ],
+      "feedback": [],
+      "misconception": "The applied correction need not remove the entire mismatch."
+    },
+    {
+      "id": "Atlas-7-09",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Discriminate noise from geology",
+      "principle": "Discriminate noise from geology",
+      "prompt": "An isolated spike is absent on repeat, while neighboring geology matches. Which report is most defensible?",
+      "explanation": "Repeat disagreement weakens a fixed bed explanation. It does not establish a root cause.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Interpret the spike as a thin reservoir immediately.",
+        "Flag the isolated spike as nonreproduced, preserve both records and test acquisition-context explanations.",
+        "Delete the original point and report perfect repeatability."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "It lacks independent support.",
+        "Repeat disagreement weakens a fixed bed explanation. It does not establish a root cause.",
+        "This conceals the evidence."
+      ],
+      "misconception": "This conceals the evidence."
+    },
+    {
+      "id": "Atlas-7-10",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "Verification scope",
+      "principle": "Verification scope",
+      "prompt": "A tool passes a single reference point but disagrees systematically only at large responses. What follow-up best tests the issue?",
+      "explanation": "A one-point agreement can coexist with a slope or nonlinear error.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Accept the full range after one check.",
+        "Shift depths to align amplitudes.",
+        "Review calibration and response across the relevant range through an authorized check."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "One point does not establish the response function.",
+        "This confuses measurement axes.",
+        "A one-point agreement can coexist with a slope or nonlinear error."
+      ],
+      "misconception": "One point does not establish the response function."
+    },
+    {
+      "id": "Atlas-7-11",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Detect ambiguous matches",
+      "principle": "Detect ambiguous matches",
+      "prompt": "Two equally spaced peaks can be matched by more than one shift. What breaks the ambiguity?",
+      "explanation": "Repeated shapes can align at the wrong offset. An independent anchor constrains possible matches.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "An independently identified marker or datum within the relevant interval.",
+        "Choose the smallest shift without recording assumptions.",
+        "Average the shifts."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Repeated shapes can align at the wrong offset. An independent anchor constrains possible matches.",
+        "A small shift is not evidence of correctness.",
+        "The average may match neither feature."
+      ],
+      "misconception": "A small shift is not evidence of correctness."
+    },
+    {
+      "id": "Atlas-7-12",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Fault isolation with operational constraints",
+      "principle": "Fault isolation with operational constraints",
+      "prompt": "A channel becomes noisy only in widened hole. No authorized rerun is available. How should the deliverable qualify this interval?",
+      "explanation": "A condition-dependent artefact is plausible. Limited access means the cause and inference should remain qualified.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Apply an invented correction.",
+        "Document the caliper association, retain raw data and give conclusions that remain valid without the suspect channel.",
+        "Mark the sensor definitively broken."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Correction needs a validated response model.",
+        "A condition-dependent artefact is plausible. Limited access means the cause and inference should remain qualified.",
+        "The condition dependence provides another explanation."
+      ],
+      "misconception": "The condition dependence provides another explanation."
+    },
+    {
+      "id": "Atlas-7-13",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Traceability of edits",
+      "principle": "Traceability of edits",
+      "prompt": "A correction improves one interval and worsens the rest. The client asks for a single clean curve. What is defensible?",
+      "explanation": "A local improvement does not justify a global correction. Traceability protects downstream use.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Release only the adjusted curve.",
+        "Choose the prettiest curve as the final result.",
+        "Retain the originals and issue a versioned interpretation with applicable intervals and remaining mismatch."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The processing and affected intervals disappear from the audit trail.",
+        "Appearance does not demonstrate validity.",
+        "A local improvement does not justify a global correction. Traceability protects downstream use."
+      ],
+      "misconception": "The processing and affected intervals disappear from the audit trail."
+    },
+    {
+      "id": "Atlas-7-14",
+      "lesson": 1,
+      "level": 2,
+      "type": "H",
+      "objective": "Recognize an intermittent symptom",
+      "principle": "Recognize an intermittent symptom",
+      "prompt": "Which pattern suggests a shared acquisition interruption?",
+      "explanation": "Simultaneous channel loss tied to link status is stronger evidence for a common path than two independent detector faults.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Both downhole traces disappear together and the link-status log changes while depth remains active.",
+        "Depth goes missing first.",
+        "The formations repeat periodically."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Simultaneous channel loss tied to link status is stronger evidence for a common path than two independent detector faults.",
+        "Depth is reported as active.",
+        "The records point to a time-linked acquisition event."
+      ],
+      "misconception": "Depth is reported as active.",
+      "case": "7-14"
+    },
+    {
+      "id": "Atlas-7-15",
+      "lesson": 3,
+      "level": 3,
+      "type": "H",
+      "objective": "Bound the fault inference",
+      "principle": "Bound the fault inference",
+      "prompt": "Which statement correctly separates diagnosis from observation?",
+      "explanation": "Timing narrows hypotheses without identifying a failed part.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Both sensors need recalibration.",
+        "The records support a shared interruption, but segments of the signal path still need authorized isolation.",
+        "The cable head has failed."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Loss of data alone does not diagnose calibration.",
+        "Timing narrows hypotheses without identifying a failed part.",
+        "A common symptom cannot locate one part definitively."
+      ],
+      "misconception": "A common symptom cannot locate one part definitively.",
+      "case": "7-14"
+    },
+    {
+      "id": "Atlas-7-16",
+      "lesson": 1,
+      "level": 4,
+      "type": "H",
+      "objective": "Choose diagnostic records",
+      "principle": "Choose diagnostic records",
+      "prompt": "What should be preserved for an authorized technical review?",
+      "explanation": "Aligned records let the reviewer test common power, communication and processing explanations.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Only an interpolated deliverable.",
+        "Only the serial number of the noisier detector.",
+        "Unprocessed channels, communication and surface status, tool identities, timestamps, depth tags and operating context."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Interpolation conceals interruption timing.",
+        "One identity does not connect shared events.",
+        "Aligned records let the reviewer test common power, communication and processing explanations."
+      ],
+      "misconception": "Interpolation conceals interruption timing.",
+      "case": "7-14"
+    },
+    {
+      "id": "Atlas-7-17",
+      "lesson": 3,
+      "level": 5,
+      "type": "H",
+      "objective": "Escalate reliability and exposure",
+      "principle": "Escalate reliability and exposure",
+      "prompt": "The fault repeats and a separate cable-path concern is raised. What is the defensible sequence?",
+      "explanation": "Safety ownership comes before fault isolation. A transparent handover distinguishes missing data and unresolved cause.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Pause and escalate the exposure first, then request authorized diagnostic review and tell the client which intervals are affected.",
+        "Cycle equipment immediately to recover the trace.",
+        "Assign a cable failure and deliver the filled gaps as measured."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Safety ownership comes before fault isolation. A transparent handover distinguishes missing data and unresolved cause.",
+        "It leaves the exposure unresolved and may destroy diagnostic context.",
+        "Neither the cause nor the interpolated samples are verified."
+      ],
+      "misconception": "It leaves the exposure unresolved and may destroy diagnostic context.",
+      "case": "7-14"
+    },
+    {
+      "id": "Atlas-7-18",
+      "lesson": 2,
+      "level": 2,
+      "type": "H",
+      "objective": "Estimate a repeat correction",
+      "principle": "Estimate a repeat correction",
+      "prompt": "Using the two feature peaks in the plot, what correction should be added to repeat depths?",
+      "explanation": "Each repeat peak is 2 m deeper than its main-pass match. Add a negative correction.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "0 m.",
+        "−2 m.",
+        "+2 m."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The marker depths differ before correction.",
+        "Each repeat peak is 2 m deeper than its main-pass match. Add a negative correction.",
+        "This increases the mismatch."
+      ],
+      "misconception": "This increases the mismatch.",
+      "case": "7-18"
+    },
+    {
+      "id": "Atlas-7-19",
+      "lesson": 2,
+      "level": 3,
+      "type": "H",
+      "objective": "Compare repeatability and reference",
+      "principle": "Compare repeatability and reference",
+      "prompt": "After the correction, what does the agreement of the shapes demonstrate?",
+      "explanation": "Repeatability describes consistency, separate from absolute calibration.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "The measurement has proven absolute accuracy.",
+        "The formation is proven oil-bearing.",
+        "The two passes reproduce this pattern at matched depths within the illustrated interval."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Both traces may share the same bias.",
+        "The curves provide no such direct fluid identification.",
+        "Repeatability describes consistency, separate from absolute calibration."
+      ],
+      "misconception": "Both traces may share the same bias.",
+      "case": "7-18"
+    },
+    {
+      "id": "Atlas-7-20",
+      "lesson": 1,
+      "level": 4,
+      "type": "H",
+      "objective": "Account for common bias",
+      "principle": "Account for common bias",
+      "prompt": "A reference check later reads 105 units against a known 100. How does it affect the interpretation?",
+      "explanation": "The repeat can match while both absolute values share bias. Treat reference accuracy as a separate check.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [
+        "Report the shape match and the separate +5-unit reference discrepancy.",
+        "Reject the evidence of a depth offset.",
+        "Subtract 5 m from the repeat depth."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The repeat can match while both absolute values share bias. Treat reference accuracy as a separate check.",
+        "An amplitude discrepancy does not remove the depth relation.",
+        "The reference discrepancy concerns response units."
+      ],
+      "misconception": "An amplitude discrepancy does not remove the depth relation.",
+      "case": "7-18"
+    },
+    {
+      "id": "Atlas-7-21",
+      "lesson": 3,
+      "level": 5,
+      "type": "H",
+      "objective": "Release a traceable correction",
+      "principle": "Release a traceable correction",
+      "prompt": "Which record should be provided to the interpretation team?",
+      "explanation": "The team needs the original and adjusted data, with scope and residual uncertainty, to audit the decision.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        }
+      ],
+      "options": [
+        "Apply the same correction to every other run automatically.",
+        "Original passes, the documented correction and marker basis, the reference discrepancy, and the limits on use.",
+        "Only the perfectly overlapped repeat image."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Other runs need their own depth evidence.",
+        "The team needs the original and adjusted data, with scope and residual uncertainty, to audit the decision.",
+        "It obscures the initial depth assignment and reference issue."
+      ],
+      "misconception": "It obscures the initial depth assignment and reference issue.",
+      "case": "7-18"
+    },
+    {
+      "id": "Atlas-7-S1",
+      "lesson": 2,
+      "level": 4,
+      "type": "C",
+      "objective": "Depth matching assumptions",
+      "prompt": "Classify these statements about aligning two traces.",
+      "options": [
+        "A constant shift is supported if several independent markers have the same difference within uncertainty.",
+        "Matching shapes guarantees amplitude calibration.",
+        "A shift should be documented with marker evidence.",
+        "Matching one of several similar peaks identifies a unique shift."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Multiple matching differences support a common offset.",
+        "A shared instrument bias may remain.",
+        "This makes the transformation auditable.",
+        "Repeating patterns can admit multiple plausible matches."
+      ],
+      "explanation": "Multiple matching differences support a common offset. A shared instrument bias may remain. This makes the transformation auditable. Repeating patterns can admit multiple plausible matches.",
+      "principle": "Depth matching assumptions",
+      "misconception": "A shared instrument bias may remain.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-7-S2",
+      "lesson": 1,
+      "level": 4,
+      "type": "D",
+      "objective": "Repeatability versus accuracy",
+      "prompt": "Assertion: Repeated readings on a stable reference prove absolute accuracy. Reason: A stable offset can recur on every measurement.",
+      "options": [
+        "Both true and the reason explains the assertion.",
+        "Both true and the reason does not explain the assertion.",
+        "Assertion true and reason false.",
+        "Assertion false and reason true.",
+        "Both false."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "This classification disagrees with the scenario because one statement is false and the reason does not explain the assertion.",
+        "This classification disagrees with the scenario because one statement is false and the reason does not explain the assertion.",
+        "This classification disagrees with the scenario because one statement is false and the reason does not explain the assertion.",
+        "The assertion is false because repeatability is compatible with bias. The reason is true.",
+        "This classification disagrees with the scenario because one statement is false and the reason does not explain the assertion."
+      ],
+      "explanation": "The assertion is false because repeatability is compatible with bias. The reason is true.",
+      "principle": "Repeatability versus accuracy",
+      "misconception": "This classification disagrees with the scenario because one statement is false and the reason does not explain the assertion.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-7-24",
+      "lesson": 1,
+      "level": 4,
+      "type": "F",
+      "objective": "Compare conservative uncertainty bounds",
+      "principle": "Compare conservative uncertainty bounds",
+      "prompt": "Two hypothetical depth readings are 120.0 m and 120.6 m. Each has an independent allowable absolute error of up to 0.2 m. What is the largest possible difference second minus first in m?",
+      "explanation": "Largest second value is 120.8 m and smallest first value is 119.8 m. Subtract to get 1.0 m. This is a worst-case bound, with no probability claim.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, log header and calibration records"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Repeat Sections, p. 11-9 (historical example)"
+        }
+      ],
+      "options": [],
+      "correct": [
+        1.0
+      ],
+      "feedback": [],
+      "misconception": "The nominal 0.6 m difference omits both possible errors."
+    }
+  ],
+  "cases": [
+    {
+      "id": "7-14",
+      "title": "Willow-14 · Intermittent acquisition",
+      "background": "The client needs two matched traces, but brief gaps recur. The crew has time-tagged data and surface status. The root cause is unknown.",
+      "limits": "A time correlation can narrow the diagnostic search. A field engineer retains original records, communicates coverage limits and escalates diagnosis through authorized channels.",
+      "table": {
+        "caption": "Synthetic observations for this case",
+        "headers": [
+          "Time (s)",
+          "Downhole A",
+          "Downhole B",
+          "Depth tag",
+          "Link"
+        ],
+        "rows": [
+          [
+            "120",
+            "Present",
+            "Present",
+            "Active",
+            "Normal"
+          ],
+          [
+            "123",
+            "Blank",
+            "Blank",
+            "Active",
+            "Lost"
+          ],
+          [
+            "127",
+            "Present",
+            "Present",
+            "Active",
+            "Normal"
+          ],
+          [
+            "148",
+            "Blank",
+            "Blank",
+            "Active",
+            "Lost"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7-18",
+      "title": "Orchid-21 · Repeat pass quality",
+      "background": "Two gamma passes cover the same synthetic interval. The goal is to resolve alignment before using the values. Curve shape and absolute reference response require separate checks.",
+      "limits": "A field engineer documents raw records, assumptions and corrections. The simplified plot omits statistical noise and says nothing about fluid identity.",
+      "visual": {
+        "path": "assets/journey-7/orchid-repeat.svg",
+        "alt": "Main gamma peaks at 1003 and 1007 m. Repeat peaks at 1005 and 1009 m.",
+        "caption": "Synthetic gamma repeat. Depth increases downward in metres. Horizontal scale is gamma response in API units."
+      }
+    }
+  ]
+}

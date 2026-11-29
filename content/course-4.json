@@ -1,0 +1,1201 @@
+{
+  "lessons": [
+    {
+      "title": "Reading natural signals",
+      "problem": "Our imagined well crosses a change in rock. Can two passive sensors help the team locate the boundary?",
+      "sections": [
+        {
+          "title": "Read a log track",
+          "text": "A log places **depth on the vertical axis**, usually increasing downward. The horizontal scale belongs to the particular curve. A rightward turn has meaning only after you read its name, units and scale. Two curves can change at the same depth while responding to different physics."
+        },
+        {
+          "title": "Gamma ray",
+          "text": "A detector counts **naturally emitted gamma radiation**. Potassium, uranium and thorium contribute to the signal. Clay-rich beds often give a stronger response than nearby clean quartz sand. Potassium-bearing feldspar can also raise the signal in sandstone. Agreement with local reference beds helps a geologist interpret the curve."
+        },
+        {
+          "title": "Spontaneous potential",
+          "text": "**Spontaneous potential (SP)** is a voltage measured between a downhole electrode and a surface reference. In a suitable open hole with conductive mud, differences in salinity between mud filtrate and formation water can drive an electrochemical signal. The curve can depart from its local shale baseline across a permeable bed. Small salinity contrast can leave even a permeable bed with little deflection."
+        }
+      ],
+      "example": "In a synthetic interval, gamma falls and SP departs from its nearby baseline. A possible bed boundary is worth correlating with another trace. These observations alone cannot identify oil, or give a numerical permeability.",
+      "takeaway": "Depth aligns the observations. The sensor physics determines which interpretations are defensible.",
+      "checkpoint": "Could a gamma peak occur in sandstone? What would help test the rock interpretation?",
+      "answer": "Yes. Potassium-bearing minerals can elevate gamma activity. Compare local geology, cuttings or other independent rock indicators.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        },
+        {
+          "source": "GW",
+          "section": "§3.4.1, Gamma Logs"
+        }
+      ],
+      "visual": "assets/journey-4/natural-signals.svg",
+      "caption": "Original schematic of two synthetic tracks. Depth increases downward. Each track has its own scale, and both trace shapes are illustrative."
+    },
+    {
+      "title": "Following electrical current",
+      "problem": "The team sees a resistive interval. How could its fluid, grains and near-well environment all affect that reading?",
+      "sections": [
+        {
+          "title": "Conduction through the rock",
+          "text": "**Resistivity** describes how strongly a material opposes electric current, in ohm-metres (Ω·m). In many clean reservoir rocks, dissolved ions in connected water carry much of the current. Salinity, pore connectivity and water content can all change the response. Clay minerals can contribute conductivity and complicate a clean-rock interpretation."
+        },
+        {
+          "title": "Two ways to sense the response",
+          "text": "Electrode tools **apply current and measure voltage** using electrical contact through conductive borehole fluid. Induction tools use a changing magnetic field to induce currents in the formation and sense their response. Mud type therefore matters when a field engineer reviews whether a measurement suits the well."
+        },
+        {
+          "title": "A volume around the tool",
+          "text": "**Drilling fluid filtrate** can enter permeable rock near the wall and change the fluid composition there. Shallow and deeper readings weight overlapping volumes differently. Their separation can be consistent with invasion, but hole shape and nearby beds can contribute. A deep-reading channel still averages over a finite region."
+        }
+      ],
+      "example": "Consider two synthetic clean sands with similar porosity. One holds salty water and the other holds fresher water. The freshwater sand can appear more resistive even when both contain only water. Check formation-water properties before assigning a fluid type.",
+      "takeaway": "Begin with the path available to current, then consider the volume sampled and other evidence.",
+      "checkpoint": "In oil-based mud, which measurement principle can work without galvanic contact through the mud?",
+      "answer": "Induction uses electromagnetic coupling. Suitability for a particular well still depends on the tool and formation conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool and the environment of measurement"
+        }
+      ],
+      "visual": "assets/journey-4/resistivity-volumes.svg",
+      "caption": "Original radial section. The two footprints show relative sensitivity to the invaded and outer formation. Real tools have distributed sensitivity."
+    },
+    {
+      "title": "Three routes to a pore-space estimate",
+      "problem": "If a tool never counts the pores, why do three different logs appear under the heading “porosity”?",
+      "sections": [
+        {
+          "title": "Density and electron scattering",
+          "text": "A conventional density tool directs gamma radiation into the formation and **detects scattered radiation**. Its response depends on electron density, which calibration relates to bulk density. A porosity estimate needs a matrix density and a pore-fluid density. An incorrect mineral or fluid assumption changes the estimate."
+        },
+        {
+          "title": "Neutrons and hydrogen",
+          "text": "Fast neutrons lose energy efficiently in collisions with **hydrogen nuclei**. A neutron tool detects the response after interactions in rock and fluid. Its calibrated porosity scale assumes a reference rock and fluid. Bound water in clay adds hydrogen and gas often contributes less hydrogen per unit pore volume than liquid."
+        },
+        {
+          "title": "Sonic transit time",
+          "text": "A transmitter launches an acoustic pulse. Two receivers pick the **arrival of the same formation wave**. Slowness \\(s=\\Delta t/L\\), where Δt is the difference in arrival times in microseconds and L is receiver spacing in metres along the tool. The result in µs/m is travel time per metre. Estimating porosity from slowness adds assumptions about matrix, fluid and rock framework."
+        }
+      ],
+      "example": "Synthetic example: a wave reaches two receivers 1.5 m apart with a 300 µs arrival-time difference. Dividing 300 µs by 1.5 m gives 200 µs/m. This describes acoustic travel time per metre under the simplified geometry. A numerical porosity requires a separate rock model.",
+      "takeaway": "Each estimate carries a different set of assumptions. Disagreement gives the interpreter a question to investigate.",
+      "checkpoint": "Why could a clay-rich interval produce high apparent neutron porosity?",
+      "answer": "Water bound to clay contributes hydrogen to the detector response. The response alone does not establish an equivalent volume of connected, movable fluid.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "visual": "assets/journey-4/porosity-sensors.svg",
+      "caption": "Original comparison of the gamma-scattering, neutron and acoustic measurement paths. Each path constrains a different physical property."
+    },
+    {
+      "title": "Checking the borehole with a caliper",
+      "problem": "One density reading suggests extra pore space exactly where hole size changes. Should the team trust it?",
+      "sections": [
+        {
+          "title": "Measure the opening",
+          "text": "A **mechanical caliper** extends one or more arms against the wall. The arm position gives one or more borehole diameters. Plotting the response beside the nominal bit diameter reveals intervals that may be enlarged or narrowed. A single diameter cannot fully describe an irregular cross-section."
+        },
+        {
+          "title": "Connect geometry to response",
+          "text": "A pad-type density measurement depends on **good coupling to the rock**. A rough wall or washout can leave mud between the pad and formation. The reading then includes a different material in its sensitive volume. The direction and size of bias depend on conditions and the tool."
+        },
+        {
+          "title": "Build an observation chain",
+          "text": "Record the **enlarged diameter at its measured depth**. Check available density quality indicators and compare an independent curve. State which interval carries reduced confidence and why. A correction must be appropriate for the actual tool and conditions."
+        }
+      ],
+      "example": "In a synthetic interval the bit diameter is 0.22 m and one caliper reads 0.28 m. The measured diameter exceeds the nominal diameter by 0.06 m. This flags a possible geometry problem for a contact-dependent measurement. It does not locate the wall relative to each pad.",
+      "takeaway": "A simple geometry trace can change the confidence attached to an elaborate interpretation. This becomes an equipment and communication question for the field crew.",
+      "checkpoint": "Can you halve the excess diameter and call that number the pad standoff?",
+      "answer": "Only a concentric circular model would support that geometry. A caliper does not reveal pad position, hole shape or local contact by itself.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "visual": "assets/journey-4/caliper-contact.svg",
+      "caption": "Original schematic comparing gauge hole with an irregular enlargement. The caliper spans the opening while a density pad samples near one wall."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J4-01",
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Identify the quantity behind a gamma trace.",
+      "prompt": "What is the direct physical signal in a conventional natural gamma log?",
+      "options": [
+        "Radiation emitted naturally by materials around the detector",
+        "A voltage between two electrodes",
+        "Arrival time of an acoustic wave",
+        "Concentration of oil in pore fluid",
+        "Weight of clay per unit rock volume"
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Correct. Counts reflect detected radiation.",
+        "This describes SP if the potential occurs naturally.",
+        "This is an acoustic measurement.",
+        "Fluid type requires interpretation.",
+        "Clay abundance is an interpretation with mineralogical assumptions."
+      ],
+      "explanation": "Start from detector response before naming a rock.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        }
+      ]
+    },
+    {
+      "id": "J4-02",
+      "lesson": 1,
+      "type": "D",
+      "level": 3,
+      "objective": "Relate spontaneous potential to conditions.",
+      "prompt": "Assertion: A weak SP deflection can occur in a permeable bed. Reason: Similar mud-filtrate and formation-water salinities can weaken the electrochemical signal.",
+      "options": [
+        "Both statements are true and the reason explains the assertion.",
+        "Both statements are true and the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Correct. Modest salinity contrast can produce a small signal.",
+        "The reason supplies a mechanism for the weak signal.",
+        "The salinity contrast does influence the electrochemical component.",
+        "Permeability alone does not set SP amplitude.",
+        "Both the observation and proposed mechanism are plausible."
+      ],
+      "explanation": "An SP curve responds to electrical potential. Its amplitude depends on the conditions that generate the potential.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        }
+      ]
+    },
+    {
+      "id": "J4-03",
+      "lesson": 2,
+      "type": "B",
+      "level": 3,
+      "objective": "Recognize alternative causes of elevated resistivity.",
+      "prompt": "With comparable mineralogy, which changes can increase resistivity in a clean water-wet sandstone?",
+      "options": [
+        "Lower the ion concentration of the formation water.",
+        "Replace part of the connected brine with hydrocarbon.",
+        "Increase the ion concentration of the connected brine.",
+        "Add a more conductive pathway between otherwise identical electrodes."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": [
+        "Fresher water usually conducts less well.",
+        "Hydrocarbon can reduce the connected conductive water volume.",
+        "More dissolved ions generally improve conductivity under these assumptions.",
+        "An added conductive path eases current flow."
+      ],
+      "explanation": "A resistive sand can owe its response to more than one cause. Check independent fluid and rock information.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        }
+      ]
+    },
+    {
+      "id": "J4-04",
+      "lesson": 2,
+      "type": "E",
+      "level": 4,
+      "objective": "Choose a defensible investigation of curve separation.",
+      "prompt": "Deep and shallow resistivity separate where caliper also indicates enlargement. Which reasoning uses both observations?",
+      "options": [
+        "Treat separation as proof of radial invasion.",
+        "Check borehole influence, invasion plausibility and nearby beds before assigning a cause.",
+        "Discard the deeper curve because it measures only borehole fluid.",
+        "Convert separation directly into oil saturation."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Invasion is plausible but the hole condition supplies an alternative.",
+        "Correct. Compare competing effects on the different sampled volumes.",
+        "A deeper channel responds to a volume of formation.",
+        "Saturation needs an appropriate rock and fluid model."
+      ],
+      "explanation": "Multiple observations constrain explanations. Separation alone cannot select a unique physical cause.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        }
+      ]
+    },
+    {
+      "id": "J4-05",
+      "lesson": 3,
+      "type": "C",
+      "level": 2,
+      "objective": "Distinguish porosity-tool responses.",
+      "prompt": "Classify these statements about density, neutron and sonic measurements.",
+      "options": [
+        "A density measurement can be affected by poor pad contact.",
+        "Hydrogen in bound water can affect a neutron response.",
+        "Sonic slowness alone determines a unique porosity in every rock.",
+        "Every neutron response counts connected pores directly."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": [
+        "True. A gap changes which materials enter the sensitive volume.",
+        "True. The detector responds to neutron interactions involving hydrogen.",
+        "False. Rock framework, fluid and matrix influence the relation.",
+        "False. Connectivity is not measured by counting pores."
+      ],
+      "explanation": "Separate the recorded response from the assumptions used to calculate porosity.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ]
+    },
+    {
+      "id": "J4-06",
+      "lesson": 3,
+      "type": "F",
+      "level": 2,
+      "objective": "Calculate slowness with consistent units.",
+      "prompt": "A synthetic sonic tool records the same arrival 240 µs later at the second receiver. Receiver spacing is 1.2 m. Enter the slowness in µs/m.",
+      "options": [],
+      "correct": [
+        200
+      ],
+      "feedback": [],
+      "explanation": "Identify Δt = 240 µs and L = 1.2 m. Divide Δt by L: 240 / 1.2 = 200 µs/m. This is time per metre. It describes this wave arrival under the simplified geometry.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        }
+      ]
+    },
+    {
+      "id": "J4-07",
+      "lesson": 4,
+      "type": "A",
+      "level": 2,
+      "objective": "Interpret caliper enlargement.",
+      "prompt": "A single caliper diameter is larger than the nominal bit size. Which conclusion does that observation support?",
+      "options": [
+        "All pores in the interval are connected.",
+        "Every density pad lost contact.",
+        "The hole is enlarged in the measured direction.",
+        "The interval contains a measured volume of oil.",
+        "The hole is circular and symmetric."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The caliper measures geometry at the borehole scale.",
+        "Pad contact needs additional evidence.",
+        "Correct. The measured span exceeds the bit reference.",
+        "A diameter does not identify pore fluid.",
+        "A single span cannot establish cross-sectional shape."
+      ],
+      "explanation": "Compare the measured span with bit diameter while retaining the direction and limits of the measurement.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        }
+      ]
+    },
+    {
+      "id": "J4-08",
+      "lesson": 4,
+      "type": "G",
+      "level": 4,
+      "objective": "Communicate uncertainty in a density estimate.",
+      "prompt": "A low bulk-density reading coincides with washout. A colleague proposes reporting a high-porosity zone immediately. Which response best serves the interpretation?",
+      "options": [
+        "Approve the value because density and porosity are interchangeable.",
+        "Delete the interval and leave no explanation.",
+        "Flag the depth interval, inspect density quality indicators and compare independent evidence before estimating porosity.",
+        "Raise neutron porosity by the measured diameter increase."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Porosity requires matrix and fluid assumptions, plus a reliable density response.",
+        "The observation and limitation should remain traceable.",
+        "Correct. This preserves the data and tests the environmental explanation.",
+        "Diameter and porosity have different dimensions and require tool-specific treatment."
+      ],
+      "explanation": "A damaged measurement environment can imitate a rock-property change. Report the evidence and its limits.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-4-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Gamma sources",
+      "principle": "Gamma sources",
+      "prompt": "A detector is logging natural gamma in an unaltered hole. What creates the observed signal?",
+      "explanation": "The tool counts emitted radiation. Mineral composition influences the rate.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        },
+        {
+          "source": "GW",
+          "section": "§3.4.1, Gamma Logs"
+        }
+      ],
+      "options": [
+        "Gamma scattering from the tool source.",
+        "Voltage between electrodes.",
+        "Naturally occurring radioactive material in formations around the borehole."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That is the density measurement principle.",
+        "That describes SP.",
+        "The tool counts emitted radiation. Mineral composition influences the rate."
+      ],
+      "misconception": "That is the density measurement principle."
+    },
+    {
+      "id": "Atlas-4-02",
+      "lesson": 2,
+      "level": 1,
+      "type": "E",
+      "objective": "Induction versus electrode methods",
+      "principle": "Induction versus electrode methods",
+      "prompt": "Which distinction is most useful when considering electrical coupling to the formation?",
+      "explanation": "The tool principles interact differently with borehole fluid conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool and the environment of measurement"
+        }
+      ],
+      "options": [
+        "Induction uses electromagnetic coupling while electrode tools depend on current conduction through suitable contact paths.",
+        "Induction measures only gamma rays.",
+        "All resistivity tools require the same fluid properties."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The tool principles interact differently with borehole fluid conditions.",
+        "Induction responds to electrical conductivity.",
+        "The coupling mechanisms differ."
+      ],
+      "misconception": "Induction responds to electrical conductivity."
+    },
+    {
+      "id": "Atlas-4-03",
+      "lesson": 3,
+      "level": 1,
+      "type": "E",
+      "objective": "Log quantities",
+      "principle": "Log quantities",
+      "prompt": "What does a larger acoustic slowness imply for the same tracked wave type?",
+      "explanation": "Slowness is the reciprocal of velocity in compatible units.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [
+        "Greater pore volume directly.",
+        "Longer travel time per unit distance.",
+        "Greater wave speed."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Porosity inference depends on rock and fluid assumptions.",
+        "Slowness is the reciprocal of velocity in compatible units.",
+        "Greater speed means smaller slowness."
+      ],
+      "misconception": "Greater speed means smaller slowness."
+    },
+    {
+      "id": "Atlas-4-04",
+      "lesson": 1,
+      "level": 2,
+      "type": "E",
+      "objective": "Weak SP contrast",
+      "principle": "Weak SP contrast",
+      "prompt": "Two beds have similar mud-filtrate and formation-water salinity. What limits a conventional SP bed pick?",
+      "explanation": "The SP response depends partly on fluid chemistry as well as bed and borehole conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        },
+        {
+          "source": "GW",
+          "section": "§3.4.1, Gamma Logs"
+        }
+      ],
+      "options": [
+        "Low gamma above the bed prevents SP.",
+        "Permeability must be zero.",
+        "The electrochemical contrast may be too weak to make a clear deflection."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Gamma is a separate response.",
+        "Weak SP has several explanations.",
+        "The SP response depends partly on fluid chemistry as well as bed and borehole conditions."
+      ],
+      "misconception": "Gamma is a separate response."
+    },
+    {
+      "id": "Atlas-4-05",
+      "lesson": 3,
+      "level": 2,
+      "type": "F",
+      "objective": "Sonic slowness comparison",
+      "principle": "Sonic slowness comparison",
+      "prompt": "In a synthetic receiver test, a tracked arrival takes 150 µs over 0.75 m. What is velocity in m/s?",
+      "explanation": "Convert 150 µs to 0.000150 s. Velocity = 0.75 m ÷ 0.000150 s = 5000 m/s.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [],
+      "correct": [
+        5000.0
+      ],
+      "feedback": [],
+      "misconception": "Dividing time by distance gives slowness rather than speed."
+    },
+    {
+      "id": "Atlas-4-06",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Compare bed markers",
+      "principle": "Compare bed markers",
+      "prompt": "Which marker repeats in both curves and is a stronger correlation candidate?",
+      "explanation": "Gamma falls and SP leaves baseline there. At 1026 m only gamma clearly changes.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        },
+        {
+          "source": "GW",
+          "section": "§3.4.1, Gamma Logs"
+        }
+      ],
+      "options": [
+        "Near 1020 m.",
+        "The transition near 1022 m.",
+        "The transition near 1026 m."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The listed row provides no joint transition before that depth.",
+        "Gamma falls and SP leaves baseline there. At 1026 m only gamma clearly changes.",
+        "SP barely changes there."
+      ],
+      "misconception": "SP barely changes there.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Depth (m)",
+          "Gamma (API)",
+          "SP relative to shale (mV)"
+        ],
+        "rows": [
+          [
+            "1020",
+            "110",
+            "0"
+          ],
+          [
+            "1022",
+            "45",
+            "-25"
+          ],
+          [
+            "1024",
+            "49",
+            "-24"
+          ],
+          [
+            "1026",
+            "108",
+            "-24"
+          ],
+          [
+            "1028",
+            "110",
+            "-1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-4-07",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Resistivity separation",
+      "principle": "Resistivity separation",
+      "prompt": "Which interval should be examined first for invasion or other radial sensitivity effects?",
+      "explanation": "There is substantial shallow–deep separation. It gives a diagnostic lead rather than a fluid identification.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool and the environment of measurement"
+        }
+      ],
+      "options": [
+        "N.",
+        "L.",
+        "M."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Its estimates are nearly equal.",
+        "The listed measurements coincide.",
+        "There is substantial shallow–deep separation. It gives a diagnostic lead rather than a fluid identification."
+      ],
+      "misconception": "Its estimates are nearly equal.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Zone",
+          "Shallow (ohm-m)",
+          "Deep (ohm-m)"
+        ],
+        "rows": [
+          [
+            "L",
+            "5",
+            "5"
+          ],
+          [
+            "M",
+            "4",
+            "22"
+          ],
+          [
+            "N",
+            "17",
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-4-08",
+      "lesson": 4,
+      "level": 3,
+      "type": "G",
+      "objective": "Check density contact",
+      "principle": "Check density contact",
+      "prompt": "Which interval most warrants qualifying pad-density data for possible loss of contact?",
+      "explanation": "A widened hole and an erratic pad response form a plausible contact-related pattern.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "options": [
+        "Q.",
+        "P.",
+        "R."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A widened hole and an erratic pad response form a plausible contact-related pattern.",
+        "The hole is close to nominal and the response is stable.",
+        "Nominal diameter alone does not identify an issue here."
+      ],
+      "misconception": "The hole is close to nominal and the response is stable.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Zone",
+          "Nominal hole (in)",
+          "Caliper (in)",
+          "Density response"
+        ],
+        "rows": [
+          [
+            "P",
+            "8.5",
+            "8.6",
+            "Stable"
+          ],
+          [
+            "Q",
+            "8.5",
+            "12.8",
+            "Erratic"
+          ],
+          [
+            "R",
+            "8.5",
+            "8.5",
+            "Stable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-4-09",
+      "lesson": 3,
+      "level": 3,
+      "type": "E",
+      "objective": "Hydrogen and neutron response",
+      "principle": "Hydrogen and neutron response",
+      "prompt": "Why might a clay-rich water-bearing interval give a misleading neutron porosity if read as clean sandstone?",
+      "explanation": "The response reflects hydrogen across several environments. Lithology assumptions affect conversion to porosity.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [
+        "High clay content removes all hydrogen.",
+        "Clay-bound water contributes hydrogen and can raise apparent porosity on a clean-rock scale.",
+        "Neutron tools detect only free formation water."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Clay-bearing formations commonly retain bound water.",
+        "The response reflects hydrogen across several environments. Lithology assumptions affect conversion to porosity.",
+        "Bound water can contribute hydrogen too."
+      ],
+      "misconception": "Bound water can contribute hydrogen too."
+    },
+    {
+      "id": "Atlas-4-10",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Thin bed and surrounding formations",
+      "principle": "Thin bed and surrounding formations",
+      "prompt": "Deep and shallow resistivity disagree in a thin resistive bed bounded by conductive shale. What information best tests a shoulder-bed explanation?",
+      "explanation": "Each reading is influenced by a volume, so conductive neighbors can reduce apparent bed response.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.1–4.2.6, resistivity, electrode tools, induction and investigation depth"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool and the environment of measurement"
+        }
+      ],
+      "options": [
+        "Choose the largest curve as true resistivity.",
+        "Average the curves without a model.",
+        "Bed thickness relative to vertical resolution and predicted response including adjacent beds."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Its investigation depth does not remove vertical averaging.",
+        "A weighted response is not corrected by an arbitrary mean.",
+        "Each reading is influenced by a volume, so conductive neighbors can reduce apparent bed response."
+      ],
+      "misconception": "Its investigation depth does not remove vertical averaging."
+    },
+    {
+      "id": "Atlas-4-11",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Density-neutron ambiguity",
+      "principle": "Density-neutron ambiguity",
+      "prompt": "A neutron-density separation is observed in a clean interval. Which next check is most defensible before identifying gas?",
+      "explanation": "Gas is a candidate explanation. Borehole effects and wrong scales can also create misleading separation.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [
+        "Check scaling, lithology, caliper and contact, then compare independent fluid evidence.",
+        "Use separation alone as a gas flag with certainty.",
+        "Treat neutron and density as independent direct gas assays."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Gas is a candidate explanation. Borehole effects and wrong scales can also create misleading separation.",
+        "The sign depends on assumptions and sensor conditions.",
+        "Both measure different proxies rather than fluid identity directly."
+      ],
+      "misconception": "The sign depends on assumptions and sensor conditions."
+    },
+    {
+      "id": "Atlas-4-12",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Matrix assumptions",
+      "principle": "Matrix assumptions",
+      "prompt": "A density curve is stable but mineral evidence shifts from sandstone to limestone. Why revisit a single density-porosity transform?",
+      "explanation": "The same bulk density can represent different porosities in different matrices.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [
+        "Only caliper enters a density transform.",
+        "The assumed solid matrix density changes the conversion between bulk density and pore fraction.",
+        "Bulk density records always change when the interpretation changes."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Matrix and fluid densities are also needed.",
+        "The same bulk density can represent different porosities in different matrices.",
+        "The measured response remains the same."
+      ],
+      "misconception": "The measured response remains the same."
+    },
+    {
+      "id": "Atlas-4-13",
+      "lesson": 4,
+      "level": 4,
+      "type": "E",
+      "objective": "Caliper sampling geometry",
+      "principle": "Caliper sampling geometry",
+      "prompt": "A single orientation reads near gauge while an independent multi-arm image suggests elongation. How can both be valid?",
+      "explanation": "A diameter estimate samples geometry along its measurement direction.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "options": [
+        "Matching bit size proves a circular hole.",
+        "Multi-arm measurements necessarily overestimate all diameters.",
+        "The first tool can sample the short axis and miss enlargement in another direction."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "One sampled orientation is insufficient.",
+        "Different orientations can give distinct valid readings.",
+        "A diameter estimate samples geometry along its measurement direction."
+      ],
+      "misconception": "One sampled orientation is insufficient."
+    },
+    {
+      "id": "Atlas-4-14",
+      "lesson": 4,
+      "level": 2,
+      "type": "H",
+      "objective": "Spot a contact concern",
+      "principle": "Spot a contact concern",
+      "prompt": "Which interval is the clearest first candidate for a density-contact flag?",
+      "explanation": "Q is enlarged and shows the greatest unstable density-neutron disagreement.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "options": [
+        "Q.",
+        "P.",
+        "R."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Q is enlarged and shows the greatest unstable density-neutron disagreement.",
+        "The diameter and curves are stable.",
+        "The diameter is near nominal and the curves track closely."
+      ],
+      "misconception": "The diameter and curves are stable.",
+      "case": "4-14"
+    },
+    {
+      "id": "Atlas-4-15",
+      "lesson": 3,
+      "level": 3,
+      "type": "H",
+      "objective": "Different tool sensitivities",
+      "principle": "Different tool sensitivities",
+      "prompt": "Why is gas identification premature in Q from the displayed pair alone?",
+      "explanation": "Gas remains plausible in some settings, but contact context and lithology must be checked before using the separation.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [
+        "Caliper measures gas concentration directly.",
+        "Enlargement and uncertain pad contact can change apparent density while the tools have different physical sensitivities.",
+        "Neutron and density necessarily use identical physics."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "It measures borehole geometry.",
+        "Gas remains plausible in some settings, but contact context and lithology must be checked before using the separation.",
+        "They respond to different properties."
+      ],
+      "misconception": "They respond to different properties.",
+      "case": "4-14"
+    },
+    {
+      "id": "Atlas-4-16",
+      "lesson": 4,
+      "level": 4,
+      "type": "H",
+      "objective": "Test an artefact hypothesis",
+      "principle": "Test an artefact hypothesis",
+      "prompt": "Which follow-up would most directly distinguish a contact-related density anomaly from a persistent formation response?",
+      "explanation": "A contact hypothesis predicts a relationship with tool-wall conditions. Independent evidence can resolve a persisting geological question.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "options": [
+        "Compare only values from P.",
+        "Smooth the trace until it resembles neutron.",
+        "Compare contact indicators and aligned repeat behavior in Q, then seek independent fluid evidence if needed."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That interval does not directly test the anomaly in Q.",
+        "This forces agreement without testing a cause.",
+        "A contact hypothesis predicts a relationship with tool-wall conditions. Independent evidence can resolve a persisting geological question."
+      ],
+      "misconception": "That interval does not directly test the anomaly in Q.",
+      "case": "4-14"
+    },
+    {
+      "id": "Atlas-4-17",
+      "lesson": 4,
+      "level": 5,
+      "type": "H",
+      "objective": "Qualified interpretation with no rerun",
+      "principle": "Qualified interpretation with no rerun",
+      "prompt": "No further run is available. What should the customer receive?",
+      "explanation": "A transparent handover preserves useful evidence and distinguishes plausible artefacts from proven causes.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.1, measurement environment and borehole geometry"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.3.3, Gamma-Gamma-logs"
+        }
+      ],
+      "options": [
+        "The raw curves, the contact concern over Q and the limits of any interpretation based on that interval.",
+        "Exclude Q silently from the delivered file.",
+        "Average both porosity values across Q and report an exact answer."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A transparent handover preserves useful evidence and distinguishes plausible artefacts from proven causes.",
+        "This hides coverage and interpretation limitations.",
+        "A systematic contact effect is not canceled by averaging."
+      ],
+      "misconception": "This hides coverage and interpretation limitations.",
+      "case": "4-14"
+    },
+    {
+      "id": "Atlas-4-S1",
+      "lesson": 1,
+      "level": 3,
+      "type": "C",
+      "objective": "Natural gamma and SP",
+      "prompt": "Classify each conventional open-hole logging statement.",
+      "options": [
+        "Natural gamma can increase in a potassium-rich sand.",
+        "An SP deflection proves that the bed contains oil.",
+        "A low salinity contrast can weaken SP."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Naturally occurring potassium contributes to the gamma response.",
+        "SP responds to electrochemical contrasts and does not isolate hydrocarbon presence.",
+        "A smaller contrast can provide less driving potential."
+      ],
+      "explanation": "Naturally occurring potassium contributes to the gamma response. SP responds to electrochemical contrasts and does not isolate hydrocarbon presence. A smaller contrast can provide less driving potential.",
+      "principle": "Natural gamma and SP",
+      "misconception": "SP responds to electrochemical contrasts and does not isolate hydrocarbon presence.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.2.7 and 4.3.2, Spontaneous potential and natural gamma"
+        },
+        {
+          "source": "GW",
+          "section": "§3.4.1, Gamma Logs"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-4-19",
+      "lesson": 3,
+      "level": 4,
+      "type": "F",
+      "objective": "Density-derived porosity",
+      "principle": "Density-derived porosity",
+      "prompt": "Synthetic clean limestone with a single pore fluid. Matrix density is 2.71 g/cm³, fluid density 1.00 g/cm³, and corrected bulk density 2.368 g/cm³. Using \\(\\phi_D=\\frac{\\rho_m-\\rho_b}{\\rho_m-\\rho_f}\\) (matrix, bulk and fluid densities respectively), enter porosity in percent.",
+      "explanation": "The numerator is 0.342 g/cm³ and the denominator 1.71 g/cm³. Their ratio is 0.20, or 20% bulk pore volume, under the stated two-component assumptions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.3–4.3.4 and 4.4.2, density, neutron and sonic principles"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.4–5.5, porosity and mineral composition"
+        }
+      ],
+      "options": [],
+      "correct": [
+        20.0
+      ],
+      "feedback": [],
+      "misconception": "The same bulk density could imply a different porosity if the matrix or fluid density differs."
+    },
+    {
+      "id": "MATH-4-1",
+      "lesson": 1,
+      "level": 2,
+      "type": "F",
+      "objective": "Gamma ray index",
+      "principle": "Gamma ray index",
+      "prompt": "A synthetic natural gamma measurement is 60 API. Local clean and shale references are 30 and 130 API. Enter gamma ray index as a fraction.",
+      "options": [],
+      "correct": [
+        0.3
+      ],
+      "feedback": [],
+      "explanation": "Use \\(I_{GR}=(GR-GR_c)/(GR_s-GR_c)\\). The measurement is 30 API above clean out of a 100 API reference span, giving 0.30.",
+      "misconception": "Use the span above the clean baseline.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 3, Shale Volume Calculation and Gamma Ray Index"
+        }
+      ]
+    },
+    {
+      "id": "MATH-4-3",
+      "lesson": 3,
+      "level": 3,
+      "type": "F",
+      "objective": "Sonic time-average porosity",
+      "principle": "Sonic time-average porosity",
+      "prompt": "Use the Wyllie time-average relation for a hypothetical consolidated formation. Formation slowness is 230 µs/m, matrix slowness 170 µs/m, and fluid slowness 470 µs/m. Enter apparent sonic porosity in percent.",
+      "options": [],
+      "correct": [
+        20
+      ],
+      "feedback": [],
+      "explanation": "Use \\(\\phi_S=(s-s_m)/(s_f-s_m)\\). Divide 60 µs/m by 300 µs/m to get 0.20, or 20% apparent porosity.",
+      "misconception": "Subtract the matrix slowness from both formation and fluid slowness.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§5.4, Porosity from a single log; §4.4, Acoustic log"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "4-14",
+      "title": "Cedar-09 · Disagreeing porosity curves",
+      "background": "An open-hole pad tool and neutron tool acquired the same interval. The client wants a usable porosity estimate. Nominal borehole diameter is 8.5 in.",
+      "limits": "A contact association does not identify gas or establish a tool failure. A field engineer reports affected depths, original curves and diagnostic context.",
+      "table": {
+        "caption": "Synthetic observations for this case",
+        "headers": [
+          "Zone",
+          "Caliper (in)",
+          "Apparent density porosity (%)",
+          "Apparent neutron porosity (%)",
+          "Density stability"
+        ],
+        "rows": [
+          [
+            "P",
+            "8.6",
+            "20",
+            "19",
+            "Stable"
+          ],
+          [
+            "Q",
+            "12.3",
+            "35",
+            "16",
+            "Erratic"
+          ],
+          [
+            "R",
+            "8.5",
+            "18",
+            "17",
+            "Stable"
+          ]
+        ]
+      }
+    }
+  ]
+}

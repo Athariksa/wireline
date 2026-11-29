@@ -1,0 +1,1032 @@
+{
+  "lessons": [
+    {
+      "title": "Turn a request into a job objective",
+      "problem": "“Log the sandstone” is the first message from the fictional client. Which sandstone, and what decision will the data support?",
+      "sections": [
+        {
+          "title": "Name the decision",
+          "text": "The client may need a **boundary depth**, a porosity estimate, or evidence to decide whether more testing is worthwhile. These questions call for different observations. Ask for the target interval, depth reference, planned use of the data and required deliverables. Use the agreed objective to assess the measurement plan."
+        },
+        {
+          "title": "Match the plan to the well",
+          "text": "Record trajectory, hole size, **casing shoe**, mud conditions and known tight or enlarged intervals. These details affect access, tool response and confidence. A toolstring is an assembly of tool sections conveyed together. Sections must be compatible for the intended environment, both mechanically and as a measurement system."
+        },
+        {
+          "title": "Make changes visible",
+          "text": "A drilling plan written before the interval was reached can differ from the **latest well record**. Compare the versions, tell the designated customer contact what differs, and agree on the updated objective and measurement interval. A pre-job meeting aligns crew roles, communication and known constraints before rig-up."
+        }
+      ],
+      "example": "In a fictional plan, the requested interval extends into casing. The team checks the latest casing depth and which requested measurements suit cased or open hole. The client can then decide whether a revised interval still answers the original question.",
+      "takeaway": "A job plan links a decision, an interval, suitable measurements and accountable people. The next lesson tests whether the system is ready to deliver that plan.",
+      "checkpoint": "What useful information is missing from “please collect porosity logs”?",
+      "answer": "The rock question, interval and depth reference, hole conditions, intended accuracy or use, and agreed deliverables. Those affect tool choice and the confidence in the estimate.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Pre Job Meeting, body §II.3; contents §I.3"
+        }
+      ],
+      "visual": "assets/journey-5/job-workflow.svg",
+      "caption": "Original workflow map. Information from the job objective carries through planning, preparation, acquisition and the delivered record."
+    },
+    {
+      "title": "Understand readiness and rig-up",
+      "problem": "The selected sensors are at the site. What must the team know about the complete system before anyone calls it ready?",
+      "sections": [
+        {
+          "title": "Equipment has a history",
+          "text": "**Inspection** asks what condition the equipment is in now. Maintenance addresses wear or faults over time. A calibration record links a measurement response to a reference under stated conditions. A valid record for one concern cannot establish all three. An observed defect deserves an identifiable equipment record and authorized disposition."
+        },
+        {
+          "title": "Read the arrangement by function",
+          "text": "The surface unit records measurements and depth. The **winch manages cable movement**. Sheaves guide the cable through changes of direction. The cable supports the toolstring and, on an electric line, carries electrical power or communication. Rig-up establishes the approved arrangement and interfaces for this job. Rig-down and demobilization recover the equipment under the site plan."
+        },
+        {
+          "title": "Coordinate the interfaces",
+          "text": "A compatible downhole assembly can still produce unusable data if the **surface system uses the wrong** channel configuration or depth reference. The crew reviews measurement readiness, mechanical condition and role assignments. Site-specific approvals, inspections and operating instructions belong to competent personnel."
+        }
+      ],
+      "example": "A fictional sheave has an in-date inspection record, but a technician sees damage today. The earlier date describes one inspection. It cannot resolve a present defect. Report the equipment identity, finding and location and obtain an authorized disposition before use.",
+      "takeaway": "Readiness depends on present condition, measurement integrity and agreement across the crew. An open issue must travel with the equipment record.",
+      "checkpoint": "Why does a successful surface communication check leave a mechanical question unanswered?",
+      "answer": "It confirms a communication path under the test conditions. Cable loading, worn hardware or other mechanical conditions require their own evidence.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+        }
+      ],
+      "visual": "assets/journey-5/rig-up-functions.svg",
+      "caption": "Original functional schematic of surface recording, cable guidance and downhole sensors. Positions and scale are illustrative."
+    },
+    {
+      "title": "Acquire, qualify and hand over the record",
+      "problem": "The requested run is finished. What would someone on the next shift need in order to use the curves responsibly?",
+      "sections": [
+        {
+          "title": "Record what actually happened",
+          "text": "Tie the data to the **correct well, run and depth reference**. Record tool identity, units, acquisition conditions, observed changes and the interval actually covered. A tool reading paired with the wrong depth can place a bed boundary in the wrong part of the well."
+        },
+        {
+          "title": "Check a repeat",
+          "text": "A **repeat section** revisits an interval to compare observed patterns. Look at depth alignment, curve shape and conditions on both passes. Counts can fluctuate and borehole conditions can change. Agreement supports consistency under these conditions. It cannot detect every bias shared by the passes."
+        },
+        {
+          "title": "Close the loop",
+          "text": "Compare **requested and acquired coverage**. Preserve the original record and describe uncertainties, missed intervals and unresolved issues. Identify who needs to know and which follow-up is agreed. Include equipment condition for maintenance and report assumptions separately from observations. In the next journey, the same care with handovers applies to safety-critical information."
+        }
+      ],
+      "example": "The synthetic request spans 1,200–1,260 m measured depth. The delivered record spans 1,207–1,260 m on the same reference. Coverage is 53 m of a requested 60 m, leaving the shallowest 7 m unrecorded. Write both depth limits, the known reason and the client decision on next steps.",
+      "takeaway": "A handover is useful when the next reader can reconstruct depth, conditions, quality and coverage.",
+      "checkpoint": "If two passes repeat each other perfectly, can you certify their absolute depth from that alone?",
+      "answer": "No. A shared incorrect depth reference can shift both passes together. Check the stated reference and independent correlation information.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "visual": "assets/journey-5/pass-handover.svg",
+      "caption": "Original synthetic coverage comparison on a shared measured-depth scale. The unrecorded interval belongs in the handover."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J5-01",
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Clarify an acquisition objective.",
+      "prompt": "Which question most directly links an incoming job request to tool selection?",
+      "options": [
+        "How many plots can fit on a screen?",
+        "What decision must the team make for this depth interval?",
+        "Which sensor has the largest data file?",
+        "Which tool was used most recently on another well?",
+        "What color should the plot border be?"
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Layout alone does not establish the required evidence.",
+        "Correct. The decision identifies the evidence needed.",
+        "File size does not establish suitability.",
+        "Previous use does not establish suitability here.",
+        "Presentation follows the measurement objective."
+      ],
+      "explanation": "Translate the client decision into the necessary observations and interval.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        }
+      ]
+    },
+    {
+      "id": "J5-02",
+      "lesson": 1,
+      "type": "B",
+      "level": 2,
+      "objective": "Collect information that affects the job plan.",
+      "prompt": "Which facts can change whether a proposed measurement plan suits the well?",
+      "options": [
+        "The confirmed casing-shoe depth",
+        "Known restrictions along the planned trajectory",
+        "The office printer color scheme",
+        "The borehole fluid system"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": [
+        "Casing can change the response or feasibility of some logs.",
+        "Restrictions can affect physical access.",
+        "This changes appearance without changing measurement suitability.",
+        "Mud properties change some electrical responses and tool choices."
+      ],
+      "explanation": "An effective plan connects the instrument, the environment and the target.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        }
+      ]
+    },
+    {
+      "id": "J5-03",
+      "lesson": 1,
+      "type": "G",
+      "level": 3,
+      "objective": "Communicate a revised scope.",
+      "prompt": "At the pre-job meeting the latest well record places casing across part of the interval designated open hole on the old request. What should the engineer do?",
+      "options": [
+        "Use the old request because it was signed first.",
+        "Silently drop that part of the interval.",
+        "Reconcile the records with the responsible parties and confirm the revised plan and deliverables.",
+        "Label all subsequent data open hole to match the request."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The older plan may describe a different configuration.",
+        "An unreported scope change can undermine the decision.",
+        "Correct. This links changed well conditions to a shared decision.",
+        "An inaccurate label makes interpretation unreliable."
+      ],
+      "explanation": "Capture which record changed and what that means for the requested measurement.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        }
+      ]
+    },
+    {
+      "id": "J5-04",
+      "lesson": 2,
+      "type": "C",
+      "level": 2,
+      "objective": "Distinguish system and equipment readiness.",
+      "prompt": "Classify these statements about readiness.",
+      "options": [
+        "A communication check can succeed despite a mechanical defect.",
+        "A toolstring combines tool sections into a conveyed assembly.",
+        "One valid calibration record establishes the present condition of every sheave.",
+        "A shared depth reference matters for later comparison."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": [
+        "True. The check addresses the signal path.",
+        "True. Compatibility and environment must still be reviewed.",
+        "False. Sensor calibration does not inspect load-bearing hardware.",
+        "True. Different references can misplace corresponding events."
+      ],
+      "explanation": "Match each readiness claim to evidence about that part of the system.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        }
+      ]
+    },
+    {
+      "id": "J5-05",
+      "lesson": 2,
+      "type": "D",
+      "level": 3,
+      "objective": "Judge conflicting equipment evidence.",
+      "prompt": "Assertion: A newly observed sheave defect needs authorized review even with a current equipment certificate. Reason: An earlier inspection describes condition at the time of that inspection.",
+      "options": [
+        "Both statements are true and the reason explains the assertion.",
+        "Both statements are true and the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Correct. The time gap explains why the observation matters.",
+        "The reason directly explains the need to review present condition.",
+        "The past inspection does describe condition assessed then.",
+        "The new finding warrants review.",
+        "Both statements are true."
+      ],
+      "explanation": "Trace a defect through identification, communication and authorized disposition.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        }
+      ]
+    },
+    {
+      "id": "J5-06",
+      "lesson": 3,
+      "type": "F",
+      "level": 2,
+      "objective": "Calculate missing depth coverage.",
+      "prompt": "The target covers 1,520–1,580 m measured depth. A continuous pass covers 1,526–1,576 m on the same datum. Enter the total missing interval length in metres.",
+      "options": [],
+      "correct": [
+        10
+      ],
+      "feedback": [],
+      "explanation": "Requested length = 1,580 − 1,520 = 60 m. Recorded length = 1,576 − 1,526 = 50 m. Missing length = 60 − 50 = 10 m, made up of 6 m at the shallow end and 4 m at the deep end. These interval lengths assume continuous coverage.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        }
+      ]
+    },
+    {
+      "id": "J5-07",
+      "lesson": 3,
+      "type": "E",
+      "level": 3,
+      "objective": "Separate repeatability from accuracy.",
+      "prompt": "Two passes agree in shape and align with each other. Both used the same incorrect reference elevation. Which conclusion follows?",
+      "options": [
+        "The agreement proves the absolute depth is correct.",
+        "Agreement can coexist with a shared absolute-depth error.",
+        "The reference error must reverse the shape of each curve.",
+        "The traces must have different units."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Matching traces cannot independently verify their common reference.",
+        "Correct. A shared offset can preserve relative agreement.",
+        "A reference shift changes position, not necessarily shape.",
+        "Units and reference origin are different issues."
+      ],
+      "explanation": "A repeat has limited power to reveal a systematic error common to both runs.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ]
+    },
+    {
+      "id": "J5-08",
+      "lesson": 3,
+      "type": "G",
+      "level": 4,
+      "objective": "Report conditional data without overstating quality.",
+      "prompt": "A washout affects part of a contact-sensitive log and a repeat could not cover that depth. What should appear in the handover?",
+      "options": [
+        "A clean summary stating every interval passed repeat checks.",
+        "Only the final image, with all run notes removed.",
+        "The affected interval and depth reference, observed hole condition, repeat limits and implications for use.",
+        "A replacement reading copied from a nearby bed."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That statement exceeds the available evidence.",
+        "Removing run notes hides the acquisition context.",
+        "Correct. The next user can identify and assess the limitation.",
+        "Another bed cannot supply an observation from the missing depth."
+      ],
+      "explanation": "Document coverage and uncertainty so the next user can decide what can be inferred.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool and the environment of measurement"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-5-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Scope definition",
+      "principle": "Scope definition",
+      "prompt": "Which pre-job input translates the customer's goal into a logging requirement?",
+      "explanation": "The objective tells the crew what coverage and quality matter.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Pre Job Meeting, body §II.3; contents §I.3"
+        }
+      ],
+      "options": [
+        "Only the truck location.",
+        "A generic list of available tools.",
+        "A measurement objective tied to a specific interval and use."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That is a logistics detail.",
+        "Availability does not define the scope.",
+        "The objective tells the crew what coverage and quality matter."
+      ],
+      "misconception": "That is a logistics detail."
+    },
+    {
+      "id": "Atlas-5-02",
+      "lesson": 2,
+      "level": 1,
+      "type": "E",
+      "objective": "Readiness evidence",
+      "principle": "Readiness evidence",
+      "prompt": "Which record ties maintenance status to the actual tool on the job?",
+      "explanation": "Identifiers prevent assigning one tool's readiness records to another.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+        }
+      ],
+      "options": [
+        "An inspection record linked to the tool identifier.",
+        "A model name alone.",
+        "A customer interval list."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Identifiers prevent assigning one tool's readiness records to another.",
+        "Multiple tools may share a model.",
+        "That describes where to measure."
+      ],
+      "misconception": "Multiple tools may share a model."
+    },
+    {
+      "id": "Atlas-5-03",
+      "lesson": 3,
+      "level": 2,
+      "type": "E",
+      "objective": "Coverage reporting",
+      "principle": "Coverage reporting",
+      "prompt": "Part of a requested interval was skipped. What belongs in the final log header or handover?",
+      "explanation": "Interpretation depends on knowing where measurements exist and what interrupted them.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "options": [
+        "Only the length drilled.",
+        "Actual measured limits and the location and reason for the gap.",
+        "The original planned limits only."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Drilled length can exceed logged length.",
+        "Interpretation depends on knowing where measurements exist and what interrupted them.",
+        "They would describe coverage the log did not achieve."
+      ],
+      "misconception": "They would describe coverage the log did not achieve."
+    },
+    {
+      "id": "Atlas-5-04",
+      "lesson": 1,
+      "level": 2,
+      "type": "E",
+      "objective": "Operational assumptions",
+      "principle": "Operational assumptions",
+      "prompt": "A latest well sketch uses a different casing shoe depth from the job plan. What action keeps the objective defensible?",
+      "explanation": "The shoe changes which tools can measure exposed formation.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Pre Job Meeting, body §II.3; contents §I.3"
+        }
+      ],
+      "options": [
+        "Infer the newer figure from the file size.",
+        "Average the two depths.",
+        "Reconcile the approved reference and revise the measurement plan before committing coverage."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "File properties do not verify well geometry.",
+        "Averaging conflicting records does not establish the actual boundary.",
+        "The shoe changes which tools can measure exposed formation."
+      ],
+      "misconception": "File properties do not verify well geometry."
+    },
+    {
+      "id": "Atlas-5-05",
+      "lesson": 2,
+      "level": 2,
+      "type": "E",
+      "objective": "Change control",
+      "principle": "Change control",
+      "prompt": "A spare tool differs in sensor spacing from the planned one. What needs review?",
+      "explanation": "Substitution can preserve capability while changing where specific modules reach.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+        }
+      ],
+      "options": [
+        "The spacing, depth reference and resulting coverage for the target.",
+        "Only the paint label.",
+        "Use the prior spacing automatically."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Substitution can preserve capability while changing where specific modules reach.",
+        "Colour has no bearing on alignment.",
+        "The old offset can shift the new trace."
+      ],
+      "misconception": "Colour has no bearing on alignment."
+    },
+    {
+      "id": "Atlas-5-06",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Report a coverage gap",
+      "principle": "Report a coverage gap",
+      "prompt": "Which target interval is completely missing from a record required to have density and gamma together?",
+      "explanation": "Gamma exists, but no density is recorded anywhere in B. Joint coverage there is absent.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "options": [
+        "C.",
+        "B.",
+        "A."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Both records cover C.",
+        "Gamma exists, but no density is recorded anywhere in B. Joint coverage there is absent.",
+        "Both records cover A."
+      ],
+      "misconception": "Both records cover A.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Zone",
+          "Required MD (m)",
+          "Density coverage",
+          "Gamma coverage"
+        ],
+        "rows": [
+          [
+            "A",
+            "810–830",
+            "Full",
+            "Full"
+          ],
+          [
+            "B",
+            "830–845",
+            "None",
+            "Full"
+          ],
+          [
+            "C",
+            "845–855",
+            "Full",
+            "Full"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-5-07",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Tool traceability",
+      "principle": "Tool traceability",
+      "prompt": "Which log entry cannot be linked to its listed pre-job reference check?",
+      "explanation": "Its installed tool identifier differs from the check record. That gap needs reconciliation before accepting readiness evidence.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+        }
+      ],
+      "options": [
+        "Run 1.",
+        "Run 3.",
+        "Run 2."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The IDs match.",
+        "The check and installed ID match.",
+        "Its installed tool identifier differs from the check record. That gap needs reconciliation before accepting readiness evidence."
+      ],
+      "misconception": "The IDs match.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Run",
+          "Downhole ID",
+          "Reference check ID"
+        ],
+        "rows": [
+          [
+            "1",
+            "DT-17",
+            "DT-17"
+          ],
+          [
+            "2",
+            "DT-22",
+            "DT-19"
+          ],
+          [
+            "3",
+            "DT-19",
+            "DT-19"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-5-08",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Determine compatible scope",
+      "principle": "Determine compatible scope",
+      "prompt": "Which plan covers the target without assuming an open-hole-only sensor works through steel?",
+      "explanation": "The acquisition matches each well environment and objective. Open-hole pad response in steel would not serve the stated estimate.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Pre Job Meeting, body §II.3; contents §I.3"
+        }
+      ],
+      "options": [
+        "Use a compatible correlation measurement in A and assess pad-density feasibility in B.",
+        "Run open-hole pad density over A and B as equivalent data.",
+        "Omit A without discussing correlation."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The acquisition matches each well environment and objective. Open-hole pad response in steel would not serve the stated estimate.",
+        "Steel changes what the tool sees.",
+        "The customer still needs evidence for A."
+      ],
+      "misconception": "Steel changes what the tool sees.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Interval",
+          "State",
+          "Objective"
+        ],
+        "rows": [
+          [
+            "A",
+            "Steel-cased",
+            "Correlation"
+          ],
+          [
+            "B",
+            "Open hole",
+            "Pad-density estimate"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-5-09",
+      "lesson": 3,
+      "level": 3,
+      "type": "F",
+      "objective": "Coverage percentage",
+      "principle": "Coverage percentage",
+      "prompt": "A synthetic request spans 600–680 m MD and only 610–666 m was usable. What percent of requested length was usable?",
+      "explanation": "Usable length = 56 m, requested = 80 m. 56 ÷ 80 × 100 = 70%.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "options": [],
+      "correct": [
+        70.0
+      ],
+      "feedback": [],
+      "misconception": "Coverage should use the requested interval as denominator."
+    },
+    {
+      "id": "Atlas-5-10",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "Priority under constraints",
+      "principle": "Priority under constraints",
+      "prompt": "Time is limited and the client must first locate a marker before deciding whether to sample fluids. How should the crew frame options?",
+      "explanation": "This keeps the timing decision connected to the decision sequence and constraints.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Pre Job Meeting, body §II.3; contents §I.3"
+        }
+      ],
+      "options": [
+        "Acquire whatever tool is already connected.",
+        "Report a fluid estimate without marker control.",
+        "Prioritize the evidence needed for the first decision and agree how the following acquisition depends on it."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Convenience alone may leave the first question unanswered.",
+        "It may be assigned to the wrong interval.",
+        "This keeps the timing decision connected to the decision sequence and constraints."
+      ],
+      "misconception": "Convenience alone may leave the first question unanswered."
+    },
+    {
+      "id": "Atlas-5-11",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Communicate qualified results",
+      "principle": "Communicate qualified results",
+      "prompt": "Two channels are available throughout, but contact diagnostics call one channel into question in a short interval. What should be delivered?",
+      "explanation": "An evidence trail allows the client to use supported observations while preserving limitations.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "options": [
+        "Original data, the flagged interval and consequences for interpretation.",
+        "Remove the questionable interval silently.",
+        "Treat both channels as invalid everywhere."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "An evidence trail allows the client to use supported observations while preserving limitations.",
+        "The customer loses the reason for the gap.",
+        "The evidence is channel- and interval-specific."
+      ],
+      "misconception": "The customer loses the reason for the gap."
+    },
+    {
+      "id": "Atlas-5-12",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Operational dependencies",
+      "principle": "Operational dependencies",
+      "prompt": "A change in the rig layout affects the planned cable path before operations start. What should the field engineer do?",
+      "explanation": "A changed layout can alter exposure and equipment compatibility. Team review is needed before committing.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and preventive maintenance discussion"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Meeting and Pre-Job Safety Meeting, pp. 8-25–8-26"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+        }
+      ],
+      "options": [
+        "Change the route alone and update the paperwork afterward.",
+        "Raise the change with the responsible team and verify revised controls through the approved process.",
+        "Proceed because the tools were checked earlier."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The change affects shared responsibilities and controls.",
+        "A changed layout can alter exposure and equipment compatibility. Team review is needed before committing.",
+        "Tool readiness does not validate the new layout."
+      ],
+      "misconception": "Tool readiness does not validate the new layout."
+    },
+    {
+      "id": "Atlas-5-13",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Decision-ready delivery",
+      "principle": "Decision-ready delivery",
+      "prompt": "A clean repeat exists only above the target. The target run has a tool-contact flag and the client needs an urgent fluid judgment. What should be communicated?",
+      "explanation": "A good repeat has local scope. It cannot remove a target-specific condition, so the recommendation must expose the gap.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ],
+      "options": [
+        "Certify the target because the upper repeat matched.",
+        "Withhold all measured intervals as unusable.",
+        "Where repeatability was demonstrated, where contact limits confidence and which alternative evidence could support the decision."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The repeat did not sample the affected interval.",
+        "The repeat and unaffected observations still inform the decision.",
+        "A good repeat has local scope. It cannot remove a target-specific condition, so the recommendation must expose the gap."
+      ],
+      "misconception": "The repeat did not sample the affected interval."
+    },
+    {
+      "id": "Atlas-5-S1",
+      "lesson": 3,
+      "level": 4,
+      "type": "B",
+      "objective": "Traceable handover",
+      "prompt": "Which records improve traceability when one sensor has usable coverage shorter than planned?",
+      "options": [
+        "Actual channel-specific depths and the shared datum.",
+        "The invalid interval and observed quality indicator.",
+        "Only the desired start and stop depths.",
+        "A replacement value framed as a direct recording."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": [
+        "They locate the usable channel and its gaps.",
+        "These preserve the reason for the interpretation flag.",
+        "A planned interval does not establish actual coverage.",
+        "An estimated value requires a clearly labeled method and status."
+      ],
+      "explanation": "They locate the usable channel and its gaps. These preserve the reason for the interpretation flag. A planned interval does not establish actual coverage. An estimated value requires a clearly labeled method and status.",
+      "principle": "Traceable handover",
+      "misconception": "A planned interval does not establish actual coverage.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Logs Required, Hole Problems, Tool Combinations and Mud Parameters, pp. 11-2–11-3"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Quality Control and Repeat Sections, pp. 11-7 and 11-9"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 9, Log Presentations, p. 9-2"
+        },
+        {
+          "source": "GW",
+          "section": "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+        }
+      ]
+    }
+  ],
+  "cases": []
+}

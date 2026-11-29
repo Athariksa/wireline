@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" role="img" aria-labelledby="title">
+<title id="title">Orchid-21 synthetic gamma repeat</title>
+<rect width="660" height="310" fill="#f2f6ef"/>
+<g stroke="#ccd8ce"><path d="M95 50h520m-520 40h520m-520 40h520m-520 40h520m-520 40h520m-520 40h520M95 50v200m130-200v200m130-200v200m130-200v200m130-200v200"/></g>
+<g font-family="Arial,sans-serif" fill="#264a40" font-size="15">
+<text x="95" y="28">Natural gamma response (API)</text>
+<text x="91" y="46">0</text><text x="217" y="46">30</text><text x="347" y="46">60</text><text x="477" y="46">90</text><text x="600" y="46">120</text>
+<text x="47" y="55">1000</text><text x="47" y="95">1002</text><text x="47" y="135">1004</text><text x="47" y="175">1006</text><text x="47" y="215">1008</text><text x="47" y="255">1010</text>
+<text transform="translate(27 225) rotate(-90)">Measured depth (m)</text>
+<text x="165" y="288">Main pass</text><text x="400" y="288">Repeat pass</text>
+</g>
+<path d="M216 50l-8 20 20 20 278 20-278 20-12 20 8 20 230 20-234 20-4 20 4 20M105 283h46" stroke="#205f55" stroke-width="3" fill="none"/>
+<path d="M216 90l-8 20 20 20 278 20-278 20-12 20 8 20 230 20-234 20M340 283h46" stroke="#99601d" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+</svg>

@@ -1,0 +1,1154 @@
+{
+  "lessons": [
+    {
+      "title": "Follow a possible reservoir from map to market",
+      "problem": "A team sees a promising structure on a survey. Why spend money on a well when the subsurface has already been mapped?",
+      "sections": [
+        {
+          "title": "What an exploration target means",
+          "text": "A **formation** is a body of rock with recognizable characteristics. Exploration combines evidence about underground layers to identify a place where hydrocarbons might have accumulated. Oil and natural gas are mixtures of hydrocarbons. In a conventional reservoir, fluids occupy small pores or fractures in a rock body. A promising shape on a map is an interpretation of that body. Fluid type and the ability to sustain flow still need evidence."
+        },
+        {
+          "title": "Where the field engineer contributes",
+          "text": "Drilling creates access. **Formation evaluation** examines the rock and fluids around that access. The team can use the results to select another test, decide about a completion or reconsider the target. A completion equips a well for its intended service. If development proceeds, production brings fluids to the surface. Gathering and transport connect production to processing or refining, followed by delivery to users. Wireline evaluation contributes most directly to decisions about the well and reservoir."
+        },
+        {
+          "title": "Different jobs for different wells",
+          "text": "An **exploration well** tests a subsurface idea. Appraisal wells can help describe the extent and variability of a discovery. A development well may be designed to produce or inject fluid. Only a small part of a reservoir is sampled by any one well. Its results can affect the next decision without resolving conditions everywhere."
+        }
+      ],
+      "example": "Illustrative decision: Two mapped prospects look similar. A well in the first finds a porous interval filled mainly with formation water. That information has value even if producing oil there would be uneconomic.",
+      "takeaway": "A well turns part of an interpreted subsurface picture into evidence the team can test.",
+      "checkpoint": "Where in the value chain can a new wireline log change a decision?",
+      "answer": "During evaluation of the drilled interval. For example, it can help choose where to sample fluid before a completion decision.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        }
+      ],
+      "visual": "assets/journey-1/value-chain.svg",
+      "caption": "Original simplified value chain. The highlighted decision occurs between drilling the target and choosing its completion."
+    },
+    {
+      "title": "Follow the well path to the target",
+      "problem": "The team drills beneath a target that cannot be reached from a surface location directly overhead. How can a depth reading still locate the tool?",
+      "sections": [
+        {
+          "title": "Three ways to cross a layer",
+          "text": "A **nearly vertical well** crosses layers beneath its surface location. A directional well deliberately changes inclination or direction to reach an offset target. A horizontal section can run roughly parallel to a layer and increase contact with it. The path affects access and the length of rock sampled along the borehole. In a horizontal layer, a long interval along the well can lie within a much thinner bed."
+        },
+        {
+          "title": "Specify the depth reference",
+          "text": "**Measured depth (MD)** is distance along the well path from a stated reference point. True vertical depth (TVD) is vertical distance below a reference. At equal surface reference elevations, the two can be nearly equal in a vertical well. In a curved well, MD generally grows faster than TVD. Record the depth type, units and reference before comparing markers. A number in metres by itself leaves three questions unanswered: along what path, from where, and to which feature?"
+        },
+        {
+          "title": "Use geometry as a check",
+          "text": "Imagine a path made of an exactly vertical first segment and an **exactly horizontal second segment**. Along the second segment, MD increases with every metre travelled, while TVD stays constant. Real surveys describe a smooth, changing path, so this teaching model only captures the basic distinction. A recorded interval length along a deviated well also needs geological context before being used as layer thickness."
+        }
+      ],
+      "example": "Synthetic path: travel 800 m straight down and then 200 m horizontally. Starting at the same reference, the endpoint is at 1,000 m MD and 800 m TVD. The difference is a consequence of geometry.",
+      "takeaway": "Compare depths only after establishing their path, units and reference.",
+      "checkpoint": "In the final 40 m of this horizontal example, how much does TVD increase?",
+      "answer": "Zero metres. The tool travels along the well at a constant elevation in this idealized segment.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ],
+      "visual": "assets/journey-1/well-paths.svg",
+      "caption": "Original schematic of three trajectories. All paths share a surface elevation. The highlighted strip represents one layer."
+    },
+    {
+      "title": "Read the well from outside to inside",
+      "problem": "A drawing shows four concentric regions around the well centre. Which regions carry fluid, which separate layers, and what can a logging sensor see?",
+      "sections": [
+        {
+          "title": "Start with the drilling stage",
+          "text": "The drill bit creates the borehole. Circulating **drilling fluid**, often called mud, carries rock cuttings toward the surface. Its weight also contributes pressure in the hole. Cuttings reach the surface after a transport delay. Recording their arrival depth without accounting for that delay can put a rock change against the wrong part of the well."
+        },
+        {
+          "title": "Build an inside-out picture",
+          "text": "In a simplified completed section, **production fluid can flow inside tubing**. Tubing sits inside casing, a pipe installed to support and line the well. Cement placed in the surrounding annular space helps isolate formations. The formation lies beyond the cement. An annulus is the space between two boundaries, such as the outside of the tubing and the inside of the casing. A real completion may have additional strings and equipment."
+        },
+        {
+          "title": "Relate construction to logging",
+          "text": "An **open-hole interval** has an exposed rock wall. In a cased interval, steel and cement may lie between the tool and the rock. Tool suitability and the interpretation of a response depend on this environment. A field engineer who receives a logging request needs the casing depths and the interval of interest to understand what measurements are feasible."
+        }
+      ],
+      "example": "On a synthetic well drawing, the casing ends at 900 m MD. A target at 860 m lies inside the cased section. A target at 940 m lies below that casing end. State the construction in each interval before comparing two logs.",
+      "takeaway": "A well drawing supplies part of the measurement environment.",
+      "checkpoint": "What lies immediately outside the casing in the cemented section of this example?",
+      "answer": "The cement sheath. Beyond the sheath is the rock formation. Production tubing lies inside the casing.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ],
+      "visual": "assets/journey-1/cased-section.svg",
+      "caption": "Original enlarged cross section of a cemented production interval. Ring widths are exaggerated for clarity."
+    },
+    {
+      "title": "Turn drilling evidence into an evaluation question",
+      "problem": "Sandstone fragments reach the surface. Can the team use this observation to estimate how much oil the interval will produce?",
+      "sections": [
+        {
+          "title": "Identify the observation",
+          "text": "**Cuttings** provide samples of material brought back in drilling fluid. A sample can suggest a rock type, subject to mixing and transport delay. A core is a larger recovered rock sample that allows selected laboratory measurements. Both sample limited material. A well log provides a trace indexed by depth and can give a more continuous view beside the borehole."
+        },
+        {
+          "title": "Separate four questions",
+          "text": "Rock type is the first question. How much **pore space** exists is another. Which fluids occupy that space and how readily they move are two more. Evidence for one question only partly constrains the others. Sandstone may contain water, oil or gas. Two sandstones of similar appearance can differ strongly in flow behaviour because their internal connections differ."
+        },
+        {
+          "title": "Choose the next observation",
+          "text": "Formation evaluation **compares several lines of evidence**. A log response can identify where conditions change. Core measurements or formation-fluid evidence can help test the cause. The engineer should describe the depth interval, the observed feature, the interpretation and the uncertainty separately. This makes it possible to request a measurement that could actually change the decision."
+        }
+      ],
+      "example": "Illustrative field note: Sandstone fragments were recovered while drilling the target. This supports a rock description. A porosity-sensitive curve and independent fluid evidence would help evaluate storage and fluid content. No sustained production rate has been observed.",
+      "takeaway": "The best next measurement addresses a specific remaining uncertainty.",
+      "checkpoint": "How would you rewrite “we found an oil producer” if the only evidence is a bag of sandstone cuttings?",
+      "answer": "Report the sandstone fragments, their attributed interval and depth uncertainty. State that fluid type and deliverability remain open.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ],
+      "visual": "assets/journey-1/after-drilling.svg",
+      "caption": "Original evidence map. Recovered rock contributes one observation. Storage, fluid content and flow each need additional evidence."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J1-Q01",
+      "journey": 1,
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Locate formation evaluation in the well decision.",
+      "prompt": "A well reached a mapped target. Which decision most directly benefits from formation evaluation?",
+      "options": [
+        "Choosing a refinery delivery truck",
+        "Selecting an interval for a fluid test",
+        "Setting a retail fuel price",
+        "Planning the port unloading schedule",
+        "Calculating the length of a surface pipeline"
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "A delivery truck is a downstream logistics choice.",
+        "The team can use rock and fluid evidence to select a test depth.",
+        "A retail price does not describe the target rock.",
+        "Port scheduling concerns surface logistics.",
+        "Pipeline length depends on its route."
+      ],
+      "explanation": "The original question concerns the underground target. A depth-specific test can discriminate between interpretations of that target.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q02",
+      "journey": 1,
+      "lesson": 3,
+      "type": "B",
+      "level": 2,
+      "objective": "Identify completion elements and functions.",
+      "prompt": "Which statements describe the illustrated cemented completion?",
+      "options": [
+        "Tubing can carry production fluids.",
+        "The cement sheath lies inside the tubing.",
+        "Casing lines the borehole.",
+        "An annulus can exist between tubing and casing."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": [
+        "Tubing provides a possible flow path toward surface.",
+        "The illustrated sheath lies outside the casing.",
+        "The casing is the installed pipe around the tubing.",
+        "These two pipe surfaces bound a ring-shaped space."
+      ],
+      "explanation": "Trace the cross section from its centre outward to place each component.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q03",
+      "journey": 1,
+      "lesson": 2,
+      "type": "F",
+      "level": 2,
+      "objective": "Distinguish MD from TVD.",
+      "prompt": "A synthetic path goes 650 m vertically downward and then 150 m horizontally. Both depths start at zero at the same reference. What is the endpoint measured depth in metres?",
+      "options": [],
+      "correct": [
+        800
+      ],
+      "feedback": [],
+      "explanation": "1. Count distance along both segments for MD. 2. Add 650 m and 150 m to obtain 800 m. 3. The vertical separation is 650 m; it answers the TVD question.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q04",
+      "journey": 1,
+      "lesson": 4,
+      "type": "D",
+      "level": 3,
+      "objective": "Distinguish lithology from producibility.",
+      "prompt": "Assertion: Sandstone at the target can contain mainly water. Reason: A rock-type description alone does not determine which fluid occupies the pore space.",
+      "options": [
+        "Both statements are true, and the reason explains the assertion.",
+        "Both statements are true, but the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The reason identifies the missing information about fluid content.",
+        "The two statements are related through the distinction between matrix and fluid.",
+        "The reason is true because lithology does not specify fluid saturation.",
+        "Water-bearing sandstone is possible.",
+        "Both statements are supported."
+      ],
+      "explanation": "Identify what each observation describes. Rock type and fluid identity can vary independently.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q05",
+      "journey": 1,
+      "lesson": 2,
+      "type": "C",
+      "level": 2,
+      "objective": "Compare depth and bed thickness.",
+      "prompt": "Classify the statements about ideal well trajectories.",
+      "options": [
+        "A perfectly horizontal segment can have constant TVD.",
+        "MD decreases as a tool travels farther along a horizontal well away from surface.",
+        "A long interval along a bed can be much longer than the bed is thick."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "True. Elevation is constant along this segment.",
+        "False. Distance along the well increases.",
+        "True. Along-hole length and bed thickness describe different directions."
+      ],
+      "explanation": "Draw the same bed around two different trajectories to see which distance the tool travels.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q06",
+      "journey": 1,
+      "lesson": 4,
+      "type": "G",
+      "level": 3,
+      "objective": "Report what drilling evidence supports.",
+      "prompt": "A supervisor asks for a handover after sandstone cuttings appear. Which note best preserves the evidence?",
+      "options": [
+        "The interval will flow oil commercially.",
+        "A continuous oil column has been measured.",
+        "Sandstone cuttings were recovered; attributed depth and fluid content need checking.",
+        "The cuts establish that every metre of the target is the same rock."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "No flow test or commercial assessment was described.",
+        "Neither oil nor column height was measured.",
+        "This records an observation and the limits of the depth and fluid inference.",
+        "Cuttings can mix and represent limited material."
+      ],
+      "explanation": "A handover should remain useful even if later measurements change the interpretation.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q07",
+      "journey": 1,
+      "lesson": 3,
+      "type": "E",
+      "level": 3,
+      "objective": "Infer the environment from well construction.",
+      "prompt": "Casing extends from surface to 1,200 m MD. Below that point the well is open hole. A tool visits 1,150 m and 1,250 m MD. Which change matters to the measurement?",
+      "options": [
+        "At the deeper station the instrument is below the casing end.",
+        "Both readings necessarily see identical surroundings.",
+        "The first station must lie below the casing.",
+        "The deeper station must contain oil."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The shallower station is inside casing and the deeper one is in open hole.",
+        "Steel can change the measurement environment.",
+        "Its measured depth is less than 1,200 m.",
+        "Construction alone does not identify fluid."
+      ],
+      "explanation": "Place both readings on the same along-hole depth scale as the casing end.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ]
+    },
+    {
+      "id": "J1-Q08",
+      "journey": 1,
+      "lesson": 1,
+      "type": "A",
+      "level": 2,
+      "objective": "Recognize limits of a single exploration well.",
+      "prompt": "Which conclusion follows from a fluid sample recovered at one depth in a discovery well?",
+      "options": [
+        "Every nearby formation has the same fluid.",
+        "The entire reservoir is commercially productive.",
+        "All future completions can be identical.",
+        "The sample provides local fluid evidence at its documented interval.",
+        "The total reservoir volume is measured directly."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "One sample covers limited material.",
+        "Commercial productivity needs more evidence.",
+        "Well conditions and objectives vary.",
+        "Its strongest link is to the sampled location and conditions.",
+        "A fluid sample does not map reservoir extent."
+      ],
+      "explanation": "A local observation can guide the next well or test, but extrapolation requires supporting evidence.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-1-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "A",
+      "objective": "Exploration risk",
+      "principle": "Exploration risk",
+      "prompt": "A seismic interpretation maps a possible trap. Which statement should be carried into the drilling proposal?",
+      "explanation": "Geometric closure describes a possible trap. The well provides evidence about rock and fluids at the target.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        }
+      ],
+      "options": [
+        "A mapped trap fixes reservoir porosity.",
+        "A trap exists only after completion.",
+        "Closure alone determines the casing design.",
+        "A trap geometry supports a target but fluids and reservoir quality remain uncertain.",
+        "Closure establishes a commercial accumulation."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "Porosity needs independent rock or log evidence.",
+        "Completion prepares access to an existing formation.",
+        "Well design needs trajectory and formation conditions as well.",
+        "Geometric closure describes a possible trap. The well provides evidence about rock and fluids at the target.",
+        "Commerciality also depends on storage, flow and economics."
+      ],
+      "misconception": "Commerciality also depends on storage, flow and economics."
+    },
+    {
+      "id": "Atlas-1-02",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Completion purpose",
+      "principle": "Completion purpose",
+      "prompt": "Which project milestone creates a controlled production path in a well already drilled to target?",
+      "explanation": "Completion prepares the well to flow through the intended path.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        }
+      ],
+      "options": [
+        "Completion.",
+        "Seismic mapping.",
+        "Transport commissioning."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Completion prepares the well to flow through the intended path.",
+        "This locates a possible target before drilling.",
+        "This concerns fluids after they reach the surface."
+      ],
+      "misconception": "This locates a possible target before drilling."
+    },
+    {
+      "id": "Atlas-1-03",
+      "lesson": 2,
+      "level": 2,
+      "type": "E",
+      "objective": "Depth datum",
+      "principle": "Depth datum",
+      "prompt": "A survey lists 900 m below the rig floor, which is 12 m above ground. Where is that point relative to ground vertically if 900 m is TVD?",
+      "explanation": "Subtract the height of the rig-floor datum from the vertical distance measured from it.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ],
+      "options": [
+        "900 m below ground.",
+        "888 m below ground.",
+        "912 m below ground."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "That assumes the datums coincide.",
+        "Subtract the height of the rig-floor datum from the vertical distance measured from it.",
+        "This adds a height already included in the original distance."
+      ],
+      "misconception": "This adds a height already included in the original distance."
+    },
+    {
+      "id": "Atlas-1-04",
+      "lesson": 2,
+      "level": 2,
+      "type": "F",
+      "objective": "Distance along the well",
+      "principle": "Distance along the well",
+      "prompt": "Synthetic path: 300 m straight down, then 500 m inclined at 60 degrees from vertical. What is endpoint true vertical depth (TVD) in metres below the starting datum?",
+      "explanation": "Vertical component of the inclined section = 500 m × cos 60° = 250 m. Add the vertical section: 300 + 250 = 550 m.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ],
+      "options": [],
+      "correct": [
+        550.0
+      ],
+      "feedback": [],
+      "misconception": "Adding path lengths gives measured depth, 800 m."
+    },
+    {
+      "id": "Atlas-1-05",
+      "lesson": 3,
+      "level": 1,
+      "type": "E",
+      "objective": "Tubular functions",
+      "principle": "Tubular functions",
+      "prompt": "Which component is designed as the usual internal production flow conduit in the simplified completed well?",
+      "explanation": "Tubing provides the internal path through which the well is intended to produce.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ],
+      "options": [
+        "Production tubing.",
+        "Cement sheath.",
+        "Outer casing-to-formation annulus."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Tubing provides the internal path through which the well is intended to produce.",
+        "Cement occupies the casing-to-formation annulus in this model.",
+        "This annulus is normally isolated by the intended cement placement."
+      ],
+      "misconception": "Cement occupies the casing-to-formation annulus in this model."
+    },
+    {
+      "id": "Atlas-1-06",
+      "lesson": 3,
+      "level": 2,
+      "type": "E",
+      "objective": "Cuttings evidence",
+      "principle": "Cuttings evidence",
+      "prompt": "Sand grains collected while circulating arrive later than the bit cuts them. What must be reported with the assigned bed depth?",
+      "explanation": "Cuttings travel upward before collection, so collection time alone can shift a bed pick.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ],
+      "options": [
+        "The planned total depth.",
+        "The estimated circulation lag and the uncertainty on the depth assignment.",
+        "The instantaneous bit depth only."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The end of the program does not assign each sample.",
+        "Cuttings travel upward before collection, so collection time alone can shift a bed pick.",
+        "It describes where the bit is now, rather than where the collected grains originated."
+      ],
+      "misconception": "It describes where the bit is now, rather than where the collected grains originated."
+    },
+    {
+      "id": "Atlas-1-07",
+      "lesson": 4,
+      "level": 3,
+      "type": "E",
+      "objective": "Evidence versus economics",
+      "principle": "Evidence versus economics",
+      "prompt": "Core shows porous sandstone with oil staining. Which unknown matters most before treating the interval as productive?",
+      "explanation": "Staining supports past or present hydrocarbons and porosity supports storage. Neither determines flow.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ],
+      "options": [
+        "Whether sandstone is a sedimentary rock.",
+        "Whether the target was mapped before drilling.",
+        "Whether mobile fluid can flow under representative conditions."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Classification alone does not quantify mobility.",
+        "The sequence of planning does not resolve current flow.",
+        "Staining supports past or present hydrocarbons and porosity supports storage. Neither determines flow."
+      ],
+      "misconception": "Classification alone does not quantify mobility."
+    },
+    {
+      "id": "Atlas-1-08",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Align wells by a common datum",
+      "principle": "Align wells by a common datum",
+      "prompt": "Synthetic survey table. Which well has the deeper marker below sea level?",
+      "explanation": "Aster is 1,058 m below sea level and Birch is 1,067 m below. A common datum reverses the order suggested by the raw figures.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ],
+      "options": [
+        "Birch.",
+        "Aster.",
+        "Same depth."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Aster is 1,058 m below sea level and Birch is 1,067 m below. A common datum reverses the order suggested by the raw figures.",
+        "Its TVD is larger relative to its own floor only.",
+        "Subtracting the two distinct elevations leaves a 9 m difference."
+      ],
+      "misconception": "Its TVD is larger relative to its own floor only.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Well",
+          "Floor elevation above sea (m)",
+          "Marker TVD below floor (m)"
+        ],
+        "rows": [
+          [
+            "Aster",
+            "42",
+            "1100"
+          ],
+          [
+            "Birch",
+            "18",
+            "1085"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-1-09",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Open and cased coverage",
+      "principle": "Open and cased coverage",
+      "prompt": "Use the synthetic configuration table. Which target section can be sampled by a tool that requires direct contact with exposed formation?",
+      "explanation": "Below the casing shoe the wall is exposed to a suitable contact measurement.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ],
+      "options": [
+        "Upper only.",
+        "Lower only.",
+        "Both sections."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "That section gives tool contact with casing.",
+        "Below the casing shoe the wall is exposed to a suitable contact measurement.",
+        "Steel intervenes in the upper section."
+      ],
+      "misconception": "Steel intervenes in the upper section.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Section",
+          "MD range (m)",
+          "Configuration"
+        ],
+        "rows": [
+          [
+            "Upper",
+            "1000–1025",
+            "Steel casing"
+          ],
+          [
+            "Lower",
+            "1025–1060",
+            "Open hole"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-1-10",
+      "lesson": 4,
+      "level": 3,
+      "type": "G",
+      "objective": "Select useful evidence",
+      "principle": "Select useful evidence",
+      "prompt": "Which next measurement directly addresses the key gap for the high-storage interval?",
+      "explanation": "A has direct storage evidence and a gap in flow evidence. A mobility observation targets that gap.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ],
+      "options": [
+        "Repeat the bulk-volume measurement on A first.",
+        "Assume B predicts A.",
+        "A representative flow or mobility measurement in A."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "This could refine storage but would leave the identified flow gap.",
+        "They may have different connected paths and fluid behavior.",
+        "A has direct storage evidence and a gap in flow evidence. A mobility observation targets that gap."
+      ],
+      "misconception": "This could refine storage but would leave the identified flow gap.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Interval",
+          "Core porosity (%)",
+          "Flow evidence"
+        ],
+        "rows": [
+          [
+            "A",
+            "24",
+            "None"
+          ],
+          [
+            "B",
+            "10",
+            "Low measured transmissivity"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-1-11",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Trajectory and layer thickness",
+      "principle": "Trajectory and layer thickness",
+      "prompt": "A horizontal lateral stays in a 3 m layer for 90 m. How should the interval be reported?",
+      "explanation": "Contact distance depends on trajectory relative to the bed. Along-hole length and bed thickness serve different decisions.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ],
+      "options": [
+        "As 90 m along the well in a layer independently estimated to be 3 m thick.",
+        "As a 90 m true bed thickness.",
+        "As a 3 m exposed interval along the well."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Contact distance depends on trajectory relative to the bed. Along-hole length and bed thickness serve different decisions.",
+        "This treats a near-parallel path as a perpendicular crossing.",
+        "This ignores the actual in-layer trajectory."
+      ],
+      "misconception": "This treats a near-parallel path as a perpendicular crossing."
+    },
+    {
+      "id": "Atlas-1-12",
+      "lesson": 4,
+      "level": 4,
+      "type": "E",
+      "objective": "Representativeness",
+      "principle": "Representativeness",
+      "prompt": "One small, well-preserved core plug has high permeability, but the surrounding logged interval is heterogeneous. What use of the plug is most defensible?",
+      "explanation": "A laboratory plug measures its own sampled material. Scaling to the interval requires evidence about variation and connectivity.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "SCHON",
+          "section": "§1.2, Fundamental problems and the way we go; §2.1, Reservoir rock types"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§2.4–2.5, Permeability and Core analysis"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Exploration with Wireline Logs, pp. 1-1–1-2"
+        }
+      ],
+      "options": [
+        "Discard the plug entirely.",
+        "Use it as a local measurement and test whether its facies and scale represent the interval.",
+        "Assign the plug value across the full interval."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "It still anchors a local interpretation.",
+        "A laboratory plug measures its own sampled material. Scaling to the interval requires evidence about variation and connectivity.",
+        "This assumes uniformity the log calls into question."
+      ],
+      "misconception": "This assumes uniformity the log calls into question."
+    },
+    {
+      "id": "Atlas-1-13",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Plan measurements across a completion boundary",
+      "principle": "Plan measurements across a completion boundary",
+      "prompt": "A target spans the planned casing shoe. Casing installation timing is fixed. What should the evaluation request specify?",
+      "explanation": "The same output may need different sensing methods across exposed rock and steel. A documented gap lets the client revise the decision.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ],
+      "options": [
+        "One exposed-wall measurement across both sections.",
+        "Only total well depth.",
+        "The required evidence in each section, tool compatibility and any gaps the boundary creates."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The tool would see casing in the upper section.",
+        "It omits the boundary and measurement environment.",
+        "The same output may need different sensing methods across exposed rock and steel. A documented gap lets the client revise the decision."
+      ],
+      "misconception": "The tool would see casing in the upper section."
+    },
+    {
+      "id": "Atlas-1-S1",
+      "lesson": 3,
+      "level": 2,
+      "type": "B",
+      "objective": "Components and boundaries",
+      "prompt": "Which statements distinguish the well components in a conventional cemented completion?",
+      "options": [
+        "Casing lines part of the well.",
+        "Production tubing normally provides an internal flow conduit.",
+        "The wellbore is the cement sheath alone.",
+        "Casing and tubing always have the same function."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": [
+        "Casing lines and supports the borehole section.",
+        "The completion routes production through tubing.",
+        "The wellbore is the drilled opening.",
+        "They serve distinct structural and flow roles."
+      ],
+      "explanation": "Casing lines and supports the borehole section. The completion routes production through tubing. The wellbore is the drilled opening. They serve distinct structural and flow roles.",
+      "principle": "Components and boundaries",
+      "misconception": "The wellbore is the drilled opening.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.1, Introduction, mud logging and drill cuttings"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 3, Barriers, casing and cement"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.4, The tool (probe) and the environment of measurement"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-1-S2",
+      "lesson": 2,
+      "level": 2,
+      "type": "C",
+      "objective": "Depth geometry",
+      "prompt": "Classify each statement for a straight section inclined 60 degrees from vertical.",
+      "options": [
+        "Its vertical component is half its length.",
+        "Its measured length is the vertical projection.",
+        "Vertical depth needs a reference datum."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "cos 60° = 0.5.",
+        "Measured length follows the section.",
+        "Depth is measured from a named datum."
+      ],
+      "explanation": "cos 60° = 0.5. Measured length follows the section. Depth is measured from a named datum.",
+      "principle": "Depth geometry",
+      "misconception": "Measured length follows the section.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Well Completion, body §§VIII.3–VIII.5, casing, cement and well paths"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+        },
+        {
+          "source": "GW",
+          "section": "§3.3, Construction Logs, deviation logs"
+        }
+      ]
+    }
+  ],
+  "cases": []
+}

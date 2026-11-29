@@ -1,0 +1,1048 @@
+{
+  "lessons": [
+    {
+      "title": "Trace one reading from tool to screen",
+      "problem": "You can see an electrical signal in the truck. What else do you need before it can become a useful well log?",
+      "sections": [
+        {
+          "title": "Follow the physical connection",
+          "text": "Conventional **electric-line logging** uses a cable to support a downhole assembly and connect instruments electrically with a surface unit. A winch stores and moves the cable. Grooved wheels called sheaves guide its direction. The surface unit may be in a truck, skid or cabin. These functions are different: the winch moves line, the sheave guides it, and the acquisition equipment records the measurement."
+        },
+        {
+          "title": "Build a depth-indexed record",
+          "text": "**A sensor responds to its surroundings**. Electronics turn this response into data. A system for transmitting information remotely is called telemetry. The acquisition system pairs a reading with a depth estimate. In a conventional display, depth runs down the page and the physical signal varies from left to right. The curve can now be compared with a rock sample or with another curve at a corresponding depth."
+        },
+        {
+          "title": "Describe a break in the chain",
+          "text": "If the tool is producing credible values but the **depth channel is missing**, the team may have a time series without a trustworthy depth log. If the depth channel is present but sensor telemetry stops, the location may be known while the measurement is missing. These cases lead to different checks and different limitations in the handover."
+        }
+      ],
+      "example": "Synthetic record: at 510 m MD a detector returns 40 counts per second. The next point at 511 m returns 51 counts per second. Plot depth vertically and count rate horizontally. Two points show a change in the observed response; identifying a rock layer requires more context.",
+      "takeaway": "A usable log joins a physical response, a reported unit and a referenced depth.",
+      "checkpoint": "A detector records normally while its depth data freeze. Which part of the resulting log loses reliability?",
+      "answer": "The association between each reading and the formation interval. The count readings may remain valid while their positions are uncertain.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "visual": "assets/journey-2/signal-path.svg",
+      "caption": "Original schematic of a conventional logging system. Cable movement, depth and instrument signals have different functions."
+    },
+    {
+      "title": "Choose conveyance and instrument functions",
+      "problem": "A client asks for wireline service. One task involves shifting a downhole component. A second requires a continuous sensor display in the surface cabin. Are these the same kind of job?",
+      "sections": [
+        {
+          "title": "Start with the task",
+          "text": "Wireline is a broad service family. **Conventional slickline** is a smooth wire used for mechanical intervention, such as carrying or retrieving a device. Conventional electric line, often called e-line, contains insulated conductors. It can carry an instrument assembly and provide the power or communications required for a live measurement. A job description should identify the task and the needed link. Some instruments can store data in memory for later recovery."
+        },
+        {
+          "title": "Read a toolstring as an assembly",
+          "text": "A toolstring **combines compatible modules**. In a simplified electric-line assembly, the cable head connects the line to the tools, a telemetry section handles communication, and sensor sections generate distinct readings. The supporting cable and telemetry section each have a job even though neither identifies the reservoir fluid. Tool combinations depend on the objective, access, environment and equipment compatibility."
+        },
+        {
+          "title": "Give each sensor its position",
+          "text": "A **stack of sensors has physical length**. When the upper sensor is at a marker, a lower sensor can still be deeper in the hole. A common depth reference and the instrument offsets allow curves from different sensors to be located consistently. If the well is strongly deviated, gravity may be insufficient to move a freely suspended assembly to the target. A planned electronic connection says little about whether the assembly can reach that depth."
+        }
+      ],
+      "example": "Synthetic assembly: a lower detector sits 2 m below an upper detector along a straight vertical toolstring. If the upper detector is at 700 m MD, the lower one is at 702 m MD. Their simultaneous readings belong to different positions until the offsets are accounted for.",
+      "takeaway": "Separate three questions: what carries the tools, what each sensor measures and how the readings reach the surface.",
+      "checkpoint": "Would a mechanical retrieval job by itself require a live electrical link?",
+      "answer": "No. The task may be performed with appropriate mechanical tools on conventional slickline. Confirm the particular task and equipment before deciding.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "visual": "assets/journey-2/line-and-tools.svg",
+      "caption": "Original comparison of conventional slickline and electric line with an enlarged, conceptual sensor assembly. Modules and offsets are illustrative."
+    },
+    {
+      "title": "Compare wireline, MWD and LWD",
+      "problem": "The drilling team wants to know whether it is steering along the target now. The evaluation team also wants a separate record after drilling. Why might they ask for different measurements?",
+      "sections": [
+        {
+          "title": "Place instruments in time and space",
+          "text": "**Measurement while drilling (MWD)** places instruments in the drilling assembly. Directional measurements such as inclination and azimuth help describe the path. Azimuth is the compass direction of the trajectory. Logging while drilling (LWD) also uses instruments in the drilling assembly, with particular emphasis on formation responses. These terms can overlap in usage. State which physical measurement is required."
+        },
+        {
+          "title": "Compare the conditions sampled",
+          "text": "An LWD sensor can examine a **newly drilled interval** as it passes its position behind the bit. A later conventional wireline run revisits the drilled section on cable. Between the two observations, fluid from the drilling mud can enter permeable rock near the borehole. This is invasion. A difference in readings can reflect timing, investigation volume or different tool physics. A mismatch alone gives no proof of instrument failure."
+        },
+        {
+          "title": "Choose evidence that can inform the decision",
+          "text": "If a **steering decision is needed while drilling**, a later wireline run cannot supply it in time. If the objective is to revisit a selected interval, a separate wireline survey may offer suitable measurements if access permits. Some drilling-based instruments send selected information to surface and also keep a downhole record. Timing, access and technology affect availability. Avoid treating a specific vendor configuration as universal."
+        }
+      ],
+      "example": "Illustrative comparison: a drilling assembly records a natural gamma response near a boundary. A later wireline gamma curve can be compared after checking the depth references and measurement characteristics. The two curves may support correlation even if every reading is not identical.",
+      "takeaway": "Select the method by measurement objective, acquisition time, tool location and physical access.",
+      "checkpoint": "What would make an LWD curve more useful than a later wireline curve for a steering decision?",
+      "answer": "It is acquired during drilling and may supply relevant formation evidence while the trajectory decision can still be changed.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ],
+      "visual": "assets/journey-2/acquisition-timing.svg",
+      "caption": "Original timeline comparing directional and formation measurements during drilling with a later cable-conveyed survey."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J2-Q01",
+      "journey": 2,
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Recognize the depth requirement for logging.",
+      "prompt": "A detector signal is being transmitted correctly. What extra record is essential for a depth-indexed curve?",
+      "options": [
+        "Customer name only",
+        "A depth estimate paired with each response",
+        "Colour of the tool housing",
+        "Drilling rig age",
+        "Type of vehicle parked nearby"
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "A customer name cannot position the readings.",
+        "A depth reference links the response to the sampled interval.",
+        "Appearance provides no position data.",
+        "Rig age cannot locate a measurement.",
+        "Vehicle type cannot establish downhole depth."
+      ],
+      "explanation": "A log needs a physical response and the location to which it applies.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q02",
+      "journey": 2,
+      "lesson": 1,
+      "type": "B",
+      "level": 2,
+      "objective": "Associate surface equipment with its function.",
+      "prompt": "Select the valid equipment–function pairs.",
+      "options": [
+        "Winch — take up or pay out line",
+        "Sheave — determine formation fluid type",
+        "Acquisition system — record sensor data",
+        "Depth channel — help locate readings"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": [
+        "The winch handles line movement.",
+        "A sheave guides the line around a change in direction.",
+        "The surface system records a measurement.",
+        "Depth provides the position component."
+      ],
+      "explanation": "Distinguish mechanical transmission of load from electrical transmission and recording of data.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q03",
+      "journey": 2,
+      "lesson": 2,
+      "type": "F",
+      "level": 2,
+      "objective": "Apply a sensor offset along the well.",
+      "prompt": "A straight vertical assembly has a lower sensor 3 m below an upper one. At this instant the upper sensor is at 612 m MD. Enter the lower sensor depth in metres.",
+      "options": [],
+      "correct": [
+        615
+      ],
+      "feedback": [],
+      "explanation": "1. The reference is the upper sensor at 612 m. 2. Downward offset increases measured depth. 3. Add 3 m to obtain 615 m. Both depths use the same reference.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q04",
+      "journey": 2,
+      "lesson": 2,
+      "type": "C",
+      "level": 2,
+      "objective": "Distinguish conveyance from service.",
+      "prompt": "Classify the statements about conventional wireline equipment.",
+      "options": [
+        "Conventional slickline can carry mechanical intervention tools.",
+        "Every wireline job produces a live formation log.",
+        "Conductors in electric line permit a live electrical connection.",
+        "All sensors joined in one toolstring occupy the same physical depth at the same instant."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "True. Mechanical intervention is a common slickline purpose.",
+        "False. Wireline covers mechanical services as well as logging.",
+        "True. Conductors provide an electrical path to compatible tools.",
+        "False. Sensors can be spaced along the assembly."
+      ],
+      "explanation": "Describe the task separately from the line and the instrument.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q05",
+      "journey": 2,
+      "lesson": 3,
+      "type": "D",
+      "level": 3,
+      "objective": "Relate acquisition timing to the drilling decision.",
+      "prompt": "Assertion: A separate wireline run performed tomorrow cannot guide a steering choice that must be made today. Reason: Evidence must reach the decision maker while that choice can still be changed.",
+      "options": [
+        "Both statements are true, and the reason explains the assertion.",
+        "Both statements are true, but the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The time requirement explains the limitation.",
+        "Both are true, and the second directly explains the first.",
+        "The reason describes a real information deadline.",
+        "A future run cannot guide a decision already closed.",
+        "Both propositions are true."
+      ],
+      "explanation": "Consider when a useful answer becomes available, as well as which physical response it contains.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q06",
+      "journey": 2,
+      "lesson": 3,
+      "type": "E",
+      "level": 3,
+      "objective": "Interpret differences between logging methods.",
+      "prompt": "A later wireline resistivity response differs from an LWD response near the same target. Which starting hypothesis is most defensible?",
+      "options": [
+        "The later tool must be faulty.",
+        "The difference proves the reservoir was fully depleted.",
+        "Depth references, investigation volumes and invasion may contribute.",
+        "The LWD result must always be correct."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "A mismatch has several possible causes.",
+        "A changed electrical response does not uniquely identify depletion.",
+        "Compare these differences before assigning a cause.",
+        "Timing alone cannot certify an instrument."
+      ],
+      "explanation": "Establish that the curves sample comparable rock and comparable conditions before diagnosing a fault.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q07",
+      "journey": 2,
+      "lesson": 1,
+      "type": "G",
+      "level": 3,
+      "objective": "Communicate a data-path failure accurately.",
+      "prompt": "During a synthetic run, the depth encoder continues registering movement. The sensor data stream becomes empty. Which note should go in the record?",
+      "options": [
+        "The whole interval is a uniform formation.",
+        "Depth was recorded, but sensor responses are missing over the affected interval.",
+        "The missing responses should be plotted as zero.",
+        "The tool certainly broke mechanically."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Uniform rock would still produce observations.",
+        "This distinguishes the working channel from the missing one.",
+        "Zero is a possible measurement and would misrepresent a gap.",
+        "Several unconfirmed causes remain."
+      ],
+      "explanation": "Missing data should stay identifiable until the team establishes the cause and any valid recovery.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ]
+    },
+    {
+      "id": "J2-Q08",
+      "journey": 2,
+      "lesson": 2,
+      "type": "A",
+      "level": 2,
+      "objective": "Identify the access constraint independently of telemetry.",
+      "prompt": "A proposed electric-line toolstring has a working telemetry link. What remains important in a strongly deviated well?",
+      "options": [
+        "Whether the tool can physically reach the requested interval",
+        "Whether all curves are gamma ray curves",
+        "Whether the casing is exactly vertical everywhere",
+        "Whether the client owns a refinery",
+        "Whether a signal is a direct measurement of oil flow"
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Cable support and communication do not ensure conveyance through a highly deviated path.",
+        "The sensor family depends on the evaluation question.",
+        "The problem already specifies a deviated path.",
+        "Downstream ownership is irrelevant to access.",
+        "The service may measure many properties, and oil flow is a separate question."
+      ],
+      "explanation": "Check physical access and measurement suitability as separate parts of planning.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-2-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "A",
+      "objective": "Depth-indexed acquisition",
+      "principle": "Depth-indexed acquisition",
+      "prompt": "What joins a sensor sample to the plotted interval in a conventional wireline log?",
+      "explanation": "The value becomes a depth trace when the logging system pairs it with a depth reference.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "options": [
+        "The customer's requested start depth.",
+        "The cable voltage alone.",
+        "The sensor serial number.",
+        "An assigned tool depth tied to a defined reference.",
+        "Winch capacity alone."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "Requested coverage is a planning value.",
+        "Electrical power does not identify sample position.",
+        "Identity supports traceability but does not establish depth.",
+        "The value becomes a depth trace when the logging system pairs it with a depth reference.",
+        "Capacity concerns the equipment, not the coordinate of a sample."
+      ],
+      "misconception": "Capacity concerns the equipment, not the coordinate of a sample."
+    },
+    {
+      "id": "Atlas-2-02",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Sheave function",
+      "principle": "Sheave function",
+      "prompt": "What does a sheave contribute to the basic surface layout?",
+      "explanation": "The sheave provides a rotating guided path. Acquisition and depth recording belong to the measurement system.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "options": [
+        "It guides the moving line through a change of direction.",
+        "It converts formation signals into porosity.",
+        "It replaces the winch."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The sheave provides a rotating guided path. Acquisition and depth recording belong to the measurement system.",
+        "That is an interpretation task.",
+        "The winch pays out and recovers the line."
+      ],
+      "misconception": "That is an interpretation task."
+    },
+    {
+      "id": "Atlas-2-03",
+      "lesson": 2,
+      "level": 1,
+      "type": "E",
+      "objective": "Conveyance choice",
+      "principle": "Conveyance choice",
+      "prompt": "A job requires a continuous conventional electrical signal path from the tool to surface. Which line fits that requirement?",
+      "explanation": "Electric line supports the stated wired link.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "options": [
+        "Either line based solely on strength.",
+        "Electric line with conductors.",
+        "Plain mechanical slickline without conductors."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Strength and telemetry are distinct requirements.",
+        "Electric line supports the stated wired link.",
+        "This can convey tools but cannot provide the stated wired link."
+      ],
+      "misconception": "This can convey tools but cannot provide the stated wired link."
+    },
+    {
+      "id": "Atlas-2-04",
+      "lesson": 3,
+      "level": 2,
+      "type": "E",
+      "objective": "While-drilling information",
+      "principle": "While-drilling information",
+      "prompt": "A geosteering decision is needed before the next section is drilled. Which acquisition timing fits that decision?",
+      "explanation": "The observation must reach the team before the steering decision.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ],
+      "options": [
+        "Use wireline after the entire section is drilled.",
+        "Use only the final completion record.",
+        "Use suitable measurements acquired while drilling."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That would serve a later interpretation question.",
+        "It is made after the decision.",
+        "The observation must reach the team before the steering decision."
+      ],
+      "misconception": "That would serve a later interpretation question."
+    },
+    {
+      "id": "Atlas-2-05",
+      "lesson": 2,
+      "level": 2,
+      "type": "F",
+      "objective": "Sensor reference positions",
+      "principle": "Sensor reference positions",
+      "prompt": "Synthetic ascending run. A sensor 1.4 m above the tool base responds when the base is at 905.8 m MD. What is the sensor MD in metres?",
+      "explanation": "Depth increases downward. Subtract the upward reference distance: 905.8 m − 1.4 m = 904.4 m.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "options": [],
+      "correct": [
+        904.4
+      ],
+      "feedback": [],
+      "misconception": "Direction of travel does not reverse the depth sign."
+    },
+    {
+      "id": "Atlas-2-06",
+      "lesson": 1,
+      "level": 2,
+      "type": "E",
+      "objective": "Track identity",
+      "principle": "Track identity",
+      "prompt": "Two traces have the same numeric range but one reports voltage and one reports counts. What connects a display value to its physical meaning?",
+      "explanation": "A plotted number has no physical interpretation until its quantity and measurement origin are identified.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "options": [
+        "The colour without a legend.",
+        "The channel name, units and instrument information.",
+        "The similarity of the scales."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Colours are presentation choices.",
+        "A plotted number has no physical interpretation until its quantity and measurement origin are identified.",
+        "Different quantities can share numeric ranges."
+      ],
+      "misconception": "Different quantities can share numeric ranges."
+    },
+    {
+      "id": "Atlas-2-07",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Tool offsets and coverage",
+      "principle": "Tool offsets and coverage",
+      "prompt": "The tool base can reach 1200 m MD. Which sensor reaches the 1199 m marker?",
+      "explanation": "Its maximum depth is 1199.5 m. The upper sensor reaches only 1197 m.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "options": [
+        "Both.",
+        "Neither.",
+        "Lower sensor only."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The 1200 m figure applies to the base, not every module.",
+        "The lower sensor extends beyond the marker.",
+        "Its maximum depth is 1199.5 m. The upper sensor reaches only 1197 m."
+      ],
+      "misconception": "The 1200 m figure applies to the base, not every module.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Module",
+          "Distance above base (m)"
+        ],
+        "rows": [
+          [
+            "Upper sensor",
+            "3"
+          ],
+          [
+            "Lower sensor",
+            "0.5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-2-08",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Measurement timing",
+      "principle": "Measurement timing",
+      "prompt": "Which pair can test whether a formation response changed between drilling and a later wireline run?",
+      "explanation": "Both record natural gamma at different times. Differences can also reflect tool response and environment.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ],
+      "options": [
+        "A and C, after checking alignment and response comparability.",
+        "A and B.",
+        "B and C."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Both record natural gamma at different times. Differences can also reflect tool response and environment.",
+        "Different quantities acquired at similar times cannot test the stated change.",
+        "Inclination describes well geometry."
+      ],
+      "misconception": "Different quantities acquired at similar times cannot test the stated change.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Record",
+          "Acquisition",
+          "Quantity"
+        ],
+        "rows": [
+          [
+            "A",
+            "During drilling",
+            "Gamma ray"
+          ],
+          [
+            "B",
+            "During drilling",
+            "Inclination"
+          ],
+          [
+            "C",
+            "After drilling",
+            "Gamma ray"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-2-09",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Channel-specific troubleshooting",
+      "principle": "Channel-specific troubleshooting",
+      "prompt": "Which observation most strongly localizes the recorded fault to one measurement path?",
+      "explanation": "The evidence narrows the symptom to A or its processing path. A shared dependency can still contribute.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "options": [
+        "A alone disappears, proving a damaged detector.",
+        "B and depth remain valid while A disappears.",
+        "Depth remains valid, proving calibration."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Several points on A's path could fail.",
+        "The evidence narrows the symptom to A or its processing path. A shared dependency can still contribute.",
+        "Depth tagging says nothing about amplitude calibration."
+      ],
+      "misconception": "Depth tagging says nothing about amplitude calibration.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Sample",
+          "Depth tag",
+          "Channel A",
+          "Channel B"
+        ],
+        "rows": [
+          [
+            "1",
+            "Valid",
+            "Present",
+            "Present"
+          ],
+          [
+            "2",
+            "Valid",
+            "Missing",
+            "Present"
+          ],
+          [
+            "3",
+            "Valid",
+            "Missing",
+            "Present"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-2-10",
+      "lesson": 2,
+      "level": 3,
+      "type": "E",
+      "objective": "Tool combination trade-off",
+      "principle": "Tool combination trade-off",
+      "prompt": "A longer tool combination saves a run but one sensor will sit above the lowest target even when the base reaches its limit. What is the first technical trade-off?",
+      "explanation": "Saving time has value only if the data still meet the objective. Sensor offsets matter.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "options": [
+        "Cable colour versus log scale.",
+        "Combine tools because the base reaches target.",
+        "Run efficiency versus coverage by the specific sensor required at the bottom."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Neither controls vertical reach.",
+        "Base reach does not establish sensor reach.",
+        "Saving time has value only if the data still meet the objective. Sensor offsets matter."
+      ],
+      "misconception": "Neither controls vertical reach."
+    },
+    {
+      "id": "Atlas-2-11",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Different acquisition environments",
+      "principle": "Different acquisition environments",
+      "prompt": "Near-well resistivity from LWD and later wireline differs at matched depths. Which first interpretation is justified?",
+      "explanation": "Depth matching removes one cause. Time, tool geometry and environmental effects still differ.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ],
+      "options": [
+        "Changes in invasion and differences in response are plausible, requiring details of timing and sensitivity.",
+        "The reservoir fluid necessarily moved across the entire formation.",
+        "The later run is intrinsically correct."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Depth matching removes one cause. Time, tool geometry and environmental effects still differ.",
+        "The observation is near-well and the tools may respond differently.",
+        "Acquisition timing does not establish accuracy."
+      ],
+      "misconception": "The observation is near-well and the tools may respond differently."
+    },
+    {
+      "id": "Atlas-2-12",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "Independent evidence",
+      "principle": "Independent evidence",
+      "prompt": "Depth moves normally and all live downhole channels freeze at the same time. Which record helps narrow a common cause first?",
+      "explanation": "A shared interruption is plausible. Status and timestamps test whether the event coincides with communication loss.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "GW",
+          "section": "Ch. 2, Geophysical Logging Methods and Equipment"
+        }
+      ],
+      "options": [
+        "Change the depth datum and compare.",
+        "Time-aligned channel and communication status with the raw files retained.",
+        "A smoothed curve preview only."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Depth offset cannot explain frozen values at distinct timestamps.",
+        "A shared interruption is plausible. Status and timestamps test whether the event coincides with communication loss.",
+        "Smoothing may hide the discontinuity."
+      ],
+      "misconception": "Smoothing may hide the discontinuity."
+    },
+    {
+      "id": "Atlas-2-13",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Mechanical access and acquisition design",
+      "principle": "Mechanical access and acquisition design",
+      "prompt": "A highly deviated section is accessible while drilling. The planned gravity-conveyed run has uncertain reach. What should the engineer discuss before committing coverage?",
+      "explanation": "Limits belong in the design decision while the customer can still choose another way to obtain the objective.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ],
+      "options": [
+        "Promise full coverage if cable length is sufficient.",
+        "Assume every drilling measurement substitutes for every wireline measurement.",
+        "Compare acquisition options against the required interval, sensor capabilities and verified reach constraints."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Cable length alone cannot establish reach or force transfer.",
+        "The methods can have different sensitivities and coverage.",
+        "Limits belong in the design decision while the customer can still choose another way to obtain the objective."
+      ],
+      "misconception": "Cable length alone cannot establish reach or force transfer."
+    },
+    {
+      "id": "Atlas-2-S1",
+      "lesson": 3,
+      "level": 2,
+      "type": "D",
+      "objective": "Acquisition timing",
+      "prompt": "Assertion: A wireline curve acquired after drilling cannot inform an earlier steering decision. Reason: The steering decision requires information available when it is made.",
+      "options": [
+        "Both true and the reason explains the assertion.",
+        "Both true and the reason does not explain the assertion.",
+        "Assertion true and reason false.",
+        "Assertion false and reason true.",
+        "Both false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Both statements are true. The acquisition occurs after the decision, which directly explains why it cannot guide that decision.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion."
+      ],
+      "explanation": "Both statements are true. The acquisition occurs after the decision, which directly explains why it cannot guide that decision.",
+      "principle": "Acquisition timing",
+      "misconception": "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.2–3.4, Principle of log measurement, Logging methods and environment of measurement"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 2, Benefits of MWD and Wireline/MWD Comparison, pp. 2-3–2-4"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-2-S2",
+      "lesson": 2,
+      "level": 3,
+      "type": "B",
+      "objective": "Combined toolstring planning",
+      "prompt": "Which statements should be considered when a new module is added to a logging string?",
+      "options": [
+        "The sensor offset may change.",
+        "The cable automatically resets all new tool offsets correctly.",
+        "Reach should be checked for each required sensor.",
+        "Every modular tool provides the same measurement."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "The new stack can change a sensor position relative to the depth reference.",
+        "The acquisition configuration must reflect the string actually run.",
+        "A sensor can sit above the deepest depth reached by the base.",
+        "Each sensor responds to a particular physical quantity."
+      ],
+      "explanation": "The new stack can change a sensor position relative to the depth reference. The acquisition configuration must reflect the string actually run. A sensor can sit above the deepest depth reached by the base. Each sensor responds to a particular physical quantity.",
+      "principle": "Combined toolstring planning",
+      "misconception": "The acquisition configuration must reflect the string actually run.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Equipment, sheave wheels, Slickline and Electric Line (E-line)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement, pp. 28–32"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 11, Tool Combinations, p. 11-2"
+        }
+      ]
+    }
+  ],
+  "cases": []
+}

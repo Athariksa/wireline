@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" role="img" aria-labelledby="title desc">
+<title id="title">Compare a main pass and a repeat section</title><desc id="desc">Two synthetic gamma profiles have corresponding high points at 810 and 816 metres on the main pass, and 810.5 and 816.5 metres on the repeat. Both suggest shifting the repeat by minus half a metre.</desc>
+<style>
+  text { font-family: "Segoe UI", Arial, sans-serif; fill: #e3f0e9; }
+  .head { font-size: 19px; font-weight: 650; }
+  .body { font-size: 15px; }
+  .meta { font-size: 13px; fill: #adc7c3; }
+  .amber { fill: #f1c78b; }
+  .mint { fill: #82d3b7; }
+  .panel { fill: #1c3941; stroke: #416369; }
+  .rule { fill: none; stroke: #739493; stroke-width: 1.5; }
+  .primary { fill: none; stroke: #82d3b7; stroke-width: 2.8; }
+  .contrast { fill: none; stroke: #f1c78b; stroke-width: 2.8; }
+</style>
+<rect width="690" height="270" rx="13" fill="#122e38"/>
+<text x="22" y="32" class="head">Find the same two markers</text>
+<text x="22" y="55" class="meta">Depth increases down each track. Gamma response increases to the right.</text>
+<text x="166" y="83" class="body mint" text-anchor="middle">Main pass</text>
+<text x="363" y="83" class="body amber" text-anchor="middle">Recorded repeat</text>
+<text x="21" y="109" class="meta">810 m</text><path d="M80 105h366" class="rule"/>
+<text x="21" y="157" class="meta">813 m</text><path d="M80 153h366" class="rule"/>
+<text x="21" y="205" class="meta">816 m</text><path d="M80 201h366" class="rule"/>
+<path d="M108 88l9 8 80 9-79 9 18 16-5 14 14 13-24 16 8 17 68 11-83 10 13 18" class="primary"/>
+<path d="M305 96l9 8 80 9-79 9 18 16-5 14 14 13-24 16 8 17 68 11-83 10 13 18" class="contrast"/>
+<circle cx="197" cy="105" r="3.3" fill="#eef6e9"/>
+<circle cx="197" cy="201" r="3.3" fill="#eef6e9"/>
+<circle cx="394" cy="113" r="3.3" fill="#eef6e9"/>
+<circle cx="394" cy="209" r="3.3" fill="#eef6e9"/>
+<rect x="463" y="87" width="205" height="141" rx="7" class="panel"/>
+<text x="477" y="115" class="body mint">Test a constant shift</text>
+<text x="477" y="145" class="meta">810.0 − 810.5 = −0.5 m</text>
+<text x="477" y="168" class="meta">816.0 − 816.5 = −0.5 m</text>
+<text x="477" y="202" class="body">Both pairs agree.</text>
+<text x="22" y="251" class="meta">Synthetic traces. Preserve the unshifted repeat as a separate record.</text>
+</svg>

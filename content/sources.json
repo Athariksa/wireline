@@ -1,0 +1,118 @@
+[
+  {
+    "id": "INTEQ",
+    "title": "Advanced Wireline & MWD Procedures Manual",
+    "author": "Baker Hughes INTEQ, Technical Publications Group",
+    "date": "1992",
+    "filename": "3201f597f328d7f948a9eacc34d566a1.md",
+    "coverage": "Historical petroleum logging reference for reservoir properties, tool families, survey quality, field planning and formation tests. MWD means measurement while drilling.",
+    "journeys": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "locators": [
+      "Ch. 1, Review of Wireline Basics, pp. 1-1 and 1-5 onward",
+      "Ch. 2, Wireline/MWD Comparison, p. 2-4",
+      "Chs. 3–5, spontaneous potential, gamma ray, resistivity and porosity logs",
+      "Ch. 9, Quality Control",
+      "Ch. 11, Prior to Wireline Logging Operations, p. 11-1; Repeat Sections, p. 11-9; Repeat Formation Tester, p. 11-14",
+      "Appendix A, Wireline Calibration Theory, p. A-4"
+    ],
+    "limitations": "Revision A, August 1992. Marked confidential. Equipment, procedures and numerical criteria describe that period. The extraction contains broken tables and merged headers."
+  },
+  {
+    "id": "SCHON",
+    "title": "Basic Well Logging and Formation Evaluation",
+    "author": "Jürgen Schön, Bookboon",
+    "date": "2015",
+    "filename": "basic-well-logging-and-formation-evaluation.md",
+    "coverage": "An introduction to reservoir properties, log acquisition, the physics of common tools and interpretation. Worked examples connect the measurements to geological assumptions.",
+    "journeys": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "locators": [
+      "§1.2, Fundamental problems and the way we go, p. 10",
+      "§§2.1–2.5, rock types, pore space, fluids, permeability and core analysis, pp. 14–25",
+      "§3.2, Principle of log measurement, p. 28; §3.4, measurement environment, p. 36",
+      "§§4.1–4.6, borehole geometry through imaging, beginning p. 41",
+      "§§5.1 and 5.4–5.6, interpretation, porosity and water saturation",
+      "§§7.1–7.3, sandstone, shaly sand and carbonate examples"
+    ],
+    "limitations": "First edition. Some equations, figures and symbols have lost their layout in the text export. Numeric worked examples need the typeset original before reuse."
+  },
+  {
+    "id": "GW",
+    "title": "Geophysical Logging for Hydrogeology",
+    "author": "John H. Williams and Frederick L. Paillet, The Groundwater Project",
+    "date": "2023",
+    "filename": "geophysical-logging-for-hydrogeology.md",
+    "coverage": "Groundwater examples illustrate electric-line systems, natural gamma, borehole imaging and combining logs with independent measurements.",
+    "journeys": [
+      2,
+      3,
+      4,
+      7,
+      8
+    ],
+    "locators": [
+      "§2, Geophysical Logging Methods and Equipment",
+      "§3.4, Petrophysical Logs, including §3.4.1, Gamma Logs",
+      "§3.5, Image Logs",
+      "§4, Integrating Geophysical Logs and Other Borehole Measurements"
+    ],
+    "limitations": "The examples concern aquifers. Oilfield fluid systems and job conditions need their own evidence. The source includes a direct-distribution restriction. Figures and linked worksheets were outside this review."
+  },
+  {
+    "id": "MAB",
+    "title": "Wellwork and Completion — Mencerdaskan Anak Bangsa II (MAB II)",
+    "author": "PT Chevron Pacific Indonesia, Wellwork & Completion",
+    "date": "2011 (foreword)",
+    "filename": "MAB 2 (1).md",
+    "coverage": "An Indonesian-language internal training module on well construction, completions, workovers, job planning and hazard analysis.",
+    "journeys": [
+      1,
+      5,
+      6
+    ],
+    "locators": [
+      "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)",
+      "Pre Job Meeting, body §II.3 (contents §I.3)",
+      "Well Completion, body §§VIII.1 and VIII.3–VIII.5 (contents §§VII.1 and VII.3–VII.5)"
+    ],
+    "limitations": "The foreword is dated 5 December 2011. Internal-use and reproduction notices apply. Company practices are historical. Some chapter numbers differ between the contents and body."
+  },
+  {
+    "id": "WCS",
+    "title": "Well Control for the Wireline Operator",
+    "author": "Well Control School",
+    "date": "2018",
+    "filename": "WCS-MAN-011-Wireline-Operator.md",
+    "coverage": "Training text covering intervention types, well pressure, barriers, cable types, planning, stop-work authority and equipment testing.",
+    "journeys": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "locators": [
+      "Ch. 1, Workover and Intervention Operations",
+      "Chs. 2–3, Well Control Principles and Barriers",
+      "Ch. 7, Equipment, including Uses of Slickline and Limitations of Slickline",
+      "Ch. 8, Procedures, Pre-Job Meeting and Stop Work Authority, pp. 8-25–8-26",
+      "Ch. 11, Equipment Testing"
+    ],
+    "limitations": "First edition, WCS MAN-011. Some material concerns drilling or workover. Pressure-control arrangements and procedures require current, site-specific authorization. Diagrams and tables have incomplete text rendering."
+  }
+]

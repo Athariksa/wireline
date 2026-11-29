@@ -1,0 +1,1200 @@
+{
+  "lessons": [
+    {
+      "title": "Choose a measurement for the unresolved question",
+      "problem": "Two intervals have similar conventional logs. One may contain fractures, the other a porous matrix. Which observation would distinguish them?",
+      "sections": [
+        {
+          "title": "Image the borehole wall",
+          "text": "An **acoustic borehole imager** transmits sound through borehole fluid and records reflected amplitude and travel time around the wall. An oriented image unwraps this cylinder into a flat strip. A dipping planar boundary can appear as a wave across that strip. Both bedding and fractures can make this geometry. Wall condition, orientation and image quality matter when naming the feature."
+        },
+        {
+          "title": "Explore fluid in pore space",
+          "text": "**Nuclear magnetic resonance (NMR)** detects a signal from hydrogen in pore fluids after excitation. Its decay contains a distribution of relaxation times. T₂ is the transverse relaxation time, usually shown in milliseconds. Shorter and longer components can help distinguish fluid populations under an appropriate rock and fluid model. Surface properties, fluid type and acquisition conditions affect this interpretation."
+        },
+        {
+          "title": "Test formation conditions locally",
+          "text": "A formation tester can **observe pressure response** at a selected station and may obtain a fluid sample. A pressure estimate needs adequate communication with the formation and a representative response. Compare pressure stations at equivalent reference conditions. A wall image addresses geometry, an NMR measurement addresses pore-fluid response, and a test adds local pressure or fluid evidence."
+        }
+      ],
+      "example": "Synthetic choice. A continuous dark feature appears on a borehole image. If the decision concerns orientation, an oriented wall image helps. If it concerns the identity of a mobile fluid, a representative formation-fluid sample answers a different part of the problem. A feature on an image alone establishes neither flow rate nor fluid identity.",
+      "takeaway": "State the remaining question, the physical response that could address it, and one reason that response could mislead. Next, compare tools sampling different parts of the same rock.",
+      "checkpoint": "Can a long T₂ component alone identify movable oil?",
+      "answer": "A long component describes signal decay. A fluid and rock model, suitable cutoffs and independent fluid evidence are needed to assign a fluid type and interpret mobility.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "visual": "assets/journey-8/measurement-map.svg",
+      "caption": "Original tool-family map. It relates each observation to the question it can address. Based on Schön §4.5, Williams and Paillet §3.5 and INTEQ Ch. 10."
+    },
+    {
+      "title": "Explain why resistivity curves separate",
+      "problem": "At one depth, shallow and deep resistivity readings disagree. Could both instruments be working correctly?",
+      "sections": [
+        {
+          "title": "Think in sampled volumes",
+          "text": "During drilling, liquid from the drilling fluid can enter permeable rock. This **filtrate can alter** fluid composition and saturation near the well. Electrical measurements have different radial sensitivities. A shallow response may give more weight to the invaded region while a deeper response includes more distant rock. Their sensitivities overlap and have gradual boundaries."
+        },
+        {
+          "title": "Keep the vertical dimension",
+          "text": "Thin beds sit between neighbouring layers. A tool with **limited vertical resolution** receives contributions from adjacent beds. These shoulder-bed effects can mimic or complicate radial separation. Deep response may still include invaded rock. Compare bed thickness, hole condition, curve resolution and fluid context before interpreting a contrast."
+        },
+        {
+          "title": "Convert a curve into a conditional claim",
+          "text": "Resistivity indicates opposition to electric current. **Formation-water properties**, conductive minerals, pore structure and fluid saturation all influence it. A higher deep value can be consistent with a more resistive uninvaded region under certain conditions. It does not uniquely identify hydrocarbons. A water-saturation estimate needs an applicable model and credible input parameters."
+        }
+      ],
+      "example": "Synthetic contrast. In a thick interval the shallow and deep readings are 4 and 16 ohm-metres. Their ratio is \\(16/4=4\\), dimensionless because the units cancel. The ratio quantifies separation. It does not state the invasion radius or hydrocarbon fraction. In a very thin interval, adjacent beds could contribute strongly to either reading.",
+      "takeaway": "A curve samples a volume. Analyse radial and vertical influences before assigning fluid significance. The final lesson combines these limitations in a decision.",
+      "checkpoint": "Would identical shallow and deep values prove there was no invasion?",
+      "answer": "No. Little electrical contrast, overlapping sensitivities or invasion beyond both sensitive regions could hide an invaded zone.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "visual": "assets/journey-8/sampling-volumes.svg",
+      "caption": "Original schematic of overlapping radial sensitivities and neighbouring beds. The envelopes are conceptual and carry no distance scale."
+    },
+    {
+      "title": "Build an interpretation that can change with evidence",
+      "problem": "A team must choose which of two intervals deserves another measurement. How would you justify the choice and its uncertainty?",
+      "sections": [
+        {
+          "title": "Write competing explanations",
+          "text": "Start with a decision and **plausible alternatives**. A high resistivity interval could contain hydrocarbons or fresh formation water. An apparent fracture on an image could be bedding, a drilling-induced feature or a natural fracture. For each alternative, predict what an independent measurement would show. First confirm depth correlation and measurement quality."
+        },
+        {
+          "title": "Calculate a conditional pressure gradient",
+          "text": "For two representative pressure stations in **one connected static fluid**, an apparent gradient is the deeper pressure minus the shallower pressure divided by their true vertical depth difference. In this example pressure is in kilopascals (kPa), true vertical depth in metres (m), and gradient in kPa/m. Use vertical separation for a gravity-related trend. Two points always define a slope; they do not establish connectivity or a fluid contact."
+        },
+        {
+          "title": "Report evidence and the remaining decision",
+          "text": "Separate **measured values, inferred properties and unresolved explanations**. Give reasons to prefer one hypothesis, identify evidence that could overturn it, and specify what an extra measurement might resolve. Coverage, signal quality and representativeness matter even when a tool addresses the right physical question. A short, qualified handover can guide the next decision without overstating confidence."
+        }
+      ],
+      "example": "Synthetic stations. At true vertical depths of 1,500 m and 1,520 m, representative pressures are 15,000 kPa and 15,180 kPa. The pressure difference is 180 kPa over 20 m, an apparent gradient of 9 kPa/m. A third reliable station can test the trend. A contaminated fluid sample or an unstable pressure response would weaken a fluid interpretation.",
+      "takeaway": "Connect the measurement to its assumptions and an engineering decision. A useful handover names what evidence would change that decision.",
+      "checkpoint": "Two stations give a plausible gradient but one pressure had barely recovered when the observation ended. Can this support a firm fluid classification?",
+      "answer": "Treat the gradient as provisional. Reassess whether the pressure represents the formation and seek independent stations or fluid evidence before classifying the fluid.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "visual": "assets/journey-8/evidence-decision.svg",
+      "caption": "Original synthetic decision map. The pressure example uses idealized static conditions; it is an instructional calculation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J8-Q01",
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Match image measurements to geometry.",
+      "prompt": "Which measurement best addresses the orientation of a possible planar feature intersecting the borehole wall?",
+      "options": [
+        "A single formation pressure",
+        "Average bulk density over the well",
+        "An oriented borehole wall image",
+        "A histogram of all gamma readings",
+        "A single NMR relaxation cutoff"
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "One pressure station has no wall orientation.",
+        "A well average removes feature geometry.",
+        "The image retains direction around the wall and depth along it.",
+        "A histogram loses depth and azimuth.",
+        "A cutoff partitions decay signals."
+      ],
+      "explanation": "An oriented image records circumferential variation. Interpreting the feature as a natural fracture requires more evidence.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q02",
+      "lesson": 1,
+      "type": "B",
+      "level": 3,
+      "objective": "Separate NMR signals from estimates.",
+      "prompt": "Which statements describe formation NMR? Select all that apply.",
+      "options": [
+        "The instrument observes a response from hydrogen in fluids.",
+        "Relaxation behaviour can reflect both fluid and pore-surface effects.",
+        "One universal T₂ threshold identifies producible oil in every rock.",
+        "A permeability estimate derived from NMR needs a model."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": [
+        "Hydrogen in pore fluids contributes to the signal.",
+        "Several physical processes influence decay.",
+        "A cutoff depends on local rock and fluid conditions.",
+        "Permeability relationships use assumptions and calibration."
+      ],
+      "explanation": "A relaxation distribution supplies pore-fluid information. Fluid identity, mobility and permeability require interpretations calibrated to context.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q03",
+      "lesson": 2,
+      "type": "C",
+      "level": 2,
+      "objective": "Identify possible causes of curve separation.",
+      "prompt": "Which statements about a shallow and deep resistivity pair are true?",
+      "options": [
+        "The responses can include overlapping rock volumes.",
+        "A deep measurement always reads only uninvaded formation.",
+        "Adjacent beds can influence a thin-bed response.",
+        "Equal values uniquely establish zero invasion."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Their sensitivities overlap.",
+        "Deep invasion or other environmental effects can contribute.",
+        "Finite resolution admits neighbouring bed signals.",
+        "Little radial contrast can conceal invasion."
+      ],
+      "explanation": "Both radial sensitivity and vertical resolution matter. A curve label alone cannot isolate a particular volume.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q04",
+      "lesson": 2,
+      "type": "D",
+      "level": 4,
+      "objective": "Recognize a physically non-unique interpretation.",
+      "prompt": "Assertion: A deep resistivity four times the shallow value cannot by itself identify the formation fluid. Reason: Invasion, fluid salinity and neighbouring beds can change the measured contrast.",
+      "options": [
+        "Both are true, and the reason explains the assertion.",
+        "Both are true, but the reason does not explain the assertion.",
+        "Only the assertion is true.",
+        "Only the reason is true.",
+        "Both are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Several mechanisms can produce a contrast, which explains the ambiguity.",
+        "The reason directly accounts for the lack of uniqueness.",
+        "The listed effects can influence the comparison.",
+        "The ratio alone leaves multiple possible explanations.",
+        "Both statements are consistent with overlapping sensitivities and bed effects."
+      ],
+      "explanation": "A contrast is an observation. Fluid assignment requires a geological model and independent evidence.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q05",
+      "lesson": 3,
+      "type": "F",
+      "level": 3,
+      "objective": "Calculate an apparent gradient using true vertical depth.",
+      "prompt": "Synthetic pressure stations have measured depths of 2,300 and 2,350 m but true vertical depths of 1,900 and 1,920 m. Pressures are 18,240 and 18,430 kPa. Assuming representative static pressures in one connected fluid, calculate the apparent gradient in kPa/m.",
+      "options": [],
+      "correct": [
+        9.5
+      ],
+      "feedback": [],
+      "explanation": "1. Subtract pressures: 18,430 − 18,240 = 190 kPa. 2. Subtract true vertical depths: 1,920 − 1,900 = 20 m. 3. Divide 190 by 20 to obtain 9.5 kPa/m. The 50 m along-hole separation would give an inappropriate gravity-related gradient.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q06",
+      "lesson": 1,
+      "type": "E",
+      "level": 4,
+      "objective": "Recognize limits of borehole images.",
+      "prompt": "An excellent oriented image shows a sinusoidal trace. The team asks whether it will supply fluid. Which inference has the strongest support?",
+      "options": [
+        "The feature produces fluid at commercial rate.",
+        "A planar intersection is plausible; character and hydraulic contribution need independent evidence.",
+        "Every such trace indicates a natural open fracture.",
+        "Its shape directly identifies the fluid."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "An image provides no production rate.",
+        "Geometry can be inferred without resolving hydraulic behaviour.",
+        "Bedding and other planar structures can also form such traces.",
+        "Geometry is insufficient for fluid typing."
+      ],
+      "explanation": "Separate observed geometry, interpreted feature type and flow behaviour. They require different evidence.",
+      "refs": [
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q07",
+      "lesson": 3,
+      "type": "G",
+      "level": 5,
+      "objective": "Recommend a discriminating observation under conflicting evidence.",
+      "prompt": "A thick bed has high deep resistivity and evidence of pore fluid from NMR. Water salinity is uncertain. A recovered sample appears contaminated and no representative station pressure is available. What should go in the handover?",
+      "options": [
+        "Declare a proven oil interval from the two logs.",
+        "Call it water-bearing because the sample is contaminated.",
+        "Report proven mobility from NMR alone.",
+        "Keep hydrocarbon and resistive-water explanations open; describe sample limitations and request review of representative fluid evidence."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "Pore fluid and high resistivity do not uniquely identify oil.",
+        "Contamination undermines representativeness in either direction.",
+        "Mobility requires appropriate additional constraints.",
+        "The report preserves the evidence and identifies what could distinguish the alternatives."
+      ],
+      "explanation": "Independent, representative fluid evidence targets the unresolved fluid identity. More readings with the same ambiguity may add little.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ]
+    },
+    {
+      "id": "J8-Q08",
+      "lesson": 3,
+      "type": "G",
+      "level": 5,
+      "objective": "Handle unreliable pressure points without manufacturing a contact.",
+      "prompt": "Three stations are plotted against true vertical depth. The middle station departs from the trend between the other two and has poor pressure recovery. Which decision best follows?",
+      "options": [
+        "Announce a fluid contact at the middle station.",
+        "Remove the point from the record without comment.",
+        "Flag its representativeness, retain the observation and seek additional reliable stations before interpreting a break in gradient.",
+        "Treat all three as equally reliable and force a single straight line."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The apparent break could result from an unrepresentative pressure.",
+        "Hiding the point prevents review.",
+        "The response quality weakens the interpretation and further independent data can test it.",
+        "Forcing a fit ignores differences in evidence quality."
+      ],
+      "explanation": "A trend break needs reliable pressure evidence. Distinguish the measured response from an inferred formation pressure and subsequent fluid interpretation.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-8-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Select the observable",
+      "principle": "Select the observable",
+      "prompt": "Which measurement gives direct evidence of the orientation of a feature intersecting the well wall?",
+      "explanation": "The spatial pattern on the wall can constrain feature orientation under appropriate conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "options": [
+        "Bulk resistivity alone.",
+        "A fluid pressure value alone.",
+        "A suitably oriented borehole image."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "It samples a surrounding volume without mapping that feature geometry directly.",
+        "Pressure does not image wall geometry.",
+        "The spatial pattern on the wall can constrain feature orientation under appropriate conditions."
+      ],
+      "misconception": "It samples a surrounding volume without mapping that feature geometry directly."
+    },
+    {
+      "id": "Atlas-8-02",
+      "lesson": 1,
+      "level": 2,
+      "type": "E",
+      "objective": "Formation-fluid evidence",
+      "principle": "Formation-fluid evidence",
+      "prompt": "Which result most directly supports the identification of mobile fluid at a station?",
+      "explanation": "A sample can be analyzed for composition. Sample quality and contamination matter.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "options": [
+        "A representative fluid sample with acquisition quality documented.",
+        "High deep resistivity alone.",
+        "A wall-image fracture trace alone."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A sample can be analyzed for composition. Sample quality and contamination matter.",
+        "It is sensitive to several factors.",
+        "The trace gives geometry, not fluid composition."
+      ],
+      "misconception": "It is sensitive to several factors."
+    },
+    {
+      "id": "Atlas-8-03",
+      "lesson": 2,
+      "level": 2,
+      "type": "E",
+      "objective": "Radial sensitivity limits",
+      "principle": "Radial sensitivity limits",
+      "prompt": "What describes a tool's depth of investigation more accurately than a hard radial cutoff?",
+      "explanation": "Contributions arise over a region. An investigation label is a simplification.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "It is the same as measured well depth.",
+        "A distributed sensitivity that changes with the formation and measurement design.",
+        "All signal originates at the nominal radius."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The terms refer to different directions and quantities.",
+        "Contributions arise over a region. An investigation label is a simplification.",
+        "Sensitivity is distributed."
+      ],
+      "misconception": "Sensitivity is distributed."
+    },
+    {
+      "id": "Atlas-8-04",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Select an uncontaminated observation",
+      "principle": "Select an uncontaminated observation",
+      "prompt": "Which station offers the strongest starting sample evidence?",
+      "explanation": "Stable composition with low contamination and a stable pressure response support representativeness, subject to verification.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "options": [
+        "A.",
+        "C.",
+        "B."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Sampling may still be evolving.",
+        "Both reported quality indicators are unresolved.",
+        "Stable composition with low contamination and a stable pressure response support representativeness, subject to verification."
+      ],
+      "misconception": "Sampling may still be evolving.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Station",
+          "Observed sample trend",
+          "Pressure response"
+        ],
+        "rows": [
+          [
+            "A",
+            "Contamination falling with no plateau",
+            "Stable"
+          ],
+          [
+            "B",
+            "Low contamination with stable composition",
+            "Stable"
+          ],
+          [
+            "C",
+            "Uncertain contamination",
+            "Unstable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-8-05",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Test a fluid inference",
+      "principle": "Test a fluid inference",
+      "prompt": "Which zone warrants priority for checking whether a high apparent resistivity represents a resolved thick interval?",
+      "explanation": "B combines high apparent resistivity with thickness well above the stated response length. Fluid type still needs other evidence.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "B.",
+        "A.",
+        "C."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "B combines high apparent resistivity with thickness well above the stated response length. Fluid type still needs other evidence.",
+        "Its thin geometry makes shoulder effects more consequential.",
+        "Its listed resistivity is comparatively low."
+      ],
+      "misconception": "Its thin geometry makes shoulder effects more consequential.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Zone",
+          "Thickness (m)",
+          "Vertical response length (m)",
+          "Deep resistivity (ohm-m)"
+        ],
+        "rows": [
+          [
+            "A",
+            "0.4",
+            "1.0",
+            "35"
+          ],
+          [
+            "B",
+            "3.0",
+            "1.0",
+            "33"
+          ],
+          [
+            "C",
+            "3.0",
+            "1.0",
+            "5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-8-06",
+      "lesson": 3,
+      "level": 4,
+      "type": "G",
+      "objective": "Compare pressure gradients",
+      "principle": "Compare pressure gradients",
+      "prompt": "Which pair supports a larger apparent gradient, assuming static samples in connected intervals?",
+      "explanation": "A gives 9 kPa/m and B gives 8 kPa/m. Larger total difference does not imply a larger gradient.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [
+        "They match.",
+        "A.",
+        "B."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Their ratios differ.",
+        "A gives 9 kPa/m and B gives 8 kPa/m. Larger total difference does not imply a larger gradient.",
+        "It has a larger pressure difference over a larger separation."
+      ],
+      "misconception": "It has a larger pressure difference over a larger separation.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Pair",
+          "Vertical separation (m)",
+          "Pressure increase (kPa)"
+        ],
+        "rows": [
+          [
+            "A",
+            "12",
+            "108"
+          ],
+          [
+            "B",
+            "20",
+            "160"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-8-07",
+      "lesson": 3,
+      "level": 4,
+      "type": "F",
+      "objective": "Screen a pressure residual",
+      "principle": "Screen a pressure residual",
+      "prompt": "A hypothetical connected-fluid trend rises 8 kPa per TVD metre. Pressure is 17000 kPa at 1750 m. At 1775 m TVD, the observed pressure is 17240 kPa. What is observed minus trend in kPa?",
+      "explanation": "TVD spacing = 25 m. Expected increase = 8 kPa/m × 25 m = 200 kPa. Expected pressure = 17200 kPa. Observed minus expected = +40 kPa.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [],
+      "correct": [
+        40.0
+      ],
+      "feedback": [],
+      "misconception": "Subtracting the starting pressure gives the observed rise, rather than the residual to trend."
+    },
+    {
+      "id": "Atlas-8-08",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "Fracture interpretation",
+      "principle": "Fracture interpretation",
+      "prompt": "A wall image indicates intersecting fractures but matrix plugs are tight. What evidence most directly tests whether fractures contribute to flow?",
+      "explanation": "Geometry and matrix measurements leave dynamic connectivity unresolved.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "options": [
+        "A quality-controlled dynamic observation that can associate flow with the fractured interval.",
+        "A count of image features alone.",
+        "Average matrix porosity and fracture count."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Geometry and matrix measurements leave dynamic connectivity unresolved.",
+        "A visible fracture can be sealed or disconnected.",
+        "The quantities cannot be combined as a flow estimate."
+      ],
+      "misconception": "A visible fracture can be sealed or disconnected."
+    },
+    {
+      "id": "Atlas-8-09",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Competing saturation models",
+      "principle": "Competing saturation models",
+      "prompt": "Two models fit the resistivity curve but use different brine assumptions. Which approach improves the reservoir decision?",
+      "explanation": "The inversion is nonunique. Independent input evidence and sensitivity expose decision robustness.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "Treat identical curve fits as identical fluid predictions.",
+        "Constrain brine independently and show sensitivity of the conclusion to the plausible property range.",
+        "Select the model that gives more oil."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Different inputs can yield distinct saturation estimates.",
+        "The inversion is nonunique. Independent input evidence and sensitivity expose decision robustness.",
+        "That optimizes the desired conclusion rather than evidence."
+      ],
+      "misconception": "That optimizes the desired conclusion rather than evidence."
+    },
+    {
+      "id": "Atlas-8-10",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "NMR interpretation",
+      "principle": "NMR interpretation",
+      "prompt": "Two zones have similar total NMR-derived fluid volume but different relaxation distributions. What is defensible?",
+      "explanation": "Relaxation reflects multiple influences. Similar total volume does not settle fluid mobility.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ],
+      "options": [
+        "Equal total signal implies equal permeability.",
+        "The faster decay uniquely identifies oil.",
+        "The signals may indicate different pore-fluid environments. A mobility interpretation needs lithology, fluid and calibration context."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Connectivity and relaxation behavior can differ.",
+        "Relaxation is not a unique fluid label.",
+        "Relaxation reflects multiple influences. Similar total volume does not settle fluid mobility."
+      ],
+      "misconception": "Connectivity and relaxation behavior can differ."
+    },
+    {
+      "id": "Atlas-8-11",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Conflicting pressure evidence",
+      "principle": "Conflicting pressure evidence",
+      "prompt": "Two pressure stations match a trend, but a third low-quality station appears offset. The client wants a compartment boundary. How should it be reported?",
+      "explanation": "The apparent residual could be acquisition-related or geological. One low-quality station is insufficient to decide.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [
+        "Separate the two supported observations from the suspect station and propose better-quality pressure evidence before asserting a boundary.",
+        "Declare compartmentalization from the third station.",
+        "Fit all points equally and discard the quality notes."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The apparent residual could be acquisition-related or geological. One low-quality station is insufficient to decide.",
+        "That treats weak evidence as definitive.",
+        "The observations have different reliability."
+      ],
+      "misconception": "That treats weak evidence as definitive."
+    },
+    {
+      "id": "Atlas-8-12",
+      "lesson": 2,
+      "level": 5,
+      "type": "E",
+      "objective": "Joint uncertainty",
+      "principle": "Joint uncertainty",
+      "prompt": "Thin beds, a widened hole and conflicting shallow/deep values affect the interval. The client wants a single water saturation. What should be delivered?",
+      "explanation": "Vertical blending, fluid assumptions and borehole effects can all bias a single estimate.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "Use the deepest reading as complete proof.",
+        "The supported range or an unresolved result with explicit limits and a plan for independent constraints.",
+        "Average every curve to reduce all effects."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Depth sensitivity does not guarantee a resolved interval.",
+        "Vertical blending, fluid assumptions and borehole effects can all bias a single estimate.",
+        "Systematic effects are not removed by averaging."
+      ],
+      "misconception": "Systematic effects are not removed by averaging."
+    },
+    {
+      "id": "Atlas-8-13",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Objective-driven decisions",
+      "principle": "Objective-driven decisions",
+      "prompt": "A second run could improve wall images, but the immediate client decision depends on fluid mobility. Access is limited. How should the options be ranked?",
+      "explanation": "Measurement value depends on which uncertainty it can reduce safely and reliably.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [
+        "Prioritize the highest-resolution picture in every situation.",
+        "Repeat every measurement before discussion.",
+        "Compare feasible measurements by expected value for mobility, data quality and approved operational constraints."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Spatial detail may not answer the mobility question.",
+        "Some repeats can add cost without reducing the relevant uncertainty.",
+        "Measurement value depends on which uncertainty it can reduce safely and reliably."
+      ],
+      "misconception": "Spatial detail may not answer the mobility question."
+    },
+    {
+      "id": "Atlas-8-14",
+      "lesson": 2,
+      "level": 2,
+      "type": "H",
+      "objective": "Screen against prerequisites",
+      "principle": "Screen against prerequisites",
+      "prompt": "Which interval is thicker than the response length and allows potential exposed-wall contact?",
+      "explanation": "T is open hole, 4 m thick against a 1 m response length and close to gauge.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "T.",
+        "S.",
+        "U."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "T is open hole, 4 m thick against a 1 m response length and close to gauge.",
+        "It is thinner than the response length.",
+        "The steel boundary prevents exposed-wall contact."
+      ],
+      "misconception": "It is thinner than the response length.",
+      "case": "8-14"
+    },
+    {
+      "id": "Atlas-8-15",
+      "lesson": 3,
+      "level": 3,
+      "type": "H",
+      "objective": "Prioritize the decision",
+      "principle": "Prioritize the decision",
+      "prompt": "The immediate decision depends on whether T contains mobile fluid. What evidence addresses it most directly?",
+      "explanation": "High resistivity and geometry help screen the interval. They do not identify mobile fluid directly.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [
+        "A lower gamma cutoff alone.",
+        "Representative fluid or dynamic pressure/flow evidence gathered under suitable quality and approved conditions.",
+        "One more geological image alone."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Changing a cutoff does not measure mobile fluid.",
+        "High resistivity and geometry help screen the interval. They do not identify mobile fluid directly.",
+        "A wall image can refine geometry without resolving fluid identity or mobility."
+      ],
+      "misconception": "A wall image can refine geometry without resolving fluid identity or mobility.",
+      "case": "8-14"
+    },
+    {
+      "id": "Atlas-8-16",
+      "lesson": 2,
+      "level": 4,
+      "type": "H",
+      "objective": "Explain constraints to the client",
+      "principle": "Explain constraints to the client",
+      "prompt": "Why should high resistivity in S be qualified before ranking S ahead of T?",
+      "explanation": "Several effects make the apparent value unreliable as a direct ranking of rock or fluids.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [
+        "Resistivity is irrelevant to any reservoir question.",
+        "Only the absolute numbers matter.",
+        "The thin interval is below the stated response length and enlargement can affect the readings."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "It contributes evidence when interpreted with assumptions and quality.",
+        "Measurement support and environment matter too.",
+        "Several effects make the apparent value unreliable as a direct ranking of rock or fluids."
+      ],
+      "misconception": "It contributes evidence when interpreted with assumptions and quality.",
+      "case": "8-14"
+    },
+    {
+      "id": "Atlas-8-17",
+      "lesson": 3,
+      "level": 5,
+      "type": "H",
+      "objective": "Propose an integrated plan",
+      "principle": "Propose an integrated plan",
+      "prompt": "If T remains uncertain and a changed field condition restricts access, what should the engineer recommend?",
+      "explanation": "This integrates safety ownership, data limits and the customer's decision before committing another run.",
+      "refs": [
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        }
+      ],
+      "options": [
+        "Preserve the interpreted evidence with confidence limits, escalate the access constraint and agree on feasible evidence that can resolve mobility.",
+        "Promise full evaluation using an unverified repeat.",
+        "Fill the mobility estimate with the resistivity rank."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "This integrates safety ownership, data limits and the customer's decision before committing another run.",
+        "Feasibility and measurement objectives remain unresolved.",
+        "Electrical contrast is not a mobility measurement."
+      ],
+      "misconception": "Feasibility and measurement objectives remain unresolved.",
+      "case": "8-14"
+    },
+    {
+      "id": "Atlas-8-S1",
+      "lesson": 1,
+      "level": 5,
+      "type": "B",
+      "objective": "Independent evidence for mobility",
+      "prompt": "Which statements can support a defensible mobility assessment?",
+      "options": [
+        "A stable response during an appropriate formation test can support the assessment.",
+        "An open-looking fracture on an image proves measured flow.",
+        "An interval-sensitive observation can help connect flow to the imaged feature.",
+        "One high deep-resistivity value establishes a production rate."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Dynamic evidence can constrain mobility when acquisition conditions are suitable.",
+        "Geometry does not demonstrate that the path transmits fluid.",
+        "Measurement scale and depth alignment matter.",
+        "An electrical response does not uniquely identify fluid or rate."
+      ],
+      "explanation": "Dynamic evidence can constrain mobility when acquisition conditions are suitable. Geometry does not demonstrate that the path transmits fluid. Measurement scale and depth alignment matter. An electrical response does not uniquely identify fluid or rate.",
+      "principle": "Independent evidence for mobility",
+      "misconception": "Geometry does not demonstrate that the path transmits fluid.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§4.5, NMR measurements, pp. 97–104"
+        },
+        {
+          "source": "GW",
+          "section": "§3.5, Image Logs"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 10, Wireline Formation Tester, p. 10-9 (historical measurement principle)"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-8-S2",
+      "lesson": 2,
+      "level": 5,
+      "type": "C",
+      "objective": "Support volume",
+      "prompt": "Treat the following as statements about conventional resistivity logs in thin beds.",
+      "options": [
+        "A nearby conductive layer can contribute to the measured response.",
+        "The deepest curve always isolates the bed from all nearby layers.",
+        "An apparent resistivity needs a formation model before conversion to water saturation."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "Finite vertical support can mix neighboring layers.",
+        "Radial investigation does not ensure fine vertical resolution.",
+        "The interpretation depends on assumptions about rock and fluid properties."
+      ],
+      "explanation": "Finite vertical support can mix neighboring layers. Radial investigation does not ensure fine vertical resolution. The interpretation depends on assumptions about rock and fluid properties.",
+      "principle": "Support volume",
+      "misconception": "Radial investigation does not ensure fine vertical resolution.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-8-20",
+      "lesson": 2,
+      "level": 4,
+      "type": "F",
+      "objective": "Archie saturation model",
+      "principle": "Archie saturation model",
+      "prompt": "Assume a synthetic clean, water-wet rock with connected brine and negligible clay conduction. Archie gives \\(S_w=\\sqrt{\\frac{R_w}{\\phi^2 R_t}}\\) for a = 1 and m = n = 2. With brine resistivity Rw = 0.16 ohm-m, formation resistivity Rt = 25 ohm-m and porosity φ = 0.20, enter water saturation Sw in percent.",
+      "explanation": "Compute φ² Rt = 0.04 × 25 = 1 ohm-m. The resistivity units cancel. The square root of 0.16 is 0.40, so brine occupies an estimated 40% of pore volume under the stated Archie assumptions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§3.4 and 4.2, vertical resolution, radial response and electrical logs"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§5.1, 5.5 and 5.6, integrated interpretation and water saturation"
+        }
+      ],
+      "options": [],
+      "correct": [
+        40.0
+      ],
+      "feedback": [],
+      "misconception": "Treating 0.16 as saturation omits the saturation exponent."
+    }
+  ],
+  "cases": [
+    {
+      "id": "8-14",
+      "title": "Juniper-18 · Integrated service design",
+      "background": "A customer needs to decide whether to investigate fluid mobility. Planned response length is about 1 m. Access may change. The approved team owns operational decisions.",
+      "limits": "Resolution, geometry and signal quality bound the interpretation. A field engineer explains attainable objectives, implications of access limits and the next useful evidence.",
+      "table": {
+        "caption": "Synthetic observations for this case",
+        "headers": [
+          "Zone",
+          "Thickness (m)",
+          "Well condition",
+          "Deep resistivity (ohm-m)"
+        ],
+        "rows": [
+          [
+            "S",
+            "0.4",
+            "Enlarged open hole",
+            "42"
+          ],
+          [
+            "T",
+            "4.0",
+            "Near-gauge open hole",
+            "29"
+          ],
+          [
+            "U",
+            "5.0",
+            "Steel-cased",
+            "Unavailable"
+          ]
+        ]
+      }
+    }
+  ]
+}

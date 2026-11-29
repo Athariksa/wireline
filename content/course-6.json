@@ -1,0 +1,1157 @@
+{
+  "lessons": [
+    {
+      "title": "Read the job as a set of exposures",
+      "problem": "Before our fictional crew starts acquiring data, a person walks into the space beside a loaded cable. How can the team describe what has changed?",
+      "sections": [
+        {
+          "title": "Source, path and person",
+          "text": "**Health, safety and environment (HSE)** includes people, equipment and the surroundings. A hazard is something with the potential to cause harm. Exposure links that potential to someone or something it could harm. A tensioned cable stores energy. The line of fire is the possible path of moving equipment or released energy. A person can enter the exposure path even if the cable tension stays constant."
+        },
+        {
+          "title": "Several hazards can coexist",
+          "text": "A **sheave redirects cable forces**. Moving equipment can strike or trap someone. Powered equipment presents electrical exposure, including when damaged connections are accessible. Some density and neutron tools use radiation sources. A conventional natural gamma sensor detects radiation already present. Confirm the particular equipment with the responsible specialist whenever its source status is uncertain."
+        },
+        {
+          "title": "Describe a control that fits the path",
+          "text": "A **job safety analysis (JSA)** breaks planned work into stages, identifies hazards and describes controls and responsible people. Ask which controls apply now, whether the people involved understand them and what change calls for a fresh review. Familiarity with yesterday’s work cannot establish today’s exposure."
+        }
+      ],
+      "example": "In an invented site discussion the cable path stays fixed while a delivery route changes. The relevant observation is where the new route brings people relative to moving equipment. An HSE discussion that lists only “cable present” misses the changed exposure.",
+      "takeaway": "Identify the energy, the plausible path and the person or environment exposed. This makes a change easier to communicate.",
+      "checkpoint": "Why should the crew question a plan that calls every gamma-related tool a radioactive-source tool?",
+      "answer": "A natural gamma tool can detect background emissions passively. Other tools can contain sources. Confirm the equipment identity and the applicable specialist controls.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "visual": "assets/journey-6/hazard-paths.svg",
+      "caption": "Original hazard map. Each row links an energy source to a possible exposure. Controls depend on the actual site and equipment."
+    },
+    {
+      "title": "Understand a well barrier",
+      "problem": "A handover says that pressure-control equipment is on location. What does that tell you about the state of the well?",
+      "sections": [
+        {
+          "title": "Pressure needs a path",
+          "text": "Well control addresses **unintended movement of formation fluids**. Fluid can move along a connected path when the pressure conditions drive flow. A barrier is a means of preventing that movement along the relevant path. Recognizing the source, possible path and protected boundary gives the engineer a useful mental picture."
+        },
+        {
+          "title": "Function and evidence",
+          "text": "A suitable column of fluid can provide **hydrostatic pressure**, which depends on fluid density and vertical height. Mechanical elements can isolate a flow path when correctly configured and verified for their intended role. A piece of equipment on site, a drawing or a past test record alone cannot establish the present barrier state. The authorized team must establish the current status for the work."
+        },
+        {
+          "title": "Handle uncertainty explicitly",
+          "text": "Changes in well conditions, an unclear handover or an **incomplete status record** can invalidate assumptions. A learner should recognize the gap, raise it with the designated well-control authority and obtain confirmation before affected work proceeds. Actual pressure-control configurations, tests and responses belong to qualified personnel following current site procedures."
+        }
+      ],
+      "example": "In a fictional shift change, a diagram shows a barrier while the handover records a later change in the well configuration. The new state has not been reconciled. Identify the conflicting records and make the status uncertainty explicit to the responsible person.",
+      "takeaway": "A barrier claim needs an identified flow path, a relevant function and evidence for its present state.",
+      "checkpoint": "Does a pressure-control component standing beside the well establish that the flow path is isolated?",
+      "answer": "Its presence establishes availability only. Ask the authorized team to confirm the current arrangement, function and verification evidence.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "visual": "assets/journey-6/barrier-concept.svg",
+      "caption": "Original conceptual section. A potential flow path meets an idealized barrier function. Actual well configurations and verification are site-specific."
+    },
+    {
+      "title": "Use stop-work authority and close the handover",
+      "problem": "A crew member sees a changed condition. The responsible supervisor is busy and the customer is waiting. What can the engineer communicate now?",
+      "sections": [
+        {
+          "title": "State what is known",
+          "text": "Start with the location, the **observed change**, the affected task and the potential exposure. Distinguish direct observations from possible consequences. If the task has an unresolved safety concern, use the site stop-work process and alert the responsible people. An early report can be precise even when the cause is unknown."
+        },
+        {
+          "title": "Make escalation a conversation",
+          "text": "Say which **activity is paused** and confirm that the message reached everyone affected. Acknowledge the person who raised the concern. The supervisor and appropriate specialists review the change and controls under the site process. If radiation-source status is unclear, involve the designated radiation specialist. Avoid attempts to inspect or handle the item yourself."
+        },
+        {
+          "title": "Record what permits the next shift to reason",
+          "text": "Document who raised the issue, what the team observed, the affected location or equipment, **who owns** follow-up and how status will be communicated. Resumption needs resolution and authorization under the current site process. The same evidence discipline carries into the next journey on data quality."
+        }
+      ],
+      "example": "A fictional trainee says, “The delivery team is using the marked cable corridor beside the unit. People may enter the line of fire. The affected task is paused and the site lead has been notified.” The handover can now ask who owns the review and how the changed arrangement will be communicated.",
+      "takeaway": "An effective stop-work culture makes a concern visible, assigns follow-up and communicates a verified resolution.",
+      "checkpoint": "Why is “we told someone yesterday” insufficient at a shift change?",
+      "answer": "The current crew needs the affected activity, reason, status and responsible person. An old message cannot establish that the issue was resolved or the present crew informed.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "visual": "assets/journey-6/stop-work-handover.svg",
+      "caption": "Original communication flow from a specific observation through an authorized review to the recorded disposition. This diagram describes responsibilities."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J6-01",
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Recognize a line-of-fire exposure.",
+      "prompt": "Which example best illustrates a line-of-fire exposure in a wireline setting?",
+      "options": [
+        "A person stands in the potential travel path of a loaded cable assembly.",
+        "An engineer reviews a depth reference at a desk.",
+        "A geologist compares gamma and density curves.",
+        "A planner chooses a file naming convention.",
+        "A trainer checks an archived vocabulary list."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Correct. A possible release of mechanical energy has a path to the person.",
+        "A depth review does not describe that energy path.",
+        "Comparing logs is an interpretation activity.",
+        "File names do not define a mechanical exposure.",
+        "Vocabulary review is separate from a potential moving load."
+      ],
+      "explanation": "Identify energy source, potential motion and exposed person.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ]
+    },
+    {
+      "id": "J6-02",
+      "lesson": 1,
+      "type": "B",
+      "level": 2,
+      "objective": "Identify relevant JSA information.",
+      "prompt": "A vehicle route changes near a cable during a fictional job. Which items help the crew reassess the exposure?",
+      "options": [
+        "The new route relative to the cable and people",
+        "Which work and people the change affects",
+        "The fact that the previous shift had no injuries",
+        "Who owns review of the affected controls"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": [
+        "Location identifies the exposure path.",
+        "The affected task and people identify the scope.",
+        "A previous outcome does not establish the new exposure.",
+        "Responsibility makes communication and follow-up traceable."
+      ],
+      "explanation": "Review the change and its consequences under the current site process.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        }
+      ]
+    },
+    {
+      "id": "J6-03",
+      "lesson": 1,
+      "type": "C",
+      "level": 2,
+      "objective": "Differentiate sensor principles and hazards.",
+      "prompt": "Classify the following statements about equipment awareness.",
+      "options": [
+        "A conventional natural gamma sensor can detect naturally emitted radiation.",
+        "Every sensor bearing the word gamma uses the same source arrangement.",
+        "Powered electric-line equipment can present electrical hazards.",
+        "Uncertain radiation-source status calls for confirmation by the designated specialist."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": [
+        "True. Natural gamma is a passive measurement.",
+        "False. A density tool and a natural gamma sensor have different measurement principles.",
+        "True. Electric-line equipment can convey power and signals.",
+        "True. Identification and current controls belong with authorized personnel."
+      ],
+      "explanation": "Model-specific information matters. A sensor label is insufficient to establish all hazards.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        }
+      ]
+    },
+    {
+      "id": "J6-04",
+      "lesson": 2,
+      "type": "D",
+      "level": 3,
+      "objective": "Relate barrier evidence to present condition.",
+      "prompt": "Assertion: The presence of pressure-control equipment at a site is insufficient to establish a verified barrier. Reason: Barrier effectiveness depends on its function for the relevant path and its current condition.",
+      "options": [
+        "Both statements are true and the reason explains the assertion.",
+        "Both statements are true and the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Correct. Availability alone does not prove the required function.",
+        "The reason directly explains the limitation of the assertion.",
+        "Function and state are central to the barrier claim.",
+        "Equipment presence cannot verify the claimed barrier.",
+        "Both statements are true."
+      ],
+      "explanation": "Ask which path is addressed and what evidence supports the current barrier status.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        }
+      ]
+    },
+    {
+      "id": "J6-05",
+      "lesson": 2,
+      "type": "E",
+      "level": 3,
+      "objective": "Recognize conditions affecting fluid barriers.",
+      "prompt": "A training scenario says fluid density is unchanged but the vertical fluid height is now uncertain. Which conclusion follows?",
+      "options": [
+        "The hydrostatic contribution must be unchanged.",
+        "The hydrostatic contribution cannot be confirmed from density alone.",
+        "Vertical fluid height has no effect on pressure.",
+        "The cable diameter determines the hydrostatic pressure."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Unchanged density establishes only one of two relevant quantities.",
+        "Correct. Column height is also needed.",
+        "Vertical height affects the weight of the column above a point.",
+        "Cable diameter does not replace fluid density and vertical height."
+      ],
+      "explanation": "The scenario leaves the pressure contribution uncertain. Escalate the incomplete status to the authorized team.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        }
+      ]
+    },
+    {
+      "id": "J6-06",
+      "lesson": 2,
+      "type": "G",
+      "level": 4,
+      "objective": "Escalate an unresolved barrier-status conflict.",
+      "prompt": "The latest drawing and the shift handover disagree on the current well configuration. The next task relies on the missing information. What is the defensible action?",
+      "options": [
+        "Choose whichever drawing makes the task faster.",
+        "Assume the configuration matches the last well.",
+        "Pause the affected task, identify the conflicting records and refer the status to the authorized well-control lead.",
+        "Ask the trainee to prove the barrier by operating the equipment."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Convenience cannot resolve the status.",
+        "A different well is not evidence for this configuration.",
+        "Correct. The responsible team must reconcile the evidence before dependent work proceeds.",
+        "Operating equipment lies outside an awareness exercise and requires appropriate authority."
+      ],
+      "explanation": "Treat unknown barrier status as a real information gap that must be resolved by the responsible people.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        }
+      ]
+    },
+    {
+      "id": "J6-07",
+      "lesson": 3,
+      "type": "A",
+      "level": 2,
+      "objective": "Communicate an actionable safety observation.",
+      "prompt": "Which message most clearly transfers an unresolved concern to the next shift?",
+      "options": [
+        "Everything is probably fine.",
+        "There was a problem somewhere.",
+        "Someone should investigate sometime.",
+        "Work beside the cable is paused after a route change. The site lead owns the review and will brief the affected crew.",
+        "Nobody was hurt so we closed the item."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": [
+        "Confidence without observation cannot guide action.",
+        "The task and location are missing.",
+        "There is no clear owner or status.",
+        "Correct. This identifies the activity, concern, status and responsibility.",
+        "The absence of injury does not resolve the exposure."
+      ],
+      "explanation": "An actionable handover names what changed and who must close the loop.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        }
+      ]
+    },
+    {
+      "id": "J6-08",
+      "lesson": 3,
+      "type": "G",
+      "level": 5,
+      "objective": "Balance uncertainty, role boundaries and schedule pressure.",
+      "prompt": "A customer asks to resume after a stop. A corrective action has been proposed, but the responsible lead has not verified it or briefed the crew. What response best respects the evidence?",
+      "options": [
+        "Resume because a proposal exists.",
+        "Treat the customer request as technical verification.",
+        "Explain the unresolved status, maintain the pause on the affected work and seek the required review and crew communication.",
+        "Close the record and wait for a second incident."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "A proposal says what might happen and gives no verification of its implementation.",
+        "Schedule pressure cannot verify a control.",
+        "Correct. A reviewed disposition and communication support authorized resumption.",
+        "Closing the record conceals the unresolved exposure."
+      ],
+      "explanation": "A concern remains open until the responsible process resolves it and the affected people know the outcome.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-6-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Passive and active measurements",
+      "principle": "Passive and active measurements",
+      "prompt": "Which method detects naturally emitted radiation without needing an emitting tool source for that measurement?",
+      "explanation": "It detects emissions from material around the well.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "options": [
+        "Gamma-gamma density logging.",
+        "Source-based neutron logging.",
+        "Natural gamma logging."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The density principle uses emitted tool radiation and measures scattering.",
+        "A source is used to produce neutrons.",
+        "It detects emissions from material around the well."
+      ],
+      "misconception": "The density principle uses emitted tool radiation and measures scattering."
+    },
+    {
+      "id": "Atlas-6-02",
+      "lesson": 2,
+      "level": 1,
+      "type": "E",
+      "objective": "Barrier purpose",
+      "principle": "Barrier purpose",
+      "prompt": "What is a well barrier intended to prevent?",
+      "explanation": "Barrier status is meaningful only for the flow path and conditions in question.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "options": [
+        "Unintended fluid flow along a possible path.",
+        "All data loss.",
+        "Every change in cable loading."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Barrier status is meaningful only for the flow path and conditions in question.",
+        "Measurement reliability has its own controls.",
+        "Cable-load risks require separate assessment."
+      ],
+      "misconception": "Measurement reliability has its own controls."
+    },
+    {
+      "id": "Atlas-6-03",
+      "lesson": 3,
+      "level": 1,
+      "type": "E",
+      "objective": "Escalation ownership",
+      "principle": "Escalation ownership",
+      "prompt": "What does a stop-work concern raise for the team?",
+      "explanation": "The concern identifies a condition and starts the review pathway.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Proof that all equipment failed.",
+        "An exposure that requires authorized review before affected work proceeds.",
+        "Permission for the observer to improvise a procedure."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "A pause can be justified by uncertainty.",
+        "The concern identifies a condition and starts the review pathway.",
+        "Authority to pause is distinct from authority to change the operation."
+      ],
+      "misconception": "Authority to pause is distinct from authority to change the operation."
+    },
+    {
+      "id": "Atlas-6-04",
+      "lesson": 1,
+      "level": 2,
+      "type": "E",
+      "objective": "Recognize stored energy",
+      "principle": "Recognize stored energy",
+      "prompt": "Which clue makes a stationary tensioned line worthy of hazard assessment?",
+      "explanation": "Motion may start suddenly even though the line was initially still.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "options": [
+        "No motion means no exposure.",
+        "Only motor voltage creates cable hazards.",
+        "Energy can be released if a restraint or the line fails."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Stored elastic energy exists without current motion.",
+        "Mechanical preload is independent of energization status.",
+        "Motion may start suddenly even though the line was initially still."
+      ],
+      "misconception": "Stored elastic energy exists without current motion."
+    },
+    {
+      "id": "Atlas-6-05",
+      "lesson": 2,
+      "level": 2,
+      "type": "E",
+      "objective": "Verify barrier status",
+      "principle": "Verify barrier status",
+      "prompt": "A schematic identifies a barrier but its last verification record is unavailable. Which claim is supported?",
+      "explanation": "Design intent and verified performance are different evidence.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "options": [
+        "The schematic describes intended configuration and the actual status requires authorized confirmation.",
+        "The schematic proves it holds today.",
+        "The barrier definitely failed."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Design intent and verified performance are different evidence.",
+        "It does not show current field condition.",
+        "Missing evidence does not establish physical failure."
+      ],
+      "misconception": "It does not show current field condition."
+    },
+    {
+      "id": "Atlas-6-06",
+      "lesson": 3,
+      "level": 2,
+      "type": "E",
+      "objective": "Precise handover",
+      "principle": "Precise handover",
+      "prompt": "Which initial report helps the lead investigate a new exposure?",
+      "explanation": "Specific observations help the team isolate the affected activity.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Name the root cause before gathering facts.",
+        "Describe the observed change, location, people exposed and affected work status.",
+        "State only that things feel unsafe."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "A cause claim can exceed the evidence.",
+        "Specific observations help the team isolate the affected activity.",
+        "The concern matters but needs details for action."
+      ],
+      "misconception": "The concern matters but needs details for action."
+    },
+    {
+      "id": "Atlas-6-07",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Identify an exposure pathway",
+      "principle": "Identify an exposure pathway",
+      "prompt": "Which row describes an active line-of-fire exposure?",
+      "explanation": "A possible recoil path intersects the worker location in B.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "options": [
+        "A.",
+        "C.",
+        "B."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The table puts people outside the controlled area. Actual boundary adequacy still needs review.",
+        "The stated desk location does not intersect this exposure.",
+        "A possible recoil path intersects the worker location in B."
+      ],
+      "misconception": "The table puts people outside the controlled area. Actual boundary adequacy still needs review.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Zone",
+          "Energy source",
+          "People location"
+        ],
+        "rows": [
+          [
+            "A",
+            "Loaded line",
+            "Outside controlled area"
+          ],
+          [
+            "B",
+            "Loaded line",
+            "In plausible recoil path"
+          ],
+          [
+            "C",
+            "Isolated tool",
+            "At document desk"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-6-08",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Compare barrier records",
+      "principle": "Compare barrier records",
+      "prompt": "Which well state needs reconciliation before relying on the listed barrier status?",
+      "explanation": "The verification applies to the older configuration and cannot be assumed valid after change.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "options": [
+        "B.",
+        "A.",
+        "C."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The verification applies to the older configuration and cannot be assumed valid after change.",
+        "No change is identified in the evidence provided.",
+        "The listed record does not show a configuration mismatch."
+      ],
+      "misconception": "No change is identified in the evidence provided.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "State",
+          "Last verified configuration",
+          "Current record"
+        ],
+        "rows": [
+          [
+            "A",
+            "Configuration 1",
+            "Unchanged"
+          ],
+          [
+            "B",
+            "Configuration 2",
+            "Changed after check"
+          ],
+          [
+            "C",
+            "Configuration 3",
+            "Unchanged"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-6-09",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Maintain decision ownership",
+      "principle": "Maintain decision ownership",
+      "prompt": "Which handover is missing authorization evidence for resuming an affected task?",
+      "explanation": "The record shows a pause without an authorized release. Treat status as unresolved.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "C.",
+        "B.",
+        "A."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The task was cancelled rather than resumed.",
+        "The record shows a pause without an authorized release. Treat status as unresolved.",
+        "An authorized release is recorded."
+      ],
+      "misconception": "An authorized release is recorded.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Job",
+          "Pause recorded",
+          "Review disposition"
+        ],
+        "rows": [
+          [
+            "A",
+            "Yes",
+            "Authorized release recorded"
+          ],
+          [
+            "B",
+            "Yes",
+            "No release recorded"
+          ],
+          [
+            "C",
+            "Yes",
+            "Task cancelled"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-6-10",
+      "lesson": 1,
+      "level": 4,
+      "type": "E",
+      "objective": "Combined exposure",
+      "principle": "Combined exposure",
+      "prompt": "A cable corridor is clear on day shift. At night, a support crew uses it for transport and lighting is poorer. What assumption has changed?",
+      "explanation": "A fixed energy source can create more risk when routes and visibility change.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "options": [
+        "Only tool calibration changes at night.",
+        "Fixed equipment means fixed risk.",
+        "The exposure of people and the ability to recognize the corridor have changed."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The described change concerns exposure.",
+        "Risk depends on people, environment and controls.",
+        "A fixed energy source can create more risk when routes and visibility change."
+      ],
+      "misconception": "The described change concerns exposure."
+    },
+    {
+      "id": "Atlas-6-11",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Ambiguous indication",
+      "principle": "Ambiguous indication",
+      "prompt": "A pressure indication differs from the agreed pre-job picture and a handover note is incomplete. What is a defensible immediate response?",
+      "explanation": "The discrepancy creates uncertainty about containment. Escalation preserves decision ownership.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "options": [
+        "Pause affected work, report both observations and obtain authorized assessment of barrier status.",
+        "Assume the gauge is wrong and continue.",
+        "Operate pressure-control equipment to test your theory."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The discrepancy creates uncertainty about containment. Escalation preserves decision ownership.",
+        "Instrument error is possible but unverified.",
+        "That exceeds conceptual troubleshooting and requires approved authority."
+      ],
+      "misconception": "Instrument error is possible but unverified."
+    },
+    {
+      "id": "Atlas-6-12",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Production pressure and safety",
+      "principle": "Production pressure and safety",
+      "prompt": "A supervisor asks for a quick additional pass before a changed condition has been assessed. What should the field engineer prioritize?",
+      "explanation": "The outstanding condition needs authorized assessment regardless of schedule pressure.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Declare a specific failure without evidence.",
+        "Keep the affected task paused and communicate the outstanding assessment through the approved chain.",
+        "Proceed while documenting the disagreement."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "The observed change justifies escalation even when its cause is unknown.",
+        "The outstanding condition needs authorized assessment regardless of schedule pressure.",
+        "Documentation does not address the exposure."
+      ],
+      "misconception": "Documentation does not address the exposure."
+    },
+    {
+      "id": "Atlas-6-13",
+      "lesson": 3,
+      "level": 5,
+      "type": "E",
+      "objective": "Concurrent technical and safety concerns",
+      "principle": "Concurrent technical and safety concerns",
+      "prompt": "Data freezes at the same moment a worker reports a changed cable path. What belongs first in the decision sequence?",
+      "explanation": "A signal problem can wait while potentially exposed people require immediate attention under approved controls.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Restart acquisition first to recover data.",
+        "Use the data freeze to confirm cable damage.",
+        "Address the reported exposure and safe status before equipment diagnosis."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Troubleshooting does not address the active uncertainty.",
+        "Temporal coincidence is insufficient to diagnose damage.",
+        "A signal problem can wait while potentially exposed people require immediate attention under approved controls."
+      ],
+      "misconception": "Troubleshooting does not address the active uncertainty."
+    },
+    {
+      "id": "Atlas-6-14",
+      "lesson": 1,
+      "level": 2,
+      "type": "H",
+      "objective": "Recognize immediate exposure",
+      "principle": "Recognize immediate exposure",
+      "prompt": "Which reported condition places people in a potential line of fire?",
+      "explanation": "A tensioned line may move if the system changes or fails. Occupancy is the immediate exposure.",
+      "refs": [
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 7, Sheaves/Pulleys and Anchoring"
+        },
+        {
+          "source": "SCHON",
+          "section": "§§4.3.2–4.3.4, natural gamma, gamma-gamma and neutron methods"
+        },
+        {
+          "source": "SCHON",
+          "section": "§3.2, Principle of log measurement"
+        }
+      ],
+      "options": [
+        "A worker has entered the changed cable corridor while the line is loaded.",
+        "The log has an incomplete header.",
+        "The planned interval ends early."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A tensioned line may move if the system changes or fails. Occupancy is the immediate exposure.",
+        "This is a documentation concern.",
+        "Coverage does not by itself establish a line-of-fire hazard."
+      ],
+      "misconception": "This is a documentation concern.",
+      "case": "6-14"
+    },
+    {
+      "id": "Atlas-6-15",
+      "lesson": 2,
+      "level": 3,
+      "type": "H",
+      "objective": "Separate observation from cause",
+      "principle": "Separate observation from cause",
+      "prompt": "Which statement could the trainee report without exceeding the evidence?",
+      "explanation": "This reports the observation and missing verification without diagnosing a failure.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ],
+      "options": [
+        "The gauge is defective.",
+        "The pressure indication changed and current barrier status was not yet confirmed in the records.",
+        "A named barrier failed."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "No check supports that conclusion.",
+        "This reports the observation and missing verification without diagnosing a failure.",
+        "The indication alone does not identify what happened."
+      ],
+      "misconception": "The indication alone does not identify what happened.",
+      "case": "6-14"
+    },
+    {
+      "id": "Atlas-6-16",
+      "lesson": 3,
+      "level": 4,
+      "type": "H",
+      "objective": "Set response priority",
+      "principle": "Set response priority",
+      "prompt": "What decision is most defensible while both concerns remain unresolved?",
+      "explanation": "The crew needs to address people and uncertain containment before acquisition or diagnosis. Site-approved processes govern interventions.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Continue because the values are within a historical manual example.",
+        "Investigate the pressure by adjusting equipment personally.",
+        "Pause affected work, alert the responsible lead, keep people out of the exposure and seek authorized review."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "An example does not authorize the conditions of this job.",
+        "This exceeds authorized awareness-level response.",
+        "The crew needs to address people and uncertain containment before acquisition or diagnosis. Site-approved processes govern interventions."
+      ],
+      "misconception": "An example does not authorize the conditions of this job.",
+      "case": "6-14"
+    },
+    {
+      "id": "Atlas-6-17",
+      "lesson": 3,
+      "level": 5,
+      "type": "H",
+      "objective": "Verify restart authority",
+      "principle": "Verify restart authority",
+      "prompt": "The worker moves away and the pressure indication returns to its previous value. What supports resumption?",
+      "explanation": "Apparent recovery removes observable symptoms but does not verify controls or containment status.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Pre-Job Safety Meeting and Stop Work Authority, pp. 8-25–8-26"
+        },
+        {
+          "source": "MAB",
+          "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1 (contents §I.1.1)"
+        }
+      ],
+      "options": [
+        "Documented assessment of the changed conditions and authorization through the approved responsibility chain.",
+        "The single normalized indicator authorizes restart.",
+        "The client requests completion immediately."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Apparent recovery removes observable symptoms but does not verify controls or containment status.",
+        "It cannot establish all controls.",
+        "Schedule pressure does not resolve the review."
+      ],
+      "misconception": "It cannot establish all controls.",
+      "case": "6-14"
+    },
+    {
+      "id": "Atlas-6-S1",
+      "lesson": 2,
+      "level": 4,
+      "type": "D",
+      "objective": "Barrier verification",
+      "prompt": "Assertion: A changed well configuration requires review before relying on the old barrier evidence. Reason: A natural gamma detector measures background radiation.",
+      "options": [
+        "Both true and the reason explains the assertion.",
+        "Both true and the reason does not explain the assertion.",
+        "Assertion true and reason false.",
+        "Assertion false and reason true.",
+        "Both false."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "This classification disagrees with the scenario because both statements are true and the reason does not explain the assertion.",
+        "Both statements are true. The gamma measurement does not explain why a change can invalidate the scope of earlier barrier verification.",
+        "This classification disagrees with the scenario because both statements are true and the reason does not explain the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason does not explain the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason does not explain the assertion."
+      ],
+      "explanation": "Both statements are true. The gamma measurement does not explain why a change can invalidate the scope of earlier barrier verification.",
+      "principle": "Barrier verification",
+      "misconception": "This classification disagrees with the scenario because both statements are true and the reason does not explain the assertion.",
+      "refs": [
+        {
+          "source": "WCS",
+          "section": "Chs. 2–3, Well Control Principles and Barriers"
+        },
+        {
+          "source": "WCS",
+          "section": "Ch. 8, Preplanning and Pre-Job Safety Meeting"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "6-14",
+      "title": "Ember-06 · Changed conditions",
+      "background": "During a fictional acquisition, a worker enters a changed cable corridor while the line is loaded. A pressure indication also differs from the briefing, and the current barrier verification record is unavailable at the worksite.",
+      "limits": "The observed indications require approved review. A field engineer communicates facts and helps preserve exposure controls under the responsible team."
+    }
+  ]
+}

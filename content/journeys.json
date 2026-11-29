@@ -1,0 +1,519 @@
+[
+  {
+    "id": 1,
+    "title": "Oil & Gas Well Fundamentals",
+    "question": "Why do we drill wells, and why do we need information from underground formations?",
+    "summary": "Follow a well from a surface location to a possible reservoir.",
+    "opening": "Imagine that an exploration team has picked a promising location. The drilling crew reaches the expected rock layer. Someone in the control room asks, “Does that mean we have a productive well?” Reaching a layer settles one question about location. It opens several questions about the rock and the fluids inside it.",
+    "concepts": [
+      {
+        "title": "Follow the well through its life",
+        "text": "Exploration identifies a possible accumulation of oil or gas. Drilling creates a borehole to reach it. A vertical well goes roughly straight down. A directional well curves toward a target, and a horizontal section can follow a layer. Completion prepares the well for its intended service. In a producing well, fluids then travel from the formation into the well and up to the surface.",
+        "refs": [
+          {
+            "source": "WCS",
+            "section": "Ch. 1, Workover and Intervention Operations, well completions and Fig. 1.3a"
+          },
+          {
+            "source": "INTEQ",
+            "section": "Ch. 1, Exploration with Wireline Logs, p. 1-1"
+          }
+        ]
+      },
+      {
+        "title": "Read a well cross section",
+        "text": "During drilling, circulating mud carries cuttings toward the surface and contributes pressure in the hole. Casing is pipe installed to line a section of the well. Cement around the casing helps isolate layers. Production tubing provides a flow path inside the casing. These distinctions matter for evaluation because a sensor facing exposed rock sees a different environment from one inside steel pipe.",
+        "refs": [
+          {
+            "source": "WCS",
+            "section": "Ch. 2, Well Control Principles, fluid barriers; Ch. 3, Barriers, casing and cement"
+          },
+          {
+            "source": "SCHON",
+            "section": "§3.4, The tool (probe) and the environment of measurement"
+          }
+        ]
+      },
+      {
+        "title": "Give the measurement a purpose",
+        "text": "A reservoir is rock with pore space that can hold fluids and connections that allow flow. Our team wants to know which depths contain storage space, what fills it and whether fluids can move. Formation evaluation brings measurements and rock or fluid evidence together to investigate those questions. For a mechanical engineer, a familiar starting point is the distinction between available volume and flow capacity.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§§2.1–2.4, Reservoir rock types through Permeability"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "A shaft in Minecraft gives you access to several layers. Reaching the right level is the beginning of your search for a resource.",
+      "limit": "Real reservoir fluids occupy pores and fractures. A layer can contain some oil and still yield very little flow."
+    },
+    "terms": [
+      "Wellbore",
+      "Formation evaluation"
+    ],
+    "objective": "Sketch the path from reservoir to surface, label casing and tubing, and explain what reaching a target leaves unknown.",
+    "bridge": "The team has a hole and a geological question. Journey 2 follows the equipment that carries a sensor to the right depth and brings its observations back.",
+    "topics": [
+      "Exploration to production",
+      "Well construction and trajectories",
+      "Mud, casing, cement and tubing",
+      "Reservoirs and hydrocarbons",
+      "Formation evaluation"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Wireline Fundamentals",
+    "question": "How can we deploy specialized equipment into a well and obtain measurements?",
+    "summary": "Trace the cable, equipment and signals that make a well log possible.",
+    "opening": "Our team wants a depth-by-depth record across the target. Picture the log arriving on a screen inside a truck. To place each point on the curve, the surface system needs both a sensor response from underground and an estimate of where the sensor was when it responded.",
+    "concepts": [
+      {
+        "title": "Trace the measurement path",
+        "text": "A toolstring is an assembly of downhole tools. In conventional electric-line logging, a winch pays out and retrieves the cable. Sheaves guide the cable as it changes direction. The cable supports the assembly, and its conductors can supply power and carry signals. Surface equipment records responses alongside depth. A well log displays how a measured quantity varies along the well.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§3.2, Principle of log measurement, pp. 28–31"
+          },
+          {
+            "source": "WCS",
+            "section": "Ch. 7, Equipment, wireline units and sheave wheels"
+          }
+        ]
+      },
+      {
+        "title": "Separate conveyance from purpose",
+        "text": "Wireline describes a family of services that use a line to carry equipment into a well. Logging is one purpose. Moving or retrieving a downhole component is another. Conventional slickline is a smooth wire commonly used for mechanical work. Electric line has conductors, making a live link with an instrument possible. The service objective helps explain which type the crew selects.",
+        "refs": [
+          {
+            "source": "WCS",
+            "section": "Ch. 7, Equipment, Slickline and Electric Line (E-line)"
+          }
+        ]
+      },
+      {
+        "title": "Compare when information arrives",
+        "text": "Measurement while drilling (MWD) can supply information such as well direction during drilling. Logging while drilling (LWD) acquires formation measurements using instruments in the drilling assembly. In our scenario, a wireline crew visits the drilled interval in a separate run. The timing matters because conditions near the borehole can change after the bit passes.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§§3.3–3.4, Logging methods and environment of measurement"
+          },
+          {
+            "source": "INTEQ",
+            "section": "Ch. 2, Wireline/MWD Comparison, p. 2-4"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "Think of lowering a wired inspection camera into a pipe. The image becomes more useful when you also record how far the camera has travelled.",
+      "limit": "Most formation tools sense radiation, electrical response or sound. A conventional log is a curve indexed by depth."
+    },
+    "terms": [
+      "Wireline",
+      "Toolstring"
+    ],
+    "objective": "Follow one observation from the sensor to the surface and explain why the crew also needs a depth record.",
+    "bridge": "The equipment can now deliver a curve. Journey 3 works backward from the team’s decision to the rock and fluid properties that curve might help explain.",
+    "topics": [
+      "Logging and intervention services",
+      "Electric line and slickline",
+      "Wireline, MWD and LWD",
+      "Truck, cable, winch and sheaves",
+      "Toolstrings and surface acquisition"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Basic Petrophysics",
+    "question": "What rock and fluid properties are we trying to understand?",
+    "summary": "Connect rock type, pore space and fluid flow to reservoir quality.",
+    "opening": "The team examines two samples from a similar layer. Both contain pore space. One transmits water easily during a laboratory test and the other transmits very little. Petrophysics gives us a way to describe storage, flow and fluid content separately before trying to infer them from a log.",
+    "concepts": [
+      {
+        "title": "Describe the solid and the space",
+        "text": "Lithology describes the rock type. The matrix is its solid framework. Total porosity is the fraction of the bulk rock volume occupied by pores. A one-litre rock sample with 200 millilitres of pores has 20% total porosity. Some pores can be isolated. Here, effective porosity means the fraction of bulk volume occupied by connected pores that can contribute to flow.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§§2.1–2.2, Reservoir rock types and Porosity"
+          }
+        ]
+      },
+      {
+        "title": "Separate storage from flow",
+        "text": "Permeability describes how readily a rock transmits fluid under a pressure gradient. Narrow passages connecting large pores can restrict flow. Two samples can therefore have equal porosity and quite different permeability. Production also depends on fluid properties and the pressure available to drive flow. An attractive porosity estimate alone leaves the eventual flow rate unresolved.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§2.4, Permeability, pp. 21–23"
+          }
+        ]
+      },
+      {
+        "title": "Ask what fills the pores",
+        "text": "Saturation is the fraction of pore volume occupied by a particular fluid. If the pores in our example contain 150 millilitres of water, water saturation is 75%. Oil or gas could occupy the rest. Dissolved salts help formation water conduct electric current. A resistivity measurement, which describes opposition to current, can support a saturation estimate when water properties and the rock model are known.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§2.3, Fluids in the pore space; §5.6, Water Saturation from logs"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "Two Minecraft cave networks can contain the same number of empty blocks. More connections between their chambers provide more possible routes across the network.",
+      "limit": "In rock, pore throats can be microscopic. Their size, the pressure gradient and the fluid’s viscosity all influence the flow."
+    },
+    "terms": [
+      "Porosity",
+      "Permeability",
+      "Saturation"
+    ],
+    "objective": "Explain why high porosity, high oil saturation and high production rate are three different statements about a reservoir.",
+    "bridge": "The team now has a list of target properties. Journey 4 connects each interpretation to the physical response a tool can actually sense.",
+    "topics": [
+      "Lithology and rock matrix",
+      "Total and effective porosity",
+      "Permeability and producibility",
+      "Water, oil, gas and saturation",
+      "Electrical resistivity"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Wireline Logging Tools",
+    "question": "How do specialized sensors obtain information about formations?",
+    "summary": "Match common logging tools to their signals and the questions they help answer.",
+    "opening": "Our team has measurements from the target, including a rise in natural radiation and a change in electrical response. Before anyone labels the rock, the engineer asks what the instrument detected, what else could affect it, and what an independent curve might add.",
+    "concepts": [
+      {
+        "title": "Listen to natural signals and test electrical response",
+        "text": "A gamma ray tool counts naturally emitted gamma rays. Shale often gives a stronger response than a clean sandstone, although some sands also contain radioactive minerals. Spontaneous potential (SP) records a natural voltage difference between downhole and surface electrodes. Resistivity tools use an applied electrical or electromagnetic field to investigate how the formation conducts current. Each curve supplies a different clue.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§4.2, Electrical and electromagnetic logs; §4.3, Nuclear logs"
+          },
+          {
+            "source": "INTEQ",
+            "section": "Ch. 3, SP & Gamma Ray Logs, pp. 3-1–3-6"
+          }
+        ]
+      },
+      {
+        "title": "Compare three approaches to pore space",
+        "text": "A density tool detects scattered gamma rays and uses the response to estimate bulk density. A neutron tool responds strongly to hydrogen, often present in pore fluids. A sonic tool measures the travel time of an acoustic wave. Each can inform a porosity estimate. The conversion depends on assumptions about the rock framework and fluids, so tracking disagreement between the estimates is informative.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§§4.3–4.4, Nuclear logs and Sonic log; §5.4, Porosity from a single log"
+          }
+        ]
+      },
+      {
+        "title": "Check the hole before naming the rock",
+        "text": "A caliper measures borehole size. Imagine that the hole widens exactly where the density estimate changes. A density pad may have lost contact with the wall, adding borehole fluid to the response. The engineer can flag that interval and compare other curves. The enlargement is an observation. Poor pad contact is a possible explanation to investigate.",
+        "refs": [
+          {
+            "source": "GW",
+            "section": "§3.3, Construction Logs, p. 8"
+          },
+          {
+            "source": "SCHON",
+            "section": "§4.3, Nuclear logs, compensated density tool and pad contact"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "A Redstone lamp can change when a sensor is triggered or when another circuit powers it. Following its inputs helps you explain the change.",
+      "limit": "Real logs vary continuously and each tool samples a volume of material. Different combinations of rock and fluid can produce similar signals."
+    },
+    "terms": [
+      "Resistivity",
+      "Caliper"
+    ],
+    "objective": "Choose a curve, state what its tool senses, and give one condition that could change the interpretation.",
+    "bridge": "Selecting sensors answers only part of the team’s question. Journey 5 follows the people who turn a measurement request into a documented logging job.",
+    "topics": [
+      "Gamma ray and spontaneous potential",
+      "Resistivity",
+      "Neutron, density and sonic",
+      "Caliper",
+      "Tool physics and environmental effects"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Wireline Field Operations",
+    "question": "How does a Wireline Field Engineer support a real logging job?",
+    "summary": "Follow a measurement request from planning through the field handover.",
+    "opening": "The client wants to compare two intervals before deciding where to collect more evidence. A request for “a good log” leaves too much open. The field engineer and crew need to agree on the depth interval, the measurements, the condition of the hole and the information that must accompany the result.",
+    "concepts": [
+      {
+        "title": "Define the job before the run",
+        "text": "The intended decision guides the choice of tools. The expected hole size, casing position and drilling fluid affect what the toolstring can measure. In a pre-job discussion, the team checks the objective against those constraints, reviews equipment readiness and identifies who will communicate changes. Inspection and maintenance records help the crew judge whether a particular assembly is ready for the planned work.",
+        "refs": [
+          {
+            "source": "INTEQ",
+            "section": "Ch. 11, Prior To Wireline Logging Operations, pp. 11-1–11-4"
+          },
+          {
+            "source": "MAB",
+            "section": "Pre-Wellwork Execution, inventory and pre-job meeting, p. 17"
+          }
+        ]
+      },
+      {
+        "title": "Connect surface work to the data",
+        "text": "Rig-up prepares and connects the equipment for the planned job. During deployment and acquisition, the crew coordinates tool movement, monitors the surface readouts and records depth and operating conditions. Imagine the planned interval is only partly accessible. That changes which question the data can answer. The engineer needs to report the gap while the team can still decide what to do.",
+        "refs": [
+          {
+            "source": "INTEQ",
+            "section": "Ch. 11, Supervision of the Logging Job, pp. 11-5–11-9"
+          },
+          {
+            "source": "SCHON",
+            "section": "§3.2, Principle of log measurement"
+          }
+        ]
+      },
+      {
+        "title": "Hand over an interpretable record",
+        "text": "After recovery and rig-down, a usable handover explains the run, the depth reference, the interval covered, the checks performed and any limitations. Separate what the crew observed from explanations still under investigation. For example, “the trace was interrupted here” is evidence. A suspected connection problem belongs in the notes as a possible cause for inspection.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§3.2, log heading and calibration records, pp. 30–32"
+          },
+          {
+            "source": "INTEQ",
+            "section": "Ch. 11, Quality Control, p. 11-7"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "A pump test report is easier to interpret when the reader knows the test fluid, the instruments used and where readings were taken.",
+      "limit": "In a well, the sensors are remote, the environment changes with depth and several teams may depend on the same record."
+    },
+    "terms": [
+      "Toolstring",
+      "Well log"
+    ],
+    "objective": "Give a short handover that connects the client’s question, the acquired interval and one limitation on using the result.",
+    "bridge": "The crew can describe the work. Journey 6 revisits that same job through the risks that must be recognized throughout planning and acquisition.",
+    "topics": [
+      "Objectives and pre-job planning",
+      "Toolstring preparation and inspection",
+      "Rig-up, deployment and rig-down",
+      "Maintenance and teamwork",
+      "Client communication and reporting"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "HSE & Well Control Awareness",
+    "question": "How do engineers recognize risks and support safe operations?",
+    "summary": "Recognize stored energy, well barriers and the need to speak up.",
+    "opening": "Return to the planning meeting for our well. A crew member sees that the cable path crosses an area another team expects to use. That observation matters before any tool moves. Health, safety and environment (HSE) awareness starts with noticing how a change in the work can expose someone to harm.",
+    "concepts": [
+      {
+        "title": "Connect a hazard to the person exposed",
+        "text": "A job safety analysis (JSA) considers the work, the hazards, who might be exposed and the controls needed. A tensioned cable stores energy. The line of fire is the area a moving object or released energy could reach. Also consider suspended equipment, electrical energy and, for some tools, a radiation source. A natural gamma ray detector can sense radiation from the formation without carrying a radioactive source.",
+        "refs": [
+          {
+            "source": "MAB",
+            "section": "Pre-Wellwork Execution, Hazard Analysis, p. 5"
+          },
+          {
+            "source": "WCS",
+            "section": "Ch. 7, Equipment, wireline equipment and sheave wheels"
+          },
+          {
+            "source": "SCHON",
+            "section": "§4.3, Nuclear logs, natural gamma and gamma-gamma methods"
+          }
+        ]
+      },
+      {
+        "title": "Trace a possible flow path",
+        "text": "A well barrier prevents unintended movement of formation fluids into another zone or to the surface. Casing and cement can form parts of a barrier, as can suitable pressure-control equipment. Having equipment on the drawing tells you its intended function. Its condition and the evidence that it can perform that function matter. The responsible team must establish the barrier arrangements for the actual job.",
+        "refs": [
+          {
+            "source": "WCS",
+            "section": "Ch. 3, Barriers, definition and types of barriers, pp. 3-1–3-2"
+          }
+        ]
+      },
+      {
+        "title": "Raise a change that affects the plan",
+        "text": "In our example, the engineer can identify the changed cable path, describe who could enter the area and raise the issue with the person coordinating the job. Stop-work authority gives personnel a way to pause unsafe work and seek review. The pre-job discussion is where a learner should expect to hear how to communicate a concern and who can authorize work to resume under the current site arrangements.",
+        "refs": [
+          {
+            "source": "MAB",
+            "section": "Pre-Wellwork Execution, Hazard Analysis, p. 5; Pre Job Meeting, p. 17"
+          },
+          {
+            "source": "WCS",
+            "section": "Ch. 8, Pre-Job Meeting and Stop Work Authority, pp. 8-25?8-26"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "Think of a compressed spring during maintenance. Identifying stored energy helps you ask where components could move if restraint were lost.",
+      "limit": "A well can also contain pressurized fluids with several possible flow paths. A spring analogy cannot establish the status of a well barrier."
+    },
+    "terms": [
+      "Well barrier",
+      "Line of fire"
+    ],
+    "objective": "Explain a hazard as a source of energy, an exposed person or flow path, and a concern to communicate to the responsible team.",
+    "bridge": "With the work controlled, the team can turn to the quality of its record. Journey 7 looks at an unexpected curve without losing sight of the conditions under which it was acquired.",
+    "topics": [
+      "Hazard identification and job safety analysis",
+      "Stop-work authority and escalation",
+      "Well barriers and pressure control",
+      "Electrical, mechanical and radiation hazards",
+      "Cable tension and line of fire"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Data Acquisition & Troubleshooting",
+    "question": "How do engineers ensure that the data and equipment are reliable?",
+    "summary": "Use calibration, repeat passes and depth matching to investigate a doubtful curve.",
+    "opening": "On the first pass, a curve changes near the target. On a second pass, part of the pattern reappears at a slightly different recorded depth. The team has two separate questions. Did the sensor respond consistently, and are the recordings aligned to the same piece of rock?",
+    "concepts": [
+      {
+        "title": "Establish a reference for the instrument",
+        "text": "Calibration relates a tool response to a known reference. Verification checks help show whether the response remains consistent with that reference. A sensor can repeat the same biased result, so agreement between passes alone cannot establish accuracy. Record which instrument was used and which checks were available when interpreting its readings.",
+        "refs": [
+          {
+            "source": "INTEQ",
+            "section": "Appendix A, Wireline Calibration Theory, p. A-4"
+          },
+          {
+            "source": "SCHON",
+            "section": "§3.2, calibration records, p. 31"
+          }
+        ]
+      },
+      {
+        "title": "Establish a reference for depth",
+        "text": "A repeat section revisits part of the logged interval. Compare the shapes as well as the reported depths. A recognizable marker can help with depth matching between records. Look at several features before proposing a shift. Preserve the original depth record and document the evidence for any adjustment so another engineer can reproduce the comparison.",
+        "refs": [
+          {
+            "source": "INTEQ",
+            "section": "Ch. 11, Repeat Sections, p. 11-9"
+          },
+          {
+            "source": "GW",
+            "section": "Ch. 4, Integrating Geophysical Logs and Other Borehole Measurements; Exercises, Perform a Depth Matching"
+          }
+        ]
+      },
+      {
+        "title": "Investigate competing explanations",
+        "text": "A noisy gamma ray count, an enlarged hole and a faulty sensor can produce different kinds of doubtful data. Compare nearby curves, the caliper, repeat data and equipment records before choosing an explanation. Some environmental corrections are models with assumptions. Document where a correction applies, what the original response was and what uncertainty remains. A maintenance finding may later confirm or rule out an equipment cause.",
+        "refs": [
+          {
+            "source": "GW",
+            "section": "Box 2, Nuclear Randomness and Filtering of Gamma Log Data; §3.3, Construction Logs"
+          },
+          {
+            "source": "SCHON",
+            "section": "§3.4, The tool (probe) and the environment of measurement"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "Imagine two temperature surveys along a pipe. Both show a hot spot, but the measuring tapes start at different flanges. Align the position references before deciding that the hot spot moved.",
+      "limit": "Wireline disagreement can also reflect sensor physics, changing borehole conditions or a real feature in the formation."
+    },
+    "terms": [
+      "Calibration",
+      "Repeat section"
+    ],
+    "objective": "Distinguish repeatability from accuracy and describe one independent check that would help investigate a suspicious interval.",
+    "bridge": "The team now has a qualified set of logs. Journey 8 uses the remaining uncertainty to decide which additional evidence would be worth obtaining.",
+    "topics": [
+      "Calibration and measurement acquisition",
+      "Depth matching and repeat sections",
+      "Quality control and signal noise",
+      "Environmental corrections",
+      "Equipment reliability, documentation and root-cause analysis"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Advanced Wireline Evaluation",
+    "question": "How do advanced measurement technologies and integrated data support complex field decisions?",
+    "summary": "Choose additional evidence when several interpretations still fit the logs.",
+    "opening": "Our team reaches its decision meeting. The target appears porous and relatively resistive, but the available logs leave fluid type and the ability to flow uncertain. The engineer’s task is to describe what evidence would change the decision and whether a proposed tool can obtain it in this well.",
+    "concepts": [
+      {
+        "title": "Choose a measurement that addresses the uncertainty",
+        "text": "A formation tester can investigate pressure at selected depths and, where conditions permit, collect a fluid sample. An image log maps variations around the borehole wall and can reveal bedding or fractures missed by a single depth curve. A visible fracture supports a structural interpretation. Evidence of fluid movement is still needed to judge its contribution to production.",
+        "refs": [
+          {
+            "source": "INTEQ",
+            "section": "Ch. 10, Wireline Formation Tester, p. 10-9; Ch. 11, Sampling, p. 11-15"
+          },
+          {
+            "source": "GW",
+            "section": "§3.5, Image Logs; Ch. 4, Integrating Geophysical Logs and Other Borehole Measurements"
+          }
+        ]
+      },
+      {
+        "title": "Compare different volumes and different physics",
+        "text": "Resistivity measurements with different investigation depths can help examine the effect of drilling fluid entering the formation. Nuclear magnetic resonance (NMR) tools sense signals from hydrogen in pore fluids. The way these signals decay helps characterize the pore-fluid system. Translating them into permeability requires a model. Think about what part of the formation each tool sampled before comparing its result with a core or another log.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§3.4, environment of measurement; §4.2, Electrical and electromagnetic logs; §4.5, NMR measurements"
+          },
+          {
+            "source": "GW",
+            "section": "§3.4.5, Nuclear Magnetic Resonance (NMR) Logs"
+          }
+        ]
+      },
+      {
+        "title": "Make a decision that retains uncertainty",
+        "text": "In our illustrative case, imagine that one interval gives a strong electrical response but the caliper shows an enlarged hole. Start by qualifying the affected curves. If the remaining question concerns the fluid, a representative sample could be more informative than another image. Consider access, tool contact and whether the planned measurement could discriminate between the explanations. Record the preferred interpretation, a plausible alternative and the evidence needed to choose between them.",
+        "refs": [
+          {
+            "source": "SCHON",
+            "section": "§3.4, environment of measurement; §§5.1–5.2, interpretation overview and quick-look methods; §5.6, Water Saturation from logs"
+          }
+        ]
+      }
+    ],
+    "analogy": {
+      "example": "A vibration trace can narrow down possible faults in a pump. An oil sample or a pressure measurement can then distinguish between explanations that fit the same trace.",
+      "limit": "Formation tools investigate different volumes around the well, and each piece of evidence has its own spatial coverage and uncertainty."
+    },
+    "terms": [
+      "Lithology",
+      "Saturation"
+    ],
+    "objective": "Recommend one further measurement for a specific decision and explain what uncertainty would remain after acquiring it.",
+    "bridge": "Return to the first journey’s question about a productive well. You can now trace an answer from well construction through sensor physics, safe acquisition and quality checks to a defensible interpretation.",
+    "topics": [
+      "Formation testing and borehole imaging",
+      "Advanced resistivity and NMR",
+      "Integrated petrophysical interpretation",
+      "Complex wells and tool-selection trade-offs",
+      "Uncertainty and field case studies"
+    ]
+  }
+]

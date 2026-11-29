@@ -1,0 +1,1119 @@
+{
+  "lessons": [
+    {
+      "title": "Count rock, pores and connected storage",
+      "problem": "Two similar-looking plugs have the same total volume. One holds more fluid than the other. What part of the rock makes that possible?",
+      "sections": [
+        {
+          "title": "Describe the material first",
+          "text": "**Lithology** describes rock type. Sandstone contains sand-sized grains, while carbonate reservoir rocks often contain calcite or dolomite. The solid framework is called the matrix. Pores are spaces within or between solid material and may contain water, oil or gas. Matrix composition matters because different minerals have different physical responses to logging tools."
+        },
+        {
+          "title": "Choose the right denominator",
+          "text": "**Total porosity** is pore volume divided by bulk rock volume. In symbols, \\(\\phi=V_p/V_b\\), where φ is a dimensionless fraction, Vp is pore volume and Vb is total sample volume including its pores. Express both volumes in the same units. Multiply the fraction by 100 to report a percentage. A 100 mL sample with 18 mL of pores has \\(\\phi=18/100=0.18\\), or 18%. The remaining 82 mL belongs to the solid material."
+        },
+        {
+          "title": "Decide which storage can participate",
+          "text": "Here **effective porosity** describes connected pore volume available to fluid flow divided by total bulk volume. A sealed cavity counts in total porosity and contributes no connected flow path. In practical interpretations the treatment of clay-bound water and isolated pores depends on the adopted model. State the convention before comparing an effective estimate from one report with total porosity from another."
+        }
+      ],
+      "example": "Illustrative plug: of those 18 mL of pores, 4 mL are isolated. With all other pores connected and available, effective pore volume is 14 mL. Effective porosity is \\(14/100=14\\%\\). Using 14/18 instead would describe the connected share of pore volume.",
+      "takeaway": "Porosity is a fraction of the whole rock. State whether the numerator includes isolated spaces.",
+      "checkpoint": "What happens to total and effective porosity if an isolated cavity becomes connected without appreciably changing its volume?",
+      "answer": "Total porosity is practically unchanged. Effective porosity can rise because that existing space now joins the connected network.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ],
+      "visual": "assets/journey-3/pore-volume.svg",
+      "caption": "Original conceptual rock section. The highlighted pore clusters distinguish connected and isolated storage. The drawing does not depict a measured rock."
+    },
+    {
+      "title": "Explain why stored fluid may move slowly",
+      "problem": "Two plugs have equal porosity. At the same pressure difference, one passes much less water. Which part of the pore system should you inspect?",
+      "sections": [
+        {
+          "title": "Look between the pores",
+          "text": "Pore bodies hold volume. The narrow passages that link them are called **pore throats**. Wide chambers joined by very narrow throats can store plenty of fluid but offer strong resistance to movement. A rock can also have fractures that give fluid a preferential path. The direction of a test matters when the connections have a preferred orientation."
+        },
+        {
+          "title": "Read a controlled flow comparison",
+          "text": "Permeability measures the **ability of rock to transmit a fluid**. It is commonly reported in millidarcies (mD). For steady flow of one fluid through comparable saturated plugs, a fair qualitative comparison holds sample length, cross-sectional area, fluid viscosity and pressure difference constant. Under those assumptions, greater flow rate means greater permeability in the tested direction. A flow-rate ranking alone is ambiguous when the test conditions differ."
+        },
+        {
+          "title": "Connect the sample to the well",
+          "text": "**Pressure difference drives the flow** and viscosity describes a fluid’s resistance to motion. Switching to a more viscous fluid can reduce flow even if the pore network is unchanged. Real reservoirs often contain several fluid phases that impede one another. A favourable storage estimate therefore leaves several production questions open, including connectivity, mobile fluid and available pressure difference."
+        }
+      ],
+      "example": "Synthetic laboratory comparison: plugs A and B share the same dimensions and test fluid. Under the same steady pressure difference, A passes 12 mL/min and B passes 4 mL/min. A is more permeable along the tested direction. These rates describe the test conditions and cannot be quoted as well production forecasts.",
+      "takeaway": "Flow depends on both rock and test conditions. Hold the comparison conditions steady before attributing a rate difference to the rock.",
+      "checkpoint": "If one test uses water and the other a much more viscous oil, can the faster result alone identify the more permeable plug?",
+      "answer": "No. Viscosity changed alongside the rock, so the measured rates confound two effects.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ],
+      "visual": "assets/journey-3/pore-throats.svg",
+      "caption": "Original pore-network comparison. Similar storage bodies connected by different throat widths help explain different flow capacities."
+    },
+    {
+      "title": "Use saturation and resistivity to investigate pore fluids",
+      "problem": "The log shows a high electrical resistivity in a porous interval. A colleague calls it oil immediately. Which missing information would you ask for?",
+      "sections": [
+        {
+          "title": "Account for the fluid volumes",
+          "text": "Saturation describes the **fraction of pore volume occupied by one fluid**. For water, \\(S_w=V_w/V_p\\). Sw is a dimensionless fraction, Vw is water volume and Vp is pore volume, both measured using the same units. In a water–oil teaching example with 20 mL of pores and 15 mL of water, \\(S_w=15/20=0.75\\). Water occupies 75% of the pores. The remaining 25% contains oil under this two-fluid assumption."
+        },
+        {
+          "title": "Connect a fluid fraction to a bulk fraction",
+          "text": "Suppose those pores lie in a 100 mL rock sample. Water makes up only **15% of the whole sample**, even though its water saturation is 75%. Multiplying fractional porosity by fractional water saturation gives the bulk fraction occupied by water when both use the same pore-volume basis. This link matters when estimating fluid storage from an interpreted log interval."
+        },
+        {
+          "title": "Reason from current paths",
+          "text": "Resistivity describes how strongly a material **opposes electrical current** and is reported in ohm metres (Ω·m). In clean rock with insulating grains, ions in connected formation water often carry most of the current. Displacing conductive brine with oil can raise rock resistivity. Fresher water can also raise resistivity. Pore geometry, temperature and minerals such as clay complicate interpretation. A measured electrical response provides evidence for a fluid model once those conditions are considered."
+        }
+      ],
+      "example": "Two clean samples have similar pore geometry. One contains fresh water and the other contains saline water at the same temperature. Even with both fully water-filled, their electrical responses can differ. A formation-water measurement helps test a fluid interpretation.",
+      "takeaway": "Water saturation and resistivity describe different properties. Connecting them requires a model and independent knowledge of the rock and water.",
+      "checkpoint": "If a 200 mL rock has 25% porosity and 40% water saturation, how much water is present?",
+      "answer": "Pore space is 0.25 × 200 = 50 mL. Water occupies 0.40 × 50 = 20 mL. The remaining pore space holds the other assumed fluid phases.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "visual": "assets/journey-3/fluid-balance.svg",
+      "caption": "Original volume balance. Twenty of 100 volume units are pores, with 15 units of water and five of oil. Both percentage bases are shown."
+    }
+  ],
+  "questions": [
+    {
+      "id": "J3-Q01",
+      "journey": 3,
+      "lesson": 1,
+      "type": "A",
+      "level": 1,
+      "objective": "Identify the denominator of total porosity.",
+      "prompt": "A sample contains 30 mL of pores within 150 mL of bulk rock. Which ratio defines total porosity?",
+      "options": [
+        "30 divided by 120",
+        "150 divided by 30",
+        "30 divided by 150",
+        "120 divided by 30",
+        "150 divided by 120"
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "120 mL is the solid volume.",
+        "This is the inverse of the requested fraction.",
+        "Pore volume divided by bulk volume gives 0.20.",
+        "This compares solid volume with pore volume.",
+        "Neither part of this ratio is pore volume."
+      ],
+      "explanation": "The 150 mL bulk volume already includes the pores.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q02",
+      "journey": 3,
+      "lesson": 1,
+      "type": "F",
+      "level": 2,
+      "objective": "Compute effective porosity on a bulk basis.",
+      "prompt": "A 250 mL plug contains 50 mL of total pores. Ten millilitres are isolated and all remaining pores are connected and available. Enter the effective porosity as a percentage.",
+      "options": [],
+      "correct": [
+        16
+      ],
+      "feedback": [],
+      "explanation": "1. Connected pore volume = 50 − 10 = 40 mL. 2. Divide by 250 mL of bulk rock to get 0.16. 3. Express as 16%. A value of 80% instead describes the connected share of the pores.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q03",
+      "journey": 3,
+      "lesson": 2,
+      "type": "B",
+      "level": 2,
+      "objective": "Control a comparison of single-phase permeability.",
+      "prompt": "To rank permeability by the flow rates of two water-saturated plugs in a steady test, which quantities should match?",
+      "options": [
+        "Pressure difference across each plug",
+        "Length and cross-sectional area",
+        "Sample identification number",
+        "Fluid viscosity under test conditions"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": [
+        "Pressure difference is the driving force across a fixed length.",
+        "Geometry affects the measured rate.",
+        "The identifiers should distinguish the samples and do not affect flow.",
+        "Different viscosity can alter rate in the same pore network."
+      ],
+      "explanation": "Control geometry, fluid and pressure conditions to isolate the influence of the rock.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q04",
+      "journey": 3,
+      "lesson": 3,
+      "type": "C",
+      "level": 3,
+      "objective": "Separate saturation, rock volume and resistivity.",
+      "prompt": "Classify these interpretations of pore fluids.",
+      "options": [
+        "In a two-fluid water–oil model, their saturations sum to 100%.",
+        "Water saturation is always the water percentage of total rock volume.",
+        "Changes in water salinity can affect rock resistivity.",
+        "A single high resistivity value determines oil saturation uniquely in any rock."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": [
+        "True. Together the two fluids fill the assumed pore volume.",
+        "False. Saturation uses pore volume as its denominator.",
+        "True. Dissolved ions influence water conductivity.",
+        "False. Water properties and rock geometry are additional variables."
+      ],
+      "explanation": "Check both the volume basis and the assumptions behind a fluid interpretation.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q05",
+      "journey": 3,
+      "lesson": 2,
+      "type": "D",
+      "level": 3,
+      "objective": "Explain permeability differences at equal porosity.",
+      "prompt": "Assertion: Two samples with the same total porosity can have different permeabilities. Reason: Flow depends in part on the connectivity and widths of pore throats.",
+      "options": [
+        "Both statements are true, and the reason explains the assertion.",
+        "Both statements are true, but the reason does not explain the assertion.",
+        "The assertion is true and the reason is false.",
+        "The assertion is false and the reason is true.",
+        "Both statements are false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The reason supplies the mechanism for the different flow capacities.",
+        "The reason directly explains the assertion.",
+        "Pore throat geometry genuinely affects fluid flow.",
+        "Equal pore volume can be arranged in different networks.",
+        "Both claims are supported."
+      ],
+      "explanation": "Storage volume alone leaves the arrangement of flow paths unspecified.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q06",
+      "journey": 3,
+      "lesson": 3,
+      "type": "F",
+      "level": 3,
+      "objective": "Convert porosity and saturation into bulk fluid volume.",
+      "prompt": "A 400 mL teaching sample has 20% porosity and 25% oil saturation. All saturations use the same pore basis. Enter its oil volume in millilitres.",
+      "options": [],
+      "correct": [
+        20
+      ],
+      "feedback": [],
+      "explanation": "1. Pore volume = 0.20 × 400 mL = 80 mL. 2. Oil volume = 0.25 × 80 mL = 20 mL. 3. This occupies 5% of the whole rock. Applying oil saturation directly to bulk volume would give an incorrect 100 mL.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q07",
+      "journey": 3,
+      "lesson": 2,
+      "type": "E",
+      "level": 3,
+      "objective": "Distinguish viscosity effects from rock effects.",
+      "prompt": "Two equal-size plugs are tested at the same pressure difference. A flows faster with water than B does with viscous oil. Which conclusion is justified?",
+      "options": [
+        "A necessarily has greater permeability.",
+        "B necessarily has greater porosity.",
+        "The different viscosities prevent assigning the flow difference to permeability alone.",
+        "The two permeabilities must be equal."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The liquids provide an alternative explanation.",
+        "No pore volumes were measured.",
+        "A controlled repeat with the same fluid would reduce the ambiguity.",
+        "Nothing in these flow observations establishes equality."
+      ],
+      "explanation": "When two factors vary, one measurement cannot separate their contributions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ]
+    },
+    {
+      "id": "J3-Q08",
+      "journey": 3,
+      "lesson": 3,
+      "type": "G",
+      "level": 4,
+      "objective": "Qualify an electrical fluid interpretation.",
+      "prompt": "A clean-looking interval has high resistivity and inferred porosity. Formation-water salinity is uncertain. Which handover best supports the next decision?",
+      "options": [
+        "Declare a producing oil zone and quote a rate.",
+        "List an oil-bearing interval and a fresher-water interval as competing explanations and request independent water or fluid evidence.",
+        "Report measured oil saturation as 100%.",
+        "Reduce the resistivity reading until it agrees with the proposed oil model."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Available evidence does not establish fluid identity or flow rate.",
+        "This states the alternatives and identifies evidence that could distinguish them.",
+        "Saturation is an interpretation requiring additional inputs.",
+        "Changing evidence to fit a model invalidates the argument."
+      ],
+      "explanation": "High resistivity can reflect limited connected brine or water that is itself relatively resistive. Independent evidence can change the decision.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ]
+    },
+    {
+      "id": "Atlas-3-01",
+      "lesson": 1,
+      "level": 1,
+      "type": "E",
+      "objective": "Volume accounting",
+      "principle": "Volume accounting",
+      "prompt": "Which fraction is total porosity?",
+      "explanation": "Bulk volume includes solid and pore space.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ],
+      "options": [
+        "Connected volume over total pore volume.",
+        "Oil volume over bulk volume.",
+        "All pore volume divided by bulk rock volume."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "That measures connectivity within pores.",
+        "That is bulk oil fraction.",
+        "Bulk volume includes solid and pore space."
+      ],
+      "misconception": "That measures connectivity within pores."
+    },
+    {
+      "id": "Atlas-3-02",
+      "lesson": 2,
+      "level": 1,
+      "type": "E",
+      "objective": "Storage versus flow",
+      "principle": "Storage versus flow",
+      "prompt": "Why can two equally porous samples transmit fluid at different rates under identical test conditions?",
+      "explanation": "The route through the rock governs how readily the fluid moves.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ],
+      "options": [
+        "Different throat sizes and connections can yield different permeability.",
+        "Equal porosity fixes throat size.",
+        "Bulk volume alone governs rate."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The route through the rock governs how readily the fluid moves.",
+        "Pore bodies and connecting throats can vary separately.",
+        "Neither total volume nor pore fraction fixes resistance to flow."
+      ],
+      "misconception": "Pore bodies and connecting throats can vary separately."
+    },
+    {
+      "id": "Atlas-3-03",
+      "lesson": 3,
+      "level": 1,
+      "type": "E",
+      "objective": "Saturation basis",
+      "principle": "Saturation basis",
+      "prompt": "What volume is the denominator of water saturation?",
+      "explanation": "Saturation partitions pore space by fluid.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "Only the hydrocarbon-filled volume.",
+        "The pore volume included in the stated model.",
+        "The volume of the grains."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Water fraction requires the full stated pore volume.",
+        "Saturation partitions pore space by fluid.",
+        "That is solid material."
+      ],
+      "misconception": "That is solid material."
+    },
+    {
+      "id": "Atlas-3-04",
+      "lesson": 1,
+      "level": 2,
+      "type": "F",
+      "objective": "Reconstruct bulk volume",
+      "principle": "Reconstruct bulk volume",
+      "prompt": "A synthetic plug has 36 mL pore volume at 18% total porosity. What is its bulk volume in mL?",
+      "explanation": "Bulk volume = pore volume ÷ porosity fraction = 36 mL ÷ 0.18 = 200 mL.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ],
+      "options": [],
+      "correct": [
+        200.0
+      ],
+      "feedback": [],
+      "misconception": "Use the fractional form 0.18 rather than the percentage number 18."
+    },
+    {
+      "id": "Atlas-3-05",
+      "lesson": 3,
+      "level": 2,
+      "type": "F",
+      "objective": "Three-phase volume balance",
+      "principle": "Three-phase volume balance",
+      "prompt": "A synthetic plug has 60 mL pore space with 50% water and 20% gas saturation. Assuming the remaining pores hold oil, how many mL of oil?",
+      "explanation": "Oil fraction = 1 − 0.50 − 0.20 = 0.30. Multiply by 60 mL to obtain 18 mL.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [],
+      "correct": [
+        18.0
+      ],
+      "feedback": [],
+      "misconception": "The remaining fluid fraction is not 50% because gas occupies 20%."
+    },
+    {
+      "id": "Atlas-3-06",
+      "lesson": 1,
+      "level": 3,
+      "type": "G",
+      "objective": "Connected storage comparison",
+      "principle": "Connected storage comparison",
+      "prompt": "Which sample has the larger effective porosity under the connected-space convention?",
+      "explanation": "A has 18/100 = 18% connected porosity and B has 30/150 = 20%.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ],
+      "options": [
+        "They match.",
+        "B.",
+        "A."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Comparing percentages requires applying both denominators.",
+        "A has 18/100 = 18% connected porosity and B has 30/150 = 20%.",
+        "A has higher total porosity but loses more volume to isolation."
+      ],
+      "misconception": "A has higher total porosity but loses more volume to isolation.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Plug",
+          "Bulk (mL)",
+          "Pores (mL)",
+          "Isolated pores (mL)"
+        ],
+        "rows": [
+          [
+            "A",
+            "100",
+            "30",
+            "12"
+          ],
+          [
+            "B",
+            "150",
+            "33",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-3-07",
+      "lesson": 2,
+      "level": 3,
+      "type": "G",
+      "objective": "Read a permeability experiment",
+      "principle": "Read a permeability experiment",
+      "prompt": "Both runs used the same liquid, pressure difference and geometry. Which result indicates greater permeability?",
+      "explanation": "With the other factors controlled, the higher flow rate indicates higher permeability.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ],
+      "options": [
+        "A.",
+        "Insufficient information about fluid viscosity.",
+        "B."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Higher storage does not establish higher transmissibility.",
+        "The same liquid and conditions control the comparison.",
+        "With the other factors controlled, the higher flow rate indicates higher permeability."
+      ],
+      "misconception": "Higher storage does not establish higher transmissibility.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Plug",
+          "Porosity (%)",
+          "Steady rate (mL/min)"
+        ],
+        "rows": [
+          [
+            "A",
+            "23",
+            "4"
+          ],
+          [
+            "B",
+            "16",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-3-08",
+      "lesson": 3,
+      "level": 3,
+      "type": "G",
+      "objective": "Separate saturation from bulk volume",
+      "principle": "Separate saturation from bulk volume",
+      "prompt": "Which synthetic interval has more oil-filled pore volume per litre of rock?",
+      "explanation": "A has 90 mL per litre and B has 105 mL. Multiply porosity by oil saturation on the same basis.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "B.",
+        "A.",
+        "Equal."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A has 90 mL per litre and B has 105 mL. Multiply porosity by oil saturation on the same basis.",
+        "Higher porosity alone does not settle the comparison.",
+        "The products differ."
+      ],
+      "misconception": "Higher porosity alone does not settle the comparison.",
+      "table": {
+        "caption": "Synthetic observations for this question",
+        "headers": [
+          "Sample",
+          "Porosity (%)",
+          "Oil saturation (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            "30",
+            "30"
+          ],
+          [
+            "B",
+            "15",
+            "70"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Atlas-3-09",
+      "lesson": 3,
+      "level": 3,
+      "type": "E",
+      "objective": "Brine conductivity",
+      "principle": "Brine conductivity",
+      "prompt": "Equally porous clean samples both contain water only, but one water sample has higher salinity at the same temperature. Why might the resistivities differ?",
+      "explanation": "Ions carry current through the connected liquid, so different brines can change the response at the same saturation.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "The salt necessarily increases pore volume.",
+        "The higher salinity can increase fluid conductivity and reduce rock resistivity.",
+        "Only saturation affects resistivity."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "Salinity changes the fluid property without requiring larger pores.",
+        "Ions carry current through the connected liquid, so different brines can change the response at the same saturation.",
+        "Water conductivity is another controlling variable."
+      ],
+      "misconception": "Water conductivity is another controlling variable."
+    },
+    {
+      "id": "Atlas-3-10",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Scale-dependent flow",
+      "principle": "Scale-dependent flow",
+      "prompt": "Small matrix plugs flow slowly while an interval test shows a much stronger response. What makes the findings compatible?",
+      "explanation": "A plug samples a small location. Larger connected pathways can dominate an interval test.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ],
+      "options": [
+        "A larger interval must have higher matrix porosity.",
+        "The test proves the plugs were mislabeled.",
+        "Connected fractures can carry flow at interval scale without being present in the plugs."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "Fracture flow can matter even with modest storage.",
+        "Scale provides a plausible explanation that should be checked.",
+        "A plug samples a small location. Larger connected pathways can dominate an interval test."
+      ],
+      "misconception": "Fracture flow can matter even with modest storage."
+    },
+    {
+      "id": "Atlas-3-11",
+      "lesson": 3,
+      "level": 4,
+      "type": "E",
+      "objective": "Nonunique resistivity",
+      "principle": "Nonunique resistivity",
+      "prompt": "A water-bearing interpretation assumes a very conductive local brine, but the reference sample came from a separate compartment. What deserves review first?",
+      "explanation": "A saturation inference inherits the assumed water resistivity. Transferring it across compartments needs support.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "Whether the brine property is representative of the logged interval.",
+        "Increase assumed oil volume until the model fits.",
+        "Discard the porosity record."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "A saturation inference inherits the assumed water resistivity. Transferring it across compartments needs support.",
+        "Fit alone cannot justify an unsupported input.",
+        "Porosity remains relevant evidence even when fluid assumptions are weak."
+      ],
+      "misconception": "Fit alone cannot justify an unsupported input."
+    },
+    {
+      "id": "Atlas-3-12",
+      "lesson": 1,
+      "level": 4,
+      "type": "F",
+      "objective": "Volume-weighted porosity",
+      "principle": "Volume-weighted porosity",
+      "prompt": "Two hypothetical rock segments have bulk volumes 200 and 300 mL and porosities 10% and 25%. What is their combined porosity in percent?",
+      "explanation": "Add pore volumes: 200×0.10 + 300×0.25 = 95 mL. Divide by 500 mL bulk and multiply by 100 = 19%.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.1–2.2, Reservoir rock types and Porosity, pp. 14–19"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Porosity, p. 1-5"
+        }
+      ],
+      "options": [],
+      "correct": [
+        19.0
+      ],
+      "feedback": [],
+      "misconception": "An unweighted mean assumes equal bulk volumes."
+    },
+    {
+      "id": "Atlas-3-13",
+      "lesson": 2,
+      "level": 4,
+      "type": "E",
+      "objective": "Core selection bias",
+      "principle": "Core selection bias",
+      "prompt": "Only competent plugs survive preparation and friable cores are excluded. How should the permeability dataset be used?",
+      "explanation": "Preferential survival selects rock mechanically and may omit important pore structures.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ],
+      "options": [
+        "Use the median as an unbiased interval value.",
+        "Rank permeability from plug counts alone.",
+        "Report the sampling bias and test how representative the retained plugs are before scaling up."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "A median does not correct missing facies.",
+        "Counts reflect preparation and selection too.",
+        "Preferential survival selects rock mechanically and may omit important pore structures."
+      ],
+      "misconception": "A median does not correct missing facies."
+    },
+    {
+      "id": "Atlas-3-14",
+      "lesson": 3,
+      "level": 2,
+      "type": "H",
+      "objective": "Reservoir screening",
+      "principle": "Reservoir screening",
+      "prompt": "Which interval combines relatively low gamma with the strongest resistivity and meaningful density-derived storage?",
+      "explanation": "B combines 36 API, 28 ohm-m and 22% apparent porosity. It merits investigation without establishing hydrocarbons.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "B.",
+        "A.",
+        "C."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "B combines 36 API, 28 ohm-m and 22% apparent porosity. It merits investigation without establishing hydrocarbons.",
+        "A has elevated gamma and lower indicated storage.",
+        "C has low gamma but considerably lower resistivity and storage."
+      ],
+      "misconception": "A has elevated gamma and lower indicated storage.",
+      "case": "3-14"
+    },
+    {
+      "id": "Atlas-3-15",
+      "lesson": 3,
+      "level": 3,
+      "type": "H",
+      "objective": "Saturation model inputs",
+      "principle": "Saturation model inputs",
+      "prompt": "Which missing input most directly tests the assumption that B's resistivity implies oil?",
+      "explanation": "Brine chemistry, connectivity and saturation jointly shape the electrical response.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "Rig-floor elevation only.",
+        "Representative formation-water resistivity and a suitable rock model.",
+        "A repeat gamma trace only."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": [
+        "It helps locate data but does not constrain fluid conductivity.",
+        "Brine chemistry, connectivity and saturation jointly shape the electrical response.",
+        "Gamma cannot independently constrain brine resistivity."
+      ],
+      "misconception": "Gamma cannot independently constrain brine resistivity.",
+      "case": "3-14"
+    },
+    {
+      "id": "Atlas-3-16",
+      "lesson": 3,
+      "level": 4,
+      "type": "H",
+      "objective": "Separate storage and mobility",
+      "principle": "Separate storage and mobility",
+      "prompt": "A later image suggests open-looking features in B and a core shows storage. What claim is still unsupported?",
+      "explanation": "Images and pore volumes do not demonstrate connected, mobile fluid at interval scale.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "That B is a candidate for follow-up.",
+        "That the measurements sample different volumes.",
+        "That B will flow at a useful rate under production conditions."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": [
+        "The existing screen supports investigation.",
+        "This is expected for core and logs.",
+        "Images and pore volumes do not demonstrate connected, mobile fluid at interval scale."
+      ],
+      "misconception": "The existing screen supports investigation.",
+      "case": "3-14"
+    },
+    {
+      "id": "Atlas-3-17",
+      "lesson": 3,
+      "level": 5,
+      "type": "H",
+      "objective": "Client decision under uncertainty",
+      "principle": "Client decision under uncertainty",
+      "prompt": "The customer can afford one targeted follow-up before deciding whether to test production. What conditional recommendation best addresses the uncertainty?",
+      "explanation": "The recommendation prioritizes uncertain mobility or identity rather than repeating the same proxy. Feasibility and sample quality remain conditions.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.3, Fluids in the pore space, pp. 19–20"
+        },
+        {
+          "source": "SCHON",
+          "section": "§4.2, Electrical and electromagnetic logs; §5.6, Water Saturation from logs"
+        }
+      ],
+      "options": [
+        "Seek representative dynamic or fluid evidence in B if acquisition is feasible, and retain other interpretations in the report.",
+        "Declare B productive using the screening table.",
+        "Rule out C permanently."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "The recommendation prioritizes uncertain mobility or identity rather than repeating the same proxy. Feasibility and sample quality remain conditions.",
+        "Static proxies do not demonstrate producibility.",
+        "The screen does not resolve all thin, water or lower-resistivity possibilities."
+      ],
+      "misconception": "Static proxies do not demonstrate producibility.",
+      "case": "3-14"
+    },
+    {
+      "id": "Atlas-3-S1",
+      "lesson": 2,
+      "level": 3,
+      "type": "D",
+      "objective": "Connected pore networks",
+      "prompt": "Assertion: Samples with equal total porosity can have very different permeability. Reason: Pore connectivity and throat size can differ even when total pore volume is equal.",
+      "options": [
+        "Both true and the reason explains the assertion.",
+        "Both true and the reason does not explain the assertion.",
+        "Assertion true and reason false.",
+        "Assertion false and reason true.",
+        "Both false."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": [
+        "Both are true, and the reason explains the assertion because flow depends on the geometry of connected paths.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+        "This classification disagrees with the scenario because both statements are true and the reason explains the assertion."
+      ],
+      "explanation": "Both are true, and the reason explains the assertion because flow depends on the geometry of connected paths.",
+      "principle": "Connected pore networks",
+      "misconception": "This classification disagrees with the scenario because both statements are true and the reason explains the assertion.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability, pp. 21–23"
+        },
+        {
+          "source": "INTEQ",
+          "section": "Ch. 1, Permeability, p. 1-6"
+        }
+      ]
+    },
+    {
+      "id": "MATH-3-2",
+      "lesson": 2,
+      "level": 2,
+      "type": "F",
+      "objective": "Darcy flow through a core",
+      "principle": "Darcy flow through a core",
+      "prompt": "A hypothetical uniform core has permeability 0.0000000000001 m² and flow area 0.001 m². In steady single-phase horizontal flow, a 20,000 Pa drop occurs over 0.10 m. Dynamic viscosity is 0.001 Pa·s. Enter the Darcy flow rate in mL/s.",
+      "options": [],
+      "correct": [
+        0.02
+      ],
+      "feedback": [],
+      "explanation": "Use \\(Q=kA\\Delta p/(\\mu L)\\). Substitution gives \\(Q=2\\times10^{-8}\\) m³/s. One cubic metre contains one million mL, so the core transmits 0.02 mL/s.",
+      "misconception": "Convert the SI rate to the requested volume unit.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§2.4, Permeability"
+        }
+      ]
+    },
+    {
+      "id": "MATH-3-3",
+      "lesson": 3,
+      "level": 2,
+      "type": "F",
+      "objective": "Hydrocarbon pore volume",
+      "principle": "Hydrocarbon pore volume",
+      "prompt": "A hypothetical 800 m³ of bulk rock has 25% porosity and 30% water saturation. Assume water and hydrocarbons fill all eligible pores. Enter hydrocarbon-filled pore volume in m³.",
+      "options": [],
+      "correct": [
+        140
+      ],
+      "feedback": [],
+      "explanation": "Use \\(V_h=V_b\\phi(1-S_w)\\). Pore volume is \\(800\\times0.25=200\\) m³. Hydrocarbons fill 70% of those pores, giving 140 m³ at the stated conditions.",
+      "misconception": "Water saturation partitions pore volume.",
+      "refs": [
+        {
+          "source": "SCHON",
+          "section": "§§2.2–2.3, Porosity and saturation (volume balance derived here)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "3-14",
+      "title": "Aster-12 · Reservoir screening",
+      "background": "The customer needs a short list for fluid or mobility follow-up. Three open-hole intervals were logged at comparable conditions. Local brine properties are uncertain.",
+      "limits": "Static log responses constrain candidates. A field engineer communicates measurement coverage and QC, and the interpretation team qualifies reservoir conclusions.",
+      "table": {
+        "caption": "Synthetic observations for this case",
+        "headers": [
+          "Interval",
+          "MD (m)",
+          "Gamma (API)",
+          "Deep resistivity (ohm-m)",
+          "Apparent density porosity (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            "1110–1114",
+            "96",
+            "8",
+            "9"
+          ],
+          [
+            "B",
+            "1115–1121",
+            "36",
+            "28",
+            "22"
+          ],
+          [
+            "C",
+            "1122–1127",
+            "40",
+            "6",
+            "13"
+          ]
+        ]
+      }
+    }
+  ]
+}

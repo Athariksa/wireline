@@ -1,0 +1,272 @@
+[
+  {
+    "term": "Calibration",
+    "definition": "Comparing an instrument’s response with a known reference establishes how its readings relate to a physical quantity. A later check can reveal a shift in that relationship.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.2, Principle of log measurement"
+      }
+    ]
+  },
+  {
+    "term": "Caliper",
+    "definition": "A tool that measures the size of the borehole. Its log helps identify enlarged intervals where other sensors may have poor contact with the wall.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.1, Borehole geometry"
+      }
+    ]
+  },
+  {
+    "term": "Formation evaluation",
+    "definition": "Using measurements and samples to estimate which rocks and fluids a well has reached and what they might contribute to a reservoir.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§1.2, Fundamental problems and the way we go"
+      }
+    ]
+  },
+  {
+    "term": "Line of fire",
+    "definition": "The space where a person could be struck if equipment moves or stored energy is released. A tensioned line can change position suddenly.",
+    "refs": [
+      {
+        "source": "MAB",
+        "section": "Pre-Wellwork Execution, Hazard Analysis, body §II.1.1"
+      }
+    ]
+  },
+  {
+    "term": "Lithology",
+    "definition": "The physical character of a rock, including its minerals and texture. Sandstone and limestone are two examples of rock types.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.1, Reservoir rock types"
+      }
+    ]
+  },
+  {
+    "term": "Permeability",
+    "definition": "A measure of how readily a connected pore system allows fluid to move through rock under a pressure gradient.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.4, Permeability"
+      }
+    ]
+  },
+  {
+    "term": "Porosity",
+    "definition": "The share of a rock’s total volume occupied by pores. A rock with 20% total porosity has one fifth of its bulk volume available as pore space.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.2, Porosity"
+      }
+    ]
+  },
+  {
+    "term": "Repeat section",
+    "definition": "A selected depth interval logged a second time so the crew can compare the two records and investigate differences.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 11, Repeat Sections, p. 11-9"
+      }
+    ]
+  },
+  {
+    "term": "Resistivity",
+    "definition": "A material property that describes opposition to electric current. In rocks, the pore fluid, pore connections and minerals can all affect the response.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.2, Electrical and electromagnetic logs"
+      }
+    ]
+  },
+  {
+    "term": "Saturation",
+    "definition": "The fraction of pore volume filled by a given fluid. Water saturation of 60% means water fills six tenths of the pore volume considered.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.3, Fluids in the pore space"
+      }
+    ]
+  },
+  {
+    "term": "Toolstring",
+    "definition": "The connected assembly of tools conveyed into a well. Measurements from different positions along it need a common depth reference.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.2, Principle of log measurement"
+      }
+    ]
+  },
+  {
+    "term": "Well barrier",
+    "definition": "An element or set of elements that prevents unintended fluid flow along a possible flow path. Its condition matters throughout a job.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 3, Barriers"
+      }
+    ]
+  },
+  {
+    "term": "Well log",
+    "definition": "A depth-indexed record of a well measurement. A curve can show where a sensor response changes as the tool passes different layers.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.2, Principle of log measurement"
+      }
+    ]
+  },
+  {
+    "term": "Wellbore",
+    "definition": "The hole drilled into the earth. The term can refer to a section with exposed rock or one lined by casing.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 1, Workover and Intervention Operations"
+      }
+    ]
+  },
+  {
+    "term": "Wireline",
+    "definition": "A family of methods that use a line to convey equipment into a well. Electric line can also carry power and data between a logging tool and the surface.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 7, Equipment, Slickline and Electric Line (E-line)"
+      }
+    ]
+  },
+  {
+    "term": "Measured depth",
+    "definition": "Distance along the well path from a stated reference. In a deviated well it can exceed the vertical separation from that reference.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 1, Depth Scales"
+      }
+    ]
+  },
+  {
+    "term": "True vertical depth",
+    "definition": "Vertical distance below a stated reference. Use a consistent vertical reference when comparing pressure differences caused by a fluid column.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 2, Well Control Principles"
+      }
+    ]
+  },
+  {
+    "term": "Bulk density",
+    "definition": "Mass per unit bulk volume, including the solid framework and the fluids within its pores. A density log estimates this quantity from gamma scattering.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.3, Nuclear logs"
+      }
+    ]
+  },
+  {
+    "term": "Invasion",
+    "definition": "Entry of drilling-fluid filtrate into the formation around a well. Changes in the near-well fluids can alter the apparent resistivity measured there.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 1, Invasion Profiles"
+      }
+    ]
+  },
+  {
+    "term": "Slowness",
+    "definition": "Travel time per unit distance, often expressed in microseconds per metre or per foot. A larger slowness corresponds to a lower wave speed.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.4, Acoustic log"
+      }
+    ]
+  },
+  {
+    "term": "Standoff",
+    "definition": "A gap between the relevant sensing surface and the borehole wall. Its influence depends on the sensor and the material filling the gap.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.4, Environment of measurement"
+      }
+    ]
+  },
+  {
+    "term": "Effective porosity",
+    "definition": "The share of bulk rock volume occupied by the pores counted as available under a stated convention. These lessons use connected pore space in their simple volume examples.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.2, Porosity"
+      }
+    ]
+  },
+  {
+    "term": "Spontaneous potential",
+    "definition": "A naturally occurring electrical potential difference recorded between a downhole electrode and a reference electrode. Local fluid chemistry affects its response.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 3, Spontaneous Potential"
+      }
+    ]
+  },
+  {
+    "term": "Slickline",
+    "definition": "A conventional smooth wire used to convey tools for mechanical work in a well. A conventional electric logging cable also has electrical conductors.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 7, Equipment"
+      }
+    ]
+  },
+  {
+    "term": "Tool response",
+    "definition": "The change in a recorded signal associated with the material and conditions sensed by an instrument. A geological interpretation adds assumptions to that observation.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§§3.2 and 3.4, Log measurement and its environment"
+      }
+    ]
+  },
+  {
+    "term": "Nuclear magnetic resonance",
+    "definition": "A measurement of how hydrogen nuclei respond to magnetic fields and radio-frequency pulses. Relaxation behavior can help characterize pore fluids.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.5, NMR measurements"
+      }
+    ]
+  },
+  {
+    "term": "Depth correlation",
+    "definition": "Identifying corresponding features in two records so observations can be compared at equivalent positions. Several markers help test a proposed shift.",
+    "refs": [
+      {
+        "source": "GW",
+        "section": "Ch. 4, Integrating Geophysical Logs and Other Borehole Measurements"
+      }
+    ]
+  }
+]

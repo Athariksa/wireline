@@ -1,0 +1,822 @@
+[
+  {
+    "journey": 1,
+    "lesson": 2,
+    "level": 1,
+    "name": "Vertical component of a well segment",
+    "purpose": "Convert a straight inclined segment to its vertical contribution.",
+    "latex": "D_v=L\\cos\\theta",
+    "variables": [
+      {
+        "symbol": "D_v",
+        "definition": "vertical increment (m)"
+      },
+      {
+        "symbol": "L",
+        "definition": "segment length along the well (m)"
+      },
+      {
+        "symbol": "\\theta",
+        "definition": "inclination from vertical (degrees)"
+      }
+    ],
+    "example": "A hypothetical 500 m segment is inclined 60° from vertical. Set the calculator to degrees.",
+    "work": "500\\times0.5=250",
+    "meaning": "The segment adds 250 m to true vertical depth and 500 m to measured depth.",
+    "limits": "Assumes a straight segment at constant inclination. Add separate vertical increments from the same datum for a segmented path.",
+    "refs": [
+      {
+        "source": "GW",
+        "section": "§3.3, Construction Logs and deviation logs (geometry context)"
+      }
+    ]
+  },
+  {
+    "journey": 1,
+    "lesson": 2,
+    "level": 1,
+    "name": "Hydrostatic pressure increase",
+    "purpose": "Estimate the pressure added by a stationary fluid column.",
+    "latex": "\\Delta p=\\rho g\\Delta z",
+    "variables": [
+      {
+        "symbol": "\\Delta p",
+        "definition": "pressure increase (Pa)"
+      },
+      {
+        "symbol": "\\rho",
+        "definition": "fluid density (kg/m³)"
+      },
+      {
+        "symbol": "g",
+        "definition": "gravitational acceleration (m/s²)"
+      },
+      {
+        "symbol": "\\Delta z",
+        "definition": "vertical depth increase (m)"
+      }
+    ],
+    "example": "Use 1,050 kg/m³, 9.81 m/s² and 800 m of vertical depth. The substitution gives pascals.",
+    "work": "1050\\times9.81\\times800=8240400",
+    "meaning": "The column adds 8.2404 MPa relative to its top. Divide pascals by one million to get MPa. The hydrostatic gradient is 10.3 kPa per vertical metre for this fluid.",
+    "limits": "Assumes a stationary constant-density fluid and positive downward depth. The result is a pressure difference. Surface/reference pressure must be accounted for separately.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Ch. 2, hydrostatic pressure and pressure gradients"
+      }
+    ]
+  },
+  {
+    "journey": 2,
+    "lesson": 2,
+    "level": 1,
+    "name": "Sensor depth offset",
+    "purpose": "Assign an observation to the sensor rather than the tool base.",
+    "latex": "D_s=D_b-o",
+    "variables": [
+      {
+        "symbol": "D_s",
+        "definition": "sensor measured depth (m)"
+      },
+      {
+        "symbol": "D_b",
+        "definition": "tool-base measured depth (m)"
+      },
+      {
+        "symbol": "o",
+        "definition": "distance from the base toward the shallower end (m)"
+      }
+    ],
+    "example": "A hypothetical tool base is at 905.8 m and the sensor is 1.4 m above it along the tool.",
+    "work": "905.8-1.4=904.4",
+    "meaning": "Assign the observation to 904.4 m measured depth. Direction of travel does not change the sign convention.",
+    "limits": "Assumes the assembly follows the borehole over the short offset and both depths share one datum. Real acquisition uses configured tool offsets.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.2, Principle of log measurement (depth registration context)"
+      }
+    ]
+  },
+  {
+    "journey": 2,
+    "lesson": 1,
+    "level": 2,
+    "name": "Resistance of a uniform wire",
+    "purpose": "Explain how conductor geometry influences a simple electrical link.",
+    "latex": "R=\\frac{\\rho_e L}{A}",
+    "variables": [
+      {
+        "symbol": "R",
+        "definition": "conductor resistance (Ω)"
+      },
+      {
+        "symbol": "\\rho_e",
+        "definition": "conductor resistivity (Ω·m)"
+      },
+      {
+        "symbol": "L",
+        "definition": "conductor length (m)"
+      },
+      {
+        "symbol": "A",
+        "definition": "cross-sectional area (m²)"
+      }
+    ],
+    "example": "A hypothetical 100 m conductor has resistivity 0.00000002 Ω·m and an area of 1 mm². Convert 1 mm² to 0.000001 m².",
+    "work": "\\frac{0.00000002\\times100}{0.000001}=2",
+    "meaning": "One conductor contributes 2 Ω. A longer conductor of the same material and area has greater resistance.",
+    "limits": "Assumes a uniform conductor at fixed temperature. A circuit can also include a return path and connector resistance. This model does not establish wireline equipment ratings.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 1, Basic Resistivity Concepts, p. 1-9"
+      }
+    ]
+  },
+  {
+    "journey": 3,
+    "lesson": 1,
+    "level": 1,
+    "name": "Total and effective porosity",
+    "purpose": "Compare all pore space with connected pore space.",
+    "latex": "\\phi_t=\\frac{V_p}{V_b},\\phi_e=\\frac{V_c}{V_b}",
+    "variables": [
+      {
+        "symbol": "\\phi_t",
+        "definition": "total porosity (fraction)"
+      },
+      {
+        "symbol": "\\phi_e",
+        "definition": "effective porosity (fraction)"
+      },
+      {
+        "symbol": "V_p",
+        "definition": "total pore volume (mL)"
+      },
+      {
+        "symbol": "V_c",
+        "definition": "connected pore volume (mL)"
+      },
+      {
+        "symbol": "V_b",
+        "definition": "bulk volume (mL)"
+      }
+    ],
+    "example": "A hypothetical 250 mL plug has 50 mL of pores, of which 40 mL are connected.",
+    "work": "\\frac{50}{250}=0.20,\\frac{40}{250}=0.16",
+    "meaning": "Total porosity is 20% and effective porosity is 16% under the chosen convention. If pore volume is unknown, multiply bulk volume by the matching porosity fraction.",
+    "limits": "Effective porosity here means connected pore space. Other conventions may exclude bound fluid as well. Connected storage does not determine permeability.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.2, Porosity"
+      }
+    ]
+  },
+  {
+    "journey": 3,
+    "lesson": 1,
+    "level": 2,
+    "name": "Volume-weighted porosity",
+    "purpose": "Combine unequal rock volumes by adding their pore volumes first.",
+    "latex": "\\phi=\\frac{\\phi_1 V_1+\\phi_2 V_2}{V_1+V_2}",
+    "variables": [
+      {
+        "symbol": "\\phi",
+        "definition": "combined porosity (fraction)"
+      },
+      {
+        "symbol": "\\phi_1",
+        "definition": "first porosity (fraction)"
+      },
+      {
+        "symbol": "\\phi_2",
+        "definition": "second porosity (fraction)"
+      },
+      {
+        "symbol": "V_1",
+        "definition": "first bulk volume (mL)"
+      },
+      {
+        "symbol": "V_2",
+        "definition": "second bulk volume (mL)"
+      }
+    ],
+    "example": "Two hypothetical blocks are 200 and 300 mL, with respective porosities 0.10 and 0.25.",
+    "work": "\\frac{0.10\\times200+0.25\\times300}{200+300}=0.19",
+    "meaning": "The combined rock contains 19% pore space. The larger block contributes more to the result.",
+    "limits": "Use a single porosity convention and consistent volumes. The calculation estimates storage without describing the connectivity between blocks.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.2, Porosity (volume balance derived here)"
+      }
+    ]
+  },
+  {
+    "journey": 3,
+    "lesson": 2,
+    "level": 2,
+    "name": "Darcy flow through a core",
+    "purpose": "Estimate the steady rate of one fluid through a uniform porous sample.",
+    "latex": "Q=\\frac{kA\\Delta p}{\\mu L}",
+    "variables": [
+      {
+        "symbol": "Q",
+        "definition": "volumetric flow rate (m³/s)"
+      },
+      {
+        "symbol": "k",
+        "definition": "permeability (m²)"
+      },
+      {
+        "symbol": "A",
+        "definition": "flow cross-section (m²)"
+      },
+      {
+        "symbol": "\\Delta p",
+        "definition": "inlet minus outlet pressure (Pa)"
+      },
+      {
+        "symbol": "\\mu",
+        "definition": "dynamic viscosity (Pa·s)"
+      },
+      {
+        "symbol": "L",
+        "definition": "sample length (m)"
+      }
+    ],
+    "example": "Use hypothetical values of 0.0000000000001 m², 0.001 m², 10,000 Pa, 0.001 Pa·s and 0.10 m.",
+    "work": "\\frac{10^{-13}\\times0.001\\times10000}{0.001\\times0.10}=10^{-8}",
+    "meaning": "The rate is 0.01 mL/s. At the same pressure difference, narrower or less connected pathways can yield a smaller permeability and rate.",
+    "limits": "Assumes steady, laminar, single-phase flow with negligible elevation change and constant properties. Multiphase flow requires a different treatment.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.4, Permeability"
+      }
+    ]
+  },
+  {
+    "journey": 3,
+    "lesson": 3,
+    "level": 1,
+    "name": "Fluid saturation and pore-volume balance",
+    "purpose": "Allocate pore space among water, oil and gas.",
+    "latex": "S_w=\\frac{V_w}{V_p},S_o=1-S_w-S_g",
+    "variables": [
+      {
+        "symbol": "S_w",
+        "definition": "water saturation (fraction)"
+      },
+      {
+        "symbol": "S_o",
+        "definition": "oil saturation (fraction)"
+      },
+      {
+        "symbol": "S_g",
+        "definition": "gas saturation (fraction)"
+      },
+      {
+        "symbol": "V_w",
+        "definition": "water volume (mL)"
+      },
+      {
+        "symbol": "V_p",
+        "definition": "pore volume (mL)"
+      }
+    ],
+    "example": "A hypothetical 60 mL pore volume contains 30 mL of water and 20% gas by pore volume.",
+    "work": "\\frac{30}{60}=0.5,1-0.5-0.2=0.3",
+    "meaning": "Water occupies 50% of the pores and oil occupies 30%, or 18 mL. Total hydrocarbon saturation is 50% when these are the only fluids.",
+    "limits": "All fractions must use the same pore-volume basis. Saturation is a volume fraction and does not tell you whether fluid will move.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§2.3, Fluids in the pore space"
+      }
+    ]
+  },
+  {
+    "journey": 3,
+    "lesson": 3,
+    "level": 2,
+    "name": "Hydrocarbon pore volume",
+    "purpose": "Combine bulk volume, porosity and water saturation to estimate the space occupied by hydrocarbons.",
+    "latex": "V_h=V_b\\phi(1-S_w)",
+    "variables": [
+      {
+        "symbol": "V_h",
+        "definition": "hydrocarbon-filled pore volume (m³)"
+      },
+      {
+        "symbol": "V_b",
+        "definition": "bulk rock volume (m³)"
+      },
+      {
+        "symbol": "\\phi",
+        "definition": "porosity (fraction)"
+      },
+      {
+        "symbol": "S_w",
+        "definition": "water saturation (fraction)"
+      }
+    ],
+    "example": "A hypothetical rock block contains 1,000 m³ of bulk volume at 20% porosity and 40% water saturation.",
+    "work": "1000\\times0.20\\times(1-0.40)=120",
+    "meaning": "The rock contains 120 m³ of hydrocarbon-filled pore space at the conditions of the inputs.",
+    "limits": "Assumes water and hydrocarbons fill the chosen pore volume. This is an in-place pore volume, with no recovery or surface-volume conversion.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§§2.2–2.3, Porosity and saturation (volume balance derived here)"
+      }
+    ]
+  },
+  {
+    "journey": 4,
+    "lesson": 1,
+    "level": 2,
+    "name": "Gamma ray index",
+    "purpose": "Normalize a natural gamma reading to local clean and shale reference responses.",
+    "latex": "I_{GR}=\\frac{GR-GR_c}{GR_s-GR_c}",
+    "variables": [
+      {
+        "symbol": "I_{GR}",
+        "definition": "gamma ray index (dimensionless)"
+      },
+      {
+        "symbol": "GR",
+        "definition": "observed natural gamma (API units)"
+      },
+      {
+        "symbol": "GR_c",
+        "definition": "clean reference (API units)"
+      },
+      {
+        "symbol": "GR_s",
+        "definition": "shale reference (API units)"
+      }
+    ],
+    "example": "A hypothetical 65 API reading is compared with clean and shale references of 35 and 115 API.",
+    "work": "\\frac{65-35}{115-35}=0.375",
+    "meaning": "The reading sits 37.5% of the way from the clean reference to the shale reference.",
+    "limits": "Requires compatible normalized responses and representative reference beds with a nonzero contrast. The index alone is not a validated shale-volume model. Radioactive clean sands are possible.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 3, Shale Volume Calculation and Gamma Ray Index"
+      }
+    ]
+  },
+  {
+    "journey": 4,
+    "lesson": 2,
+    "level": 2,
+    "name": "Resistivity and conductivity",
+    "purpose": "Convert two reciprocal ways to describe electrical transport.",
+    "latex": "\\sigma=\\frac{1}{\\rho_e}",
+    "variables": [
+      {
+        "symbol": "\\sigma",
+        "definition": "electrical conductivity (S/m)"
+      },
+      {
+        "symbol": "\\rho_e",
+        "definition": "electrical resistivity (Ω·m)"
+      }
+    ],
+    "example": "A hypothetical material has 20 Ω·m resistivity.",
+    "work": "\\frac{1}{20}=0.05",
+    "meaning": "The corresponding conductivity is 0.05 S/m. Greater resistivity means lower conductivity for the same material and direction.",
+    "limits": "Use reciprocal SI units. A log may report an apparent value influenced by invasion, adjacent beds or measurement geometry.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.2, Electrical and electromagnetic logs"
+      }
+    ]
+  },
+  {
+    "journey": 4,
+    "lesson": 3,
+    "level": 2,
+    "name": "Density-derived porosity",
+    "purpose": "Convert bulk density to a pore fraction with a two-component volume model.",
+    "latex": "\\phi_D=\\frac{\\rho_m-\\rho_b}{\\rho_m-\\rho_f}",
+    "variables": [
+      {
+        "symbol": "\\phi_D",
+        "definition": "density-derived porosity (fraction)"
+      },
+      {
+        "symbol": "\\rho_m",
+        "definition": "matrix density (g/cm³)"
+      },
+      {
+        "symbol": "\\rho_b",
+        "definition": "corrected bulk density (g/cm³)"
+      },
+      {
+        "symbol": "\\rho_f",
+        "definition": "pore-fluid density (g/cm³)"
+      }
+    ],
+    "example": "Hypothetical limestone has matrix density 2.71, fluid density 1.00 and bulk density 2.368 g/cm³.",
+    "work": "\\frac{2.71-2.368}{2.71-1.00}=0.20",
+    "meaning": "The inferred porosity is 20% under the stated density model.",
+    "limits": "Assumes representative matrix and fluid densities, volume mixing and satisfactory borehole/contact corrections. Unexpected density or neutron separation calls for independent checks.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§5.4, Porosity from a single log"
+      }
+    ]
+  },
+  {
+    "journey": 4,
+    "lesson": 3,
+    "level": 2,
+    "name": "Acoustic slowness and velocity",
+    "purpose": "Convert a receiver time difference into slowness and speed.",
+    "latex": "s=\\frac{\\Delta t}{L},v=\\frac{1}{s}",
+    "variables": [
+      {
+        "symbol": "s",
+        "definition": "slowness (s/m)"
+      },
+      {
+        "symbol": "v",
+        "definition": "velocity (m/s)"
+      },
+      {
+        "symbol": "\\Delta t",
+        "definition": "arrival-time difference (s)"
+      },
+      {
+        "symbol": "L",
+        "definition": "receiver spacing (m)"
+      }
+    ],
+    "example": "A synthetic arrival takes 150 µs across 0.75 m. Convert 150 µs to 0.000150 s.",
+    "work": "\\frac{0.000150}{0.75}=0.0002,\\frac{1}{0.0002}=5000",
+    "meaning": "The observed slowness is 200 µs/m and corresponding velocity is 5,000 m/s.",
+    "limits": "The arrivals must represent the same wave mode. The result is an acoustic property, with porosity requiring a separate model.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.4, Acoustic log"
+      }
+    ]
+  },
+  {
+    "journey": 4,
+    "lesson": 3,
+    "level": 3,
+    "name": "Sonic time-average porosity",
+    "purpose": "Estimate porosity from compressional slowness under the Wyllie mixing model.",
+    "latex": "\\phi_S=\\frac{s-s_m}{s_f-s_m}",
+    "variables": [
+      {
+        "symbol": "\\phi_S",
+        "definition": "sonic-derived porosity (fraction)"
+      },
+      {
+        "symbol": "s",
+        "definition": "measured formation compressional slowness (µs/m)"
+      },
+      {
+        "symbol": "s_m",
+        "definition": "matrix compressional slowness (µs/m)"
+      },
+      {
+        "symbol": "s_f",
+        "definition": "pore-fluid compressional slowness (µs/m)"
+      }
+    ],
+    "example": "Use hypothetical compressional slownesses of 250, 180 and 530 µs/m for formation, matrix and fluid respectively.",
+    "work": "\\frac{250-180}{530-180}=0.20",
+    "meaning": "The model gives an apparent porosity of 20%. Compare with suitable density, neutron or core evidence.",
+    "limits": "This empirical time-average is most appropriate for suitable consolidated formations. Gas, fractures, unconsolidated frames and wrong lithology can invalidate it.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§5.4, Porosity from a single log; §4.4, Acoustic log"
+      }
+    ]
+  },
+  {
+    "journey": 5,
+    "lesson": 3,
+    "level": 2,
+    "name": "Usable logging coverage",
+    "purpose": "Quantify how much of a required depth interval has valid measurements.",
+    "latex": "C=\\frac{L_u}{L_r}\\times100\\%",
+    "variables": [
+      {
+        "symbol": "C",
+        "definition": "usable coverage (percent)"
+      },
+      {
+        "symbol": "L_u",
+        "definition": "usable measured-depth length (m)"
+      },
+      {
+        "symbol": "L_r",
+        "definition": "requested measured-depth length (m)"
+      }
+    ],
+    "example": "The hypothetical request spans 600–680 m MD. Usable data span 610–666 m MD on the same datum.",
+    "work": "\\frac{666-610}{680-600}\\times100\\%=70\\%",
+    "meaning": "Seventy percent is usable and 24 m is missing or unusable. Report the actual gaps as well as the percentage.",
+    "limits": "Clip usable intervals to the request and avoid double-counting overlaps. Compute separately for each required channel or use their common coverage.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 11, Quality Control and Repeat Sections (context; coverage metric derived here)"
+      }
+    ]
+  },
+  {
+    "journey": 6,
+    "lesson": 2,
+    "level": 2,
+    "name": "Uniform pressure and force",
+    "purpose": "Relate pressure difference to the net load on an ideal flat surface.",
+    "latex": "F=\\Delta p A",
+    "variables": [
+      {
+        "symbol": "F",
+        "definition": "magnitude of net normal force (N)"
+      },
+      {
+        "symbol": "\\Delta p",
+        "definition": "uniform pressure difference across the surface (Pa)"
+      },
+      {
+        "symbol": "A",
+        "definition": "loaded area (m²)"
+      }
+    ],
+    "example": "Across a hypothetical teaching panel of 0.02 m², the pressure difference is 200,000 Pa.",
+    "work": "200000\\times0.02=4000",
+    "meaning": "The idealized normal force is 4,000 N, or 4 kN. The force points toward the lower-pressure side.",
+    "limits": "Use a uniform pressure difference and the loaded area. This is a physics example and establishes no equipment rating, operational limit or field procedure.",
+    "refs": [
+      {
+        "source": "WCS",
+        "section": "Glossary, Pressure; Ch. 2, Well Control Principles (pressure context)"
+      }
+    ]
+  },
+  {
+    "journey": 7,
+    "lesson": 1,
+    "level": 2,
+    "name": "Signed, absolute and relative error",
+    "purpose": "Describe a reference-check discrepancy in response units or percent.",
+    "latex": "e=x-r,E=\\frac{|e|}{|r|}\\times100\\%",
+    "variables": [
+      {
+        "symbol": "e",
+        "definition": "signed error (response units)"
+      },
+      {
+        "symbol": "x",
+        "definition": "indication (same units as reference)"
+      },
+      {
+        "symbol": "r",
+        "definition": "reference value (response units)"
+      },
+      {
+        "symbol": "E",
+        "definition": "absolute percent error (%)"
+      }
+    ],
+    "example": "A synthetic instrument reads 104 units for a known 100-unit reference. Absolute error is the magnitude of signed error.",
+    "work": "104-100=4,\\frac{4}{100}\\times100\\%=4\\%",
+    "meaning": "The reading is 4 units high. Absolute error is 4 units and absolute percent error is 4%.",
+    "limits": "The reference must be nonzero for relative error and sufficiently reliable at the check condition. Repeatable readings can share a systematic error.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§3.2, Principle of log measurement and calibration records (calculation derived here)"
+      }
+    ]
+  },
+  {
+    "journey": 7,
+    "lesson": 2,
+    "level": 2,
+    "name": "Depth shift and corrected residual",
+    "purpose": "Test how well depth-aligned repeat markers agree.",
+    "latex": "D_c=D_r+s,e=D_c-D_m",
+    "variables": [
+      {
+        "symbol": "D_c",
+        "definition": "corrected repeat depth (m)"
+      },
+      {
+        "symbol": "D_r",
+        "definition": "original repeat depth (m)"
+      },
+      {
+        "symbol": "s",
+        "definition": "signed shift added (m)"
+      },
+      {
+        "symbol": "e",
+        "definition": "corrected repeat minus main (m)"
+      },
+      {
+        "symbol": "D_m",
+        "definition": "main depth (m)"
+      }
+    ],
+    "example": "A synthetic repeat marker reads 505.9 m, a documented shift is −1.2 m, and the corresponding main marker reads 504.1 m.",
+    "work": "505.9-1.2-504.1=0.6",
+    "meaning": "The corrected repeat remains 0.6 m deeper. When estimating a shift from one marker, subtract repeat from main. Test that shift against independent markers.",
+    "limits": "A constant shift cannot correct local distortion or an incorrect marker match. Keep raw and corrected records.",
+    "refs": [
+      {
+        "source": "GW",
+        "section": "Box 2, repeated gamma logs and comparison of depth references, pp. 51–52"
+      }
+    ]
+  },
+  {
+    "journey": 7,
+    "lesson": 1,
+    "level": 3,
+    "name": "Worst-case difference uncertainty",
+    "purpose": "Bound a difference when each input has a stated absolute error bound.",
+    "latex": "d_{max}=(x_2-x_1)+b_1+b_2",
+    "variables": [
+      {
+        "symbol": "d_{max}",
+        "definition": "maximum possible second-minus-first difference (m)"
+      },
+      {
+        "symbol": "x_1",
+        "definition": "first reported depth (m)"
+      },
+      {
+        "symbol": "x_2",
+        "definition": "second reported depth (m)"
+      },
+      {
+        "symbol": "b_1",
+        "definition": "first error bound (m)"
+      },
+      {
+        "symbol": "b_2",
+        "definition": "second error bound (m)"
+      }
+    ],
+    "example": "Two hypothetical depths are 120.0 and 120.6 m. Each could differ from its true value by up to 0.2 m.",
+    "work": "(120.6-120.0)+0.2+0.2=1.0",
+    "meaning": "The maximum difference is 1.0 m. The nominal difference is 0.6 m.",
+    "limits": "The two worst cases must be able to occur together. Shared biases can cancel. This is a conservative bound, without a statistical confidence interpretation.",
+    "refs": [
+      {
+        "source": "GW",
+        "section": "Box 2, comparison of depth references (bound derived here)"
+      }
+    ]
+  },
+  {
+    "journey": 8,
+    "lesson": 2,
+    "level": 3,
+    "name": "Archie formation factor",
+    "purpose": "Relate fully water-saturated rock resistivity to the resistivity of its brine.",
+    "latex": "F=\\frac{R_0}{R_w}=\\frac{a}{\\phi^m}",
+    "variables": [
+      {
+        "symbol": "F",
+        "definition": "formation factor (dimensionless)"
+      },
+      {
+        "symbol": "R_0",
+        "definition": "fully brine-saturated rock resistivity (Ω·m)"
+      },
+      {
+        "symbol": "R_w",
+        "definition": "brine resistivity (Ω·m)"
+      },
+      {
+        "symbol": "a",
+        "definition": "empirical scale coefficient (dimensionless)"
+      },
+      {
+        "symbol": "\\phi",
+        "definition": "porosity (fraction)"
+      },
+      {
+        "symbol": "m",
+        "definition": "cementation exponent (dimensionless)"
+      }
+    ],
+    "example": "For a hypothetical clean rock, use unit scale coefficient, porosity 0.20 and cementation exponent 2.",
+    "work": "\\frac{1}{0.20^2}=25",
+    "meaning": "This model predicts the fully saturated rock is 25 times as resistive as its brine.",
+    "limits": "Use coefficients appropriate to the formation. Additional conduction from clay and conductive minerals can invalidate the clean-rock relationship.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§4.2, formation factor and porosity relationship"
+      }
+    ]
+  },
+  {
+    "journey": 8,
+    "lesson": 2,
+    "level": 4,
+    "name": "Archie water saturation",
+    "purpose": "Estimate the fraction of pore volume filled by brine in a suitable clean formation.",
+    "latex": "S_w=(\\frac{aR_w}{\\phi^mR_t})^{1/n}",
+    "variables": [
+      {
+        "symbol": "S_w",
+        "definition": "water saturation (fraction)"
+      },
+      {
+        "symbol": "a",
+        "definition": "empirical scale coefficient (dimensionless)"
+      },
+      {
+        "symbol": "R_w",
+        "definition": "brine resistivity at formation temperature (Ω·m)"
+      },
+      {
+        "symbol": "\\phi",
+        "definition": "porosity (fraction)"
+      },
+      {
+        "symbol": "m",
+        "definition": "cementation exponent (dimensionless)"
+      },
+      {
+        "symbol": "R_t",
+        "definition": "true formation resistivity (Ω·m)"
+      },
+      {
+        "symbol": "n",
+        "definition": "saturation exponent (dimensionless)"
+      }
+    ],
+    "example": "Use hypothetical porosity 0.20, brine resistivity 0.16 Ω·m and formation resistivity 25 Ω·m. Set the scale coefficient to 1 and both exponents to 2.",
+    "work": "\\sqrt{\\frac{0.16}{0.20^2\\times25}}=0.40",
+    "meaning": "The model estimates 40% water saturation. With only water and hydrocarbons present, the remaining 60% is hydrocarbon saturation.",
+    "limits": "Assumes connected brine dominates conduction in a suitable clean, water-wet formation. Use calibrated parameters and independently constrained brine properties. Do not apply the clean-rock model uncritically to shaly sands.",
+    "refs": [
+      {
+        "source": "SCHON",
+        "section": "§5.6, Water Saturation from logs"
+      }
+    ]
+  },
+  {
+    "journey": 8,
+    "lesson": 3,
+    "level": 3,
+    "name": "Apparent pressure gradient",
+    "purpose": "Compare pressure changes using true vertical depth.",
+    "latex": "G=\\frac{p_2-p_1}{z_2-z_1}",
+    "variables": [
+      {
+        "symbol": "G",
+        "definition": "apparent pressure gradient (kPa/m)"
+      },
+      {
+        "symbol": "p_1",
+        "definition": "shallower pressure (kPa)"
+      },
+      {
+        "symbol": "p_2",
+        "definition": "deeper pressure (kPa)"
+      },
+      {
+        "symbol": "z_1",
+        "definition": "shallower TVD (m)"
+      },
+      {
+        "symbol": "z_2",
+        "definition": "deeper TVD (m)"
+      }
+    ],
+    "example": "Hypothetical pressures are 18,240 and 18,430 kPa at true vertical depths of 1,900 and 1,920 m.",
+    "work": "\\frac{18430-18240}{1920-1900}=9.5",
+    "meaning": "Pressure increases 9.5 kPa per vertical metre. To test a trend at another station, multiply the gradient by vertical separation and compare observed with predicted pressure.",
+    "limits": "Use representative static pressures on the same datum. Separate compartments, poor station quality and transient readings can create misleading gradients.",
+    "refs": [
+      {
+        "source": "INTEQ",
+        "section": "Ch. 10, Wireline Formation Tester (pressure context)"
+      }
+    ]
+  }
+]
